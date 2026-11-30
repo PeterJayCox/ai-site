@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Digest — 1 December 2026</title>
+<meta name="description" content="7 stories across 5 themes in the 29 November &amp;ndash; 1 December 2026 window, with an Australian and New Zealand read.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+
+/* Appearance: three states, default = auto (follows the OS). Click cycles
+   auto -> pin -> the other pin -> auto; Shift-click returns to auto. Pinned
+   choice lives in `ai-theme2`; the legacy `ai-theme` key is discarded. */
+(function(){var d=document.documentElement;
+function sys(){try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}catch(e){return 'dark';}}
+function saved(){try{var s=localStorage.getItem('ai-theme2');return (s==='light'||s==='dark')?s:null;}catch(e){return null;}}
+function mode(){return saved()||'auto';}
+function save(m){try{if(m==='auto'){localStorage.removeItem('ai-theme2');}else{localStorage.setItem('ai-theme2',m);}}catch(e){}}
+function label(m){var b=document.querySelector('.theme-toggle');if(!b){return;}
+var t={auto:'Appearance: auto \u2014 follows your system ('+sys()+'). Click to cycle auto \u2192 light \u2192 dark.',
+light:'Appearance: light (pinned). Shift-click to follow your system again.',
+dark:'Appearance: dark (pinned). Shift-click to follow your system again.'}[m];
+if(t){b.setAttribute('title',t);b.setAttribute('aria-label',t);}}
+function apply(){var m=mode();d.setAttribute('data-theme',m==='auto'?sys():m);d.setAttribute('data-theme-mode',m);label(m);}
+/* Cycle visits all three states, always flipping away from what is on screen
+   first: auto -> a pin (opposite of the current look) -> the other pin -> auto. */
+function cycle(ev){var m=mode();
+if(ev&&ev.shiftKey){save('auto');}
+else if(m==='auto'){save(sys()==='dark'?'light':'dark');}
+else if(m===sys()){save('auto');}
+else{save(m==='light'?'dark':'light');}
+apply();}
+function followSystem(){if(!saved()){apply();}}
+try{localStorage.removeItem('ai-theme');}catch(e){}
+window.__aiSysTheme=sys;
+window.__aiTheme={cycle:cycle,apply:apply,mode:mode,setAuto:function(){save('auto');apply();}};
+apply();
+try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)');
+if(mq&&mq.addEventListener){mq.addEventListener('change',followSystem);}}catch(e){}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',apply);}
+})();
+
+</script>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/digest.css">
+</head>
+<body>
+<nav class="topnav"><div class="inner">
+  <a class="brand" href="/"><span class="dot"></span>AI&nbsp;Digest<small>daily</small></a>
+  <div class="navlinks">
+    <a href="/daily/" class="active"><span class="t">Editions</span></a>
+    <a href="/about/"><span class="t">About</span></a>
+    <a href="https://peterjaycox.com"><span class="t">Hub</span></a>
+    <a href="https://cyber.peterjaycox.com"><span class="t">Cyber</span></a>
+    <a href="https://intel.peterjaycox.com"><span class="t">Intel</span></a>
+  </div>
+  <div class="theme-toggle" role="button" tabindex="0" aria-label="Appearance" title="Appearance" onclick="window.__aiTheme.cycle(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.__aiTheme.cycle(event)}"><span class="tt-auto" aria-hidden="true">🌗</span><span class="tt-light" aria-hidden="true">☀️</span><span class="tt-dark" aria-hidden="true">🌙</span></div>
+</div></nav>
+
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="progress"></div>
+<div class="wrap">
+<nav id="toc" aria-label="Table of contents">
+<div class="toc-title" aria-hidden="true">AI Digest</div>
+<button type="button" id="toc-toggle" aria-expanded="true" aria-controls="toc-list"><span>Contents</span><span class="toc-chev" aria-hidden="true">▾</span></button>
+<div id="toc-list">
+<a href="#exec" data-section="exec"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span><span class="tlabel">Executive summary</span></a>
+<a href="#theme-1" data-section="theme-1"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6.5L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg></span><span class="tlabel">Research &amp; evidence</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-1" data-story="story-1" title="Anthropic has broken a post-quantum standard, and the result needs checking"><span class="tsub-n">1</span><span class="tsub-label">Anthropic has broken a post-quantum standard, and the result needs checking</span></a>
+<a href="#theme-2" data-section="theme-2"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.3 5.7L20 10l-4.9 3.4L16.4 20 12 16.7 7.6 20l1.3-6.6L4 10l6-.3z"/></svg></span><span class="tlabel">Frontier models &amp; capability claims</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-2" data-story="story-2" title="Anthropic delayed its next model six weeks and gave itself a 14-day speed limit"><span class="tsub-n">2</span><span class="tsub-label">Anthropic delayed its next model six weeks and gave itself a 14-day speed limit</span></a>
+<a href="#theme-3" data-section="theme-3"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Market &amp; geopolitics</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-3" data-story="story-3" title="Nvidia tightened its own export controls the day before its chief faced Congress"><span class="tsub-n">3</span><span class="tsub-label">Nvidia tightened its own export controls the day before its chief faced Congress</span></a>
+<a href="#theme-4" data-section="theme-4"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span><span class="tlabel">Infrastructure &amp; compute</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-4" data-story="story-4" title="Queensland froze the decision on Anthropic&#x27;s 1.44-gigawatt data centre"><span class="tsub-n">4</span><span class="tsub-label">Queensland froze the decision on Anthropic&#x27;s 1.44-gigawatt data centre</span></a>
+<a href="#theme-5" data-section="theme-5"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span><span class="tlabel">Regulation &amp; obligation</span><span class="tcount">3</span></a>
+<a class="tsub" href="#story-5" data-story="story-5" title="ACC trained a tool to find claims it could suspend, and says people still decide"><span class="tsub-n">5</span><span class="tsub-label">ACC trained a tool to find claims it could suspend, and says people still decide</span></a>
+<a class="tsub" href="#story-6" data-story="story-6" title="The EU marking grace period ends on Wednesday, and most of the duty never had one"><span class="tsub-n">6</span><span class="tsub-label">The EU marking grace period ends on Wednesday, and most of the duty never had one</span></a>
+<a class="tsub" href="#story-7" data-story="story-7" title="Google will let you keep your Search history and still refuse AI training"><span class="tsub-n">7</span><span class="tsub-label">Google will let you keep your Search history and still refuse AI training</span></a>
+<a href="#analytics" data-section="analytics"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span><span class="tlabel">Coverage</span></a>
+<a href="#legend" data-section="legend"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Key to this page</span></a>
+</div>
+</nav>
+<main id="main" class="main">
+
+<header class="hero" id="top">
+<div class="hero-grid"></div>
+<div class="kicker">// ai digest &middot; 48-hour window &middot; 29 November &ndash; 1 December 2026</div>
+<h1 class="hero-date">Tuesday<span class="sep">&middot;</span>1 December 2026</h1>
+<p class="hero-brand">AI Digest</p>
+<p class="subtitle">A daily read on artificial intelligence &mdash; what moved at each layer of the stack, and what it obliges an Australian or New Zealand organisation to do about it</p>
+<div class="hero-chips"><span class="chip chip-accent">7 stories</span><span class="chip">5 themes</span><span class="chip">7 sources</span><span class="chip">48-hour window</span><span class="chip chip-guard"><i></i>AU/NZ watchlist active</span></div>
+</header>
+
+<div class="controls">
+<button class="btn active" id="btn-full" onclick="setView('full')">Full report</button>
+<button class="btn" id="btn-exec" onclick="setView('exec')">Executive view</button>
+</div>
+
+<section id="exec" class="exec-summary">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span> Executive Summary <span class="count">7 stories</span></h2>
+<p><strong>Anthropic has broken a post-quantum encryption standard that NIST promotes and much of the internet now uses.</strong> The Guardian reported the finding on 30 November. It concerns ML-KEM, and the result is a quantum algorithm, so an attacker needs a quantum computer to use it. A named cryptographer says he has a copy of the result and calls it very significant. Anthropic has not confirmed it publicly. Yesterday's edition carried the earlier reports that labs were holding undisclosed mathematical results. This is the first of them with a named standard attached.</p>
+<p><strong>Anthropic also delayed pretraining of its next model by at least six weeks, and gave itself a 14-day speed limit.</strong> Dario Amodei set out five principles for frontier AI legislation in an essay on 30 November, then listed what the company had already done without a law. The waiting period is a fraction of the 60 to 90 days he recommends in the same essay. None of it can be checked from outside the company.</p>
+<p><strong>Nvidia rewrote its export controls the day before its chief executive faced Congress.</strong> Non-US neoclouds must now let auditors verify where their chips sit, and Nvidia will apply a Commerce Department rule worldwide. Jensen Huang faces three House committees on Tuesday and the Senate banking committee on Thursday. His resignation and reinstatement dominate the coverage, but the compliance machinery is the part that binds customers.</p>
+<p><strong>Queensland froze the planning decision on a 1.44-gigawatt data centre that would be Anthropic's first Australian facility.</strong> The state told the Western Downs council to pause for 60 business days while it writes its own approval rules. Almost 600 submissions opposed the project or asked for a delay. The campus would be one of the country's largest.</p>
+<p><strong>New Zealand's ACC confirmed its AI tool has flagged 2,100 claims for review, and could not say how many of the resulting changes were suspensions.</strong> Internal documents show the model was trained to find claims that could be suspended quickly by clinical advisers. Suspension letters have almost quadrupled since 2021.</p>
+<div class="au-context-box"><p><strong>Australian & New Zealand context.</strong> Queensland's direction to the Western Downs council is the window's main AUNZ act, and it is a planning instruction rather than a published rule. Minister Ayres's media index carries nothing on AI; his newest item is a 30 November radio interview with 4CA, and the Prime Minister's newest release, on 29 November, concerns the Bondi attack. The Joint Select Committee on AI tabled its final report on 24 November with 46 recommendations, which falls outside this window. eSafety's newest release is still the 27 November UK partnership. The OAIC served a Cloudflare challenge to both its site and its search API, so its silence is unchecked rather than quiet. New Zealand's Privacy Commissioner has published nothing since 25 November.</p></div>
+<details class="method"><summary><span class="mi">&#8942;</span>Methodology &mdash; what the sweep checked</summary><p>the spine sweep, the ministerial pass and the AUNZ instrument check, run on 1 December. The disclosure layer was active: Google's AI blog and Mistral published on 30 November, and Hugging Face and the AWS machine-learning blog published the same day. Google's item is carded. Mistral's Clipstral embedding model, Hugging Face's Olmicro and Granite Docling releases, and AWS's EU AI Act fine-tuning guidance were ruled out as incremental or advisory. OpenAI's 30 November feed items are customer stories, and its newest newsroom post is 24 November. Anthropic's newsroom has no post after 20 November, so the pacing essay is cited at its own address. The evidence layer was quiet: METR's newest post is 24 November, and NIST CAISI's newest item is a 24 November draft of SP 2400-801 on evaluating uplift, open for comment until 22 February 2027. The UK AI Security Institute's research listing carries no machine-readable date, so its freshness is unknown rather than quiet. Neither register yielded a datable item; the AI Incident Database's 28 November entries link to a class action and to coverage whose own datelines do not fall inside the window. Ruled out: the DWP attack, which the Prime Minister told MPs on 30 November was AI-enabled and which belongs with the Cyber Digest's control read; Huang's affair and reinstatement, carried here as background only; and the eight-state suits against OpenAI, filed on 14 October and re-surfaced by an aggregator as this week's news.</p></details>
+</section>
+<section id="theme-1" class="section t-res">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6.5L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg></span> Research &amp; evidence <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-res num-1" id="story-1"><div class="card-accent"></div><div class="story-number">1</div><h3>Anthropic has broken a post-quantum standard, and the result needs checking</h3><p class="summary"><strong>Anthropic</strong> has found a way to break ML-KEM, a post-quantum encryption standard that NIST promotes and that is now widely deployed, the Guardian reported on 30 November. The result is a quantum algorithm, so running it requires a quantum computer. That limits the immediate exposure, and RSA, the older and more common standard, is untouched. The cryptographer Nadim Kobeissi said on X that he had obtained a copy of the result and called it very significant. He said it appeared to have been discovered entirely by prompting Claude. Anthropic has not confirmed the finding publicly. The report follows the 28 November claims that AI labs were holding undisclosed mathematical results.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">ML-KEM sits in the migration plans of banks, VPNs, messaging apps and national security agencies, so a standard that can fall changes a timetable rather than a single product. Australian and New Zealand agencies plan post-quantum migration against a 2030s deadline, and the question to put to them is what happens if the chosen algorithm is the one in doubt. Until an outside party reproduces the result it is a claim with a serious source, not an established break. The second question is procedural: how does a lab disclose a finding that weakens a security standard everybody has adopted.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers" target="_blank" rel="noopener">The Guardian — Anthropic to announce it has cracked encryption designed to protect against quantum computers</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (masthead exclusive resting on unnamed sources and a named cryptographer who says he holds the result; Anthropic had not confirmed it at publication)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-11-30</span></div><div class="mrow qualrow"><span class="q">masthead exclusive resting on unnamed sources and a named cryptographer who says he holds the result</span></div></div></article>
+</div></section>
+<section id="theme-2" class="section t-frontier">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.3 5.7L20 10l-4.9 3.4L16.4 20 12 16.7 7.6 20l1.3-6.6L4 10l6-.3z"/></svg></span> Frontier models &amp; capability claims <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-frontier num-2" id="story-2"><div class="card-accent"></div><div class="story-number">2</div><h3>Anthropic delayed its next model six weeks and gave itself a 14-day speed limit</h3><p class="summary"><strong>Dario Amodei</strong> published an essay on 30 November setting out five principles for frontier AI legislation. He then listed what Anthropic has done without waiting for a law. The company delayed pretraining of its next model by at least six weeks, from November to January, and will extend the delay if safety and security progress does not satisfy it by then. It paused general release of new frontier models while it improved misuse classifiers. After training each new frontier model it will wait 14 days before using that model to improve the next one. Amodei recommends 60 to 90 days.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The gap between the recommendation and the practice is the honest measure of voluntary pacing, and Amodei states it himself. He also reports that 18,000 internal security issues were found and fixed, and that more than 100 staff are moving off capability work into safety. None of those numbers can be verified outside the company, so they are evidence of intent and not of outcome. The operational point for Australian and New Zealand buyers is that releases from this lab now slip for safety reasons, so procurement plans should not assume a schedule. The January review is the test: if the delay is not extended, the commitment was a gesture.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener">Dario Amodei — We Must Pace the Frontier, Part 2</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (vendor, self-reported: the author is the company&#x27;s chief executive describing his own company&#x27;s decisions)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-11-30</span></div><div class="mrow qualrow"><span class="q">vendor, self-reported: the author is the company&#x27;s chief executive describing his own company&#x27;s…</span></div></div></article>
+</div></section>
+<section id="theme-3" class="section t-mkt">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Market &amp; geopolitics <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-mkt num-3" id="story-3"><div class="card-accent"></div><div class="story-number">3</div><h3>Nvidia tightened its own export controls the day before its chief faced Congress</h3><p class="summary"><strong>Nvidia</strong> announced an overhaul of its export control policy on 30 November, a day before Jensen Huang was due before three House committees. Non-US neocloud providers must now use Fleet Intelligence, a tool that lets auditors verify the identity and location of chips. It covers more than 100,000 data centre processors. Nvidia will apply a Commerce Department licensing rule worldwide, covering data centres in any country that supply large amounts of computing to Chinese firms. It created a chief compliance officer post and a vice-president for global intelligence. Huang resigned on 12 November and the board reinstated him on 23 November.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Export control has become a condition of selling AI hardware, and the vendor is now writing part of its own enforcement. A company that verifies where its own chips sit is doing work a regulator would otherwise do, and it is doing that work while its chief executive is under congressional scrutiny. That is a governance gap dressed as a compliance achievement. Australian and New Zealand operators that rent capacity to Chinese-linked tenants inherit the licence condition, because it follows the compute rather than the contract. Ask any neocloud supplier which jurisdiction its hardware is verified in.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.afp.com/en/nvidia-tightens-export-controls-ahead-huangs-congress-grilling" target="_blank" rel="noopener">AFP — Nvidia tightens export controls ahead of Huang&#x27;s Congress grilling</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (wire service reporting the company&#x27;s own announcement, with the hearing schedule confirmed by the House committees)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-11-30</span></div><div class="mrow qualrow"><span class="q">wire service reporting the company&#x27;s own announcement</span></div></div></article>
+</div></section>
+<section id="theme-4" class="section t-inf">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span> Infrastructure &amp; compute <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-inf num-4" id="story-4"><div class="card-accent"></div><div class="story-number">4</div><h3>Queensland froze the decision on Anthropic's 1.44-gigawatt data centre</h3><p class="summary"><strong>Queensland</strong> has directed the Western Downs Regional Council to pause its decision on the Western Downs Digital Park for 60 business days. The campus sits about 250 kilometres west of Brisbane and would draw 1.44 gigawatts, which would make it one of Australia's largest. Anthropic is the anchor tenant and it would be the company's first Australian facility. Nearly 600 submissions opposed the project or asked for a delay until environmental questions were answered. The state is finalising planning rules that give it approval power instead of councils. Deputy Premier Jarrod Bleijie announced the pause.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">A state has taken control of data centre approvals, and the framework it writes will decide every project queued behind this one. Queensland is trading speed for conditions on power, water and local consent, which is the opposite of the posture that attracted the investment. The developer is Zerra DC, backed by Macquarie Capital, and it now has to argue its case against rules that do not exist yet. For Australian and New Zealand readers the signal is that a 1.44-gigawatt anchor tenancy no longer approves itself. Goodman has already scrapped a Sydney facility and NextDC has delayed a Melbourne one.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.reuters.com/world/asia-pacific/australian-state-pauses-anthropics-big-data-centre-application-until-2027-2026-11-30/" target="_blank" rel="noopener">Reuters — Australian state pauses Anthropic&#x27;s big data centre application until 2027</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (wire service reporting the state&#x27;s direction and the Deputy Premier&#x27;s statement)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-11-30</span></div><div class="mrow qualrow"><span class="q">wire service reporting the state&#x27;s direction and the Deputy Premier&#x27;s statement</span></div></div></article>
+</div></section>
+<section id="theme-5" class="section t-reg">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span> Regulation &amp; obligation <span class="count">3 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-reg num-5" id="story-5"><div class="card-accent"></div><div class="story-number">5</div><h3>ACC trained a tool to find claims it could suspend, and says people still decide</h3><p class="summary"><strong>New Zealand's Accident Compensation Corporation</strong> confirmed on 1 December that its AI tool, HICO, has flagged 2,100 claims for review since it went live in June or July. Internal documents show the model was trained to identify claims that could be suspended quickly by clinical advisers. ACC's Michael Frampton told RNZ that half the flagged claims had no change, and that the rest had entitlements increased, modified or suspended. He could not say what share of those changes were suspensions. Suspension letters rose from 17,310 in 2021 to 68,147 in the first ten months of 2026. He said that figure lacks context.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The agency cannot answer the question its own tool raises, which is whether the model changed the mix of decisions rather than the volume of reviews. More reviews is a defensible answer. More suspensions is a different one, and the data that would separate them was not offered. New Zealanders on weekly compensation carry the cost of getting that wrong, and the review path is slow. Any Australian or New Zealand agency running triage models over statutory entitlements should be able to state the change in outcomes. If it cannot, the model is unaudited in the only sense that matters.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.rnz.co.nz/news/health/2918822/acc-defends-ai-assessment-tool-amid-surge-in-claim-suspensions" target="_blank" rel="noopener">RNZ — ACC defends AI assessment tool amid surge in claim suspensions</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (public broadcaster interviewing the responsible deputy chief executive and quoting internal documents)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-01</span></div><div class="mrow qualrow"><span class="q">public broadcaster interviewing the responsible deputy chief executive and quoting internal documents</span></div></div></article>
+<article class="story-card t-reg num-6" id="story-6"><div class="card-accent"></div><div class="story-number">6</div><h3>The EU marking grace period ends on Wednesday, and most of the duty never had one</h3><p class="summary"><strong>Generative AI providers</strong> whose systems were on the EU market before 2 August 2026 must mark their output in a machine-readable form from Wednesday 2 December. The European Commission's guidance says marks must be effective, reliable, robust and interoperable, and detectable as AI-generated. The four-month grace period covered that marking duty only, and only for systems already on sale. Chatbot disclosure, deepfake labelling and emotion-recognition notices have applied since 2 August with no extension. Content generated before that date does not need retroactive labels. Short outputs, source code and machine-to-machine traffic are exempt.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The common misreading is that the whole transparency regime starts in December. It does not, and an organisation that parked all of Article 50 in June has been non-compliant since August. What changes on Wednesday is narrower and harder to satisfy: a watermark that survives compression, conversion and re-upload. Independent research has repeatedly shown these marks can be removed at low cost, so this is now a verification task rather than a setting. Australian and New Zealand firms selling generative tools into Europe inherit the duty, and a provider's mark does not discharge a deployer's own labelling obligation.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act" target="_blank" rel="noopener">European Commission — Transparency obligations under Article 50 of the AI Act</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis o-mandated"><span class="lb">Oblig.</span>Mandated</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (European Commission guidance page; the transitional date is set by the amending regulation)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-01</span></div><div class="mrow qualrow"><span class="q">European Commission guidance page</span></div></div></article>
+<article class="story-card t-reg num-7" id="story-7"><div class="card-accent"></div><div class="story-number">7</div><h3>Google will let you keep your Search history and still refuse AI training</h3><p class="summary"><strong>Google</strong> said on 30 November that it will separate two settings that were previously tied together. Users will be able to keep Search Services History switched on, which powers personalised results, and still opt out of having future activity used to train generative AI models. The change covers Google Search, Maps and Shopping. Google says the control will roll out globally over the coming months, so most users will not see it this week. The post does not say which models the data feeds, or how quickly an opt-out takes effect.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Personalisation and training were bundled, so consent to one was consent to the other. Separating them is the granular control privacy regulators have been asking for, and it arrives without an enforcement action against the company. For Australian and New Zealand users the practical point is that the setting is not live yet, so today's choice is still the old one. Anyone advising on AI governance should note the pattern, because providers are now separating consent ahead of the obligation rather than after it. Check the setting in the new year instead of assuming the announcement changed your account.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">Google — We&#x27;re rolling out a new model training control for Search Services History</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (vendor announcement; the control is not yet available for users to verify)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-11-30</span></div><div class="mrow qualrow"><span class="q">vendor announcement</span></div></div></article>
+</div></section>
+<section id="analytics" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span> Coverage this edition <span class="count">7 stories &middot; 5 themes &middot; 7 sources</span></h2>
+<div class="bar-chart"><h3>Where the window's stories landed</h3>
+<div class="bar-row t-res"><span class="bar-label">Research &amp; evidence</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-frontier"><span class="bar-label">Frontier models &amp; capability claims</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-mkt"><span class="bar-label">Market &amp; geopolitics</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-inf"><span class="bar-label">Infrastructure &amp; compute</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-reg"><span class="bar-label">Regulation &amp; obligation</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">3</span></div>
+</div>
+<div class="bar-chart"><h3>Evidence class — what kind of claim each story carries</h3>
+<div class="bar-row mono"><span class="bar-label">Confirmed</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">5</span></div>
+<div class="bar-row mono"><span class="bar-label">Corroborated</span><div class="bar-track"><div class="bar-fill" style="width:20.0%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row mono"><span class="bar-label">Vendor claim</span><div class="bar-track"><div class="bar-fill" style="width:20.0%"></div></div><span class="bar-val">1</span></div>
+<p class="empty-note">A vendor&rsquo;s claim about its own product is recorded here as a claim, never as a measurement — the axis is orthogonal to verification, so a story can be Verified (they did say it) and a Vendor claim (the capability is unreplicated) at once.</p>
+</div>
+<div class="bar-chart"><h3>Verification gate</h3>
+<div class="bar-row mono"><span class="bar-label">Verified</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">4</span></div>
+<div class="bar-row mono"><span class="bar-label">Reported</span><div class="bar-track"><div class="bar-fill" style="width:75.0%"></div></div><span class="bar-val">3</span></div>
+<div class="bar-row mono"><span class="bar-label">Unverified</span><div class="bar-track"></div><span class="bar-val">0</span></div>
+</div>
+</section>
+
+<section id="legend" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Key to this page <span class="count">how to read it</span></h2>
+
+<div class="legend-group">
+<h3>Impact &mdash; the only coloured axis</h3>
+<p>How far the risk, obligation or capability position moves. <strong>Impact is not harm</strong>:
+half of what this digest carries &mdash; a model release, a research result, a funding round &mdash; is
+not a harm at all. The band is driven by precedent, blast radius, reversibility, structural change
+and sector criticality, not by a severity dictionary borrowed from cyber incidents.</p>
+<p><span class="axis i-low"><span class="lb">Impact</span>Low</span>
+<span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span>
+<span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span>
+<span class="axis i-severe"><span class="lb">Impact</span>Severe</span>
+<span class="axis i-critical"><span class="lb">Impact</span>Critical</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Obligation &mdash; does it bind an AUNZ organisation?</h3>
+<p>Rendered only when the band is not <em>None</em>; a pill reading &ldquo;Obligation: None&rdquo; on
+every card is noise. <em>Proposed</em> means text exists; <em>Signalled</em> means a minister or a
+government has said it will &mdash; a two-stage ministerial statement stays Signalled. Where an
+obligation is claimed, the card names the instrument <em>and</em> its operative provision.</p>
+</div>
+
+<div class="legend-group">
+<h3>Evidence &mdash; how established is the claim?</h3>
+<p>Orthogonal to verification, and the reason this product exists separately from the cyber digest:
+an AI capability claim usually cannot be verified at all. A vendor testifying about its own model is
+<strong>Verified</strong> (they did say it) and simultaneously a <strong>Vendor claim</strong> (the
+capability is unreplicated). Both badges render.</p>
+<p><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span>
+<span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span>
+<span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span>
+<span class="axis e-independently-evaluated"><span class="lb">Evidence</span>Independently evaluated</span>
+<span class="axis e-unreplicated-preprint"><span class="lb">Evidence</span>Unreplicated preprint</span>
+<span class="axis e-rumoured"><span class="lb">Evidence</span>Rumoured</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Capability delta &mdash; frontier themes only</h3>
+<p><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier step-change</span>
+<span class="axis d-material"><span class="lb">Cap.</span>Material</span>
+<span class="axis d-incremental"><span class="lb">Cap.</span>Incremental</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Source reliability and verification</h3>
+<table class="data-table">
+<thead><tr><th>Tier</th><th>Label</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><span class="tier-badge tier-1">1</span></td><td>Very High</td><td>Official, first-party or regulator &mdash; the instrument, the register entry, the vendor&rsquo;s own newsroom or research blog</td></tr>
+<tr><td><span class="tier-badge tier-2">2</span></td><td>High</td><td>Established wire and specialist reporting, and independent evaluators</td></tr>
+<tr><td><span class="tier-badge tier-3">3</span></td><td>Moderate</td><td>General technology and specialist AI media; market coverage relaying a company&rsquo;s own numbers</td></tr>
+<tr><td><span class="tier-badge tier-4">4</span></td><td>Low</td><td>Social, forum and release-tracker sites &mdash; leads only, never cited</td></tr>
+</tbody>
+</table>
+<p><span class="verification v-verified"><span class="dot"></span> Verified</span> established by first-party disclosure, a regulator, or two or more independent sources. <span class="verification v-reported"><span class="dot"></span> Reported</span> a single credible outlet, or a party&rsquo;s own account. <span class="verification v-unverified"><span class="dot"></span> Unverified</span> circulating without a source that meets the bar.</p>
+</div>
+
+<div class="legend-group">
+<h3>Three rules that shape what appears</h3>
+<p><strong>Freshness is a state-change test, not a date test.</strong> An item qualifies when
+something moved &mdash; a model shipped, a rule commenced, a vulnerability was exploited, a subpoena
+was served, a paper published. The window is 48 hours, 72 across a weekend bridge, and it is stated
+on every edition. Anything older appears in the executive summary as context, never as an entry.</p>
+<p><strong>An empty theme stays empty.</strong> Where a theme has no qualifying item it is listed in
+the coverage table with the count it earned and rendered as no section at all &mdash; never as a
+zero bar and never padded with stale material.</p>
+<p><strong>Suppression.</strong> A story that ran in either of the previous two editions is not
+repeated unless the day adds a fact, and the new fact must be what the entry is about.</p>
+</div>
+</section>
+
+<footer class="footer"><nav class="ednav"><a class="edlink prev" href="2026-11-30.html"><span class="dl">← Older</span><span class="dd">30 November 2026</span></a><a class="edlink next dis" aria-hidden="true" tabindex="-1"><span class="dl">Newer →</span><span class="dd">&nbsp;</span></a></nav><div class="source-line">AI Digest generated 2026-12-01. Sources: The Guardian (1), Dario Amodei (1), AFP (1), Reuters (1), RNZ (1), European Commission (1), Google (1). Largest single source: The Guardian — 1/7 (14%). Within the 40% threshold.</div><div class="note">Window: 48 hours to 1 December 2026. Stories are grouped by layer of the stack, not by industry sector; a theme with no qualifying item is listed in the coverage table above and rendered as no section at all. Colour on this page means impact severity and nothing else.</div><div class="links"><a href="/daily/">All editions</a><a href="/about/">About the AI Digest</a><a href="https://peterjaycox.com">Hub</a></div></footer>
+
+</main>
+</div>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+
+function syncScroll(){
+var h=document.documentElement;
+var p=(h.scrollTop||document.body.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+document.getElementById('progress').style.width=Math.min(p,100)+'%';
+var bt=document.getElementById('back-top');
+bt.classList.toggle('visible',(h.scrollTop||document.body.scrollTop)>300);
+var sections=document.querySelectorAll('section[id]');
+var links=document.querySelectorAll('#toc a');
+/* Default the marker to the first section so the rail is never blank: with
+   cur starting empty, no link carried .active until a section crossed the
+   250px line, so the panel showed no position marker on load. */
+var cur=sections.length?sections[0].id:'';
+sections.forEach(function(s){
+var t=s.getBoundingClientRect().top;
+if(t<250) cur=s.id;
+});
+links.forEach(function(l){
+l.classList.toggle('active',l.dataset.section===cur);
+});
+}
+window.addEventListener('scroll',syncScroll,{passive:true});
+syncScroll();
+/* Mobile rail collapse. Desktop is untouched: every rule lives inside the
+   <=860px media query, so the class is inert above the breakpoint. Without JS
+   the markup stays expanded (aria-expanded="true"), which is the old
+   behaviour, not a broken one. */
+var _tocNav=document.getElementById('toc');
+var _tocBtn=document.getElementById('toc-toggle');
+function tocIsNarrow(){return window.matchMedia('(max-width:860px)').matches;}
+function setToc(open){
+if(!_tocNav||!_tocBtn)return;
+_tocNav.classList.toggle('toc-collapsed',!open);
+_tocBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(_tocBtn){
+setToc(!tocIsNarrow());
+_tocBtn.addEventListener('click',function(){setToc(_tocNav.classList.contains('toc-collapsed'));});
+/* Choosing a destination should reveal it, not leave the open rail covering it.
+   The rail sits ABOVE the content, so collapsing it shifts the target up by the
+   rail's height (~412px) — which cancels the browser's own anchor scroll, and
+   would yank the reader if we collapsed after landing. So: close the rail,
+   force the reflow, then navigate. A native fragment change (not
+   scrollIntoView) keeps :target working. Desktop stays on the native path. */
+Array.prototype.forEach.call(_tocNav.querySelectorAll('#toc-list a'),function(a){
+a.addEventListener('click',function(e){
+if(!tocIsNarrow())return;
+var id=(a.getAttribute('href')||'').slice(1);
+var el=id&&document.getElementById(id);
+if(!el)return;
+e.preventDefault();
+setToc(false);
+void _tocNav.offsetHeight;
+if(location.hash==='#'+id){el.scrollIntoView();}else{location.hash='#'+id;}
+});
+});
+}
+function setView(m,remember){
+document.body.classList.toggle('exec-view',m==='exec');
+document.getElementById('btn-full').classList.toggle('active',m==='full');
+document.getElementById('btn-exec').classList.toggle('active',m==='exec');
+document.querySelectorAll('.story-card').forEach(function(c){
+var interactive=m==='exec';
+c.setAttribute('role',interactive?'button':null);
+c.setAttribute('tabindex',interactive?'0':null);
+c.setAttribute('aria-expanded',interactive?(c.classList.contains('expanded')?'true':'false'):null);
+});
+/* The choice used to reset on every page load, so a reader who wanted the
+   brief view made the same click on every edition they opened. */
+if(remember!==false){try{localStorage.setItem('aidigest:view',m);}catch(e){}}
+}
+try{if(localStorage.getItem('aidigest:view')==='exec')setView('exec',false);}catch(e){}
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape') setView('full');
+});
+function toggleCard(c){ if(!document.body.classList.contains('exec-view'))return; c.classList.toggle('expanded'); c.setAttribute('aria-expanded',c.classList.contains('expanded')?'true':'false'); }
+document.querySelectorAll('.story-card').forEach(function(c){
+c.addEventListener('click',function(e){
+if(e.target.closest('a')) return;
+toggleCard(this);
+});
+c.addEventListener('keydown',function(e){
+if(e.target.closest('a')) return;
+if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggleCard(this); }
+});
+});
+document.querySelectorAll('#toc a').forEach(function(l){
+l.setAttribute('role','navigation');
+});
+var _tocObs=new MutationObserver(function(){
+document.querySelectorAll('#toc a.active').forEach(function(a){a.setAttribute('aria-current','location');});
+document.querySelectorAll('#toc a:not(.active)').forEach(function(a){a.removeAttribute('aria-current');});
+});
+_tocObs.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+/* Executive Summary threads: collapse toggle + mini-TOC scrollspy (progressive). */
+document.querySelectorAll('.exec-thread').forEach(function(c){
+var btn=c.querySelector('.exec-toggle');if(!btn)return;
+var body=c.querySelector('.exec-body');var prev=c.querySelector('.exec-preview');
+function setOpen(open){body.hidden=!open;if(prev)prev.hidden=open;btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Collapse':'Expand';}
+btn.addEventListener('click',function(){setOpen(body.hidden);});
+});
+/* mini-TOC scrollspy (progressive enhancement): highlight the thread whose
+   card top has just crossed the top threshold — mirrors the main rail pattern. */
+var _excur=null;
+function execScrollSpy(){var cur=null;document.querySelectorAll('.exec-thread').forEach(function(t){if(t.getBoundingClientRect().top<=150){cur=t.id;}});if(cur!==_excur){_excur=cur;document.querySelectorAll('.exec-toc-link').forEach(function(a){a.classList.toggle('active',a.dataset.threadTarget===cur);});}}
+window.addEventListener('scroll',execScrollSpy,{passive:true});
+execScrollSpy();
+
+</script>
+</body>
+</html>
