@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Digest — 5 December 2026</title>
+<meta name="description" content="7 stories across 4 themes in the 3&amp;ndash;5 December 2026 window, with an Australian and New Zealand read.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+
+/* Appearance: three states, default = auto (follows the OS). Click cycles
+   auto -> pin -> the other pin -> auto; Shift-click returns to auto. Pinned
+   choice lives in `ai-theme2`; the legacy `ai-theme` key is discarded. */
+(function(){var d=document.documentElement;
+function sys(){try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}catch(e){return 'dark';}}
+function saved(){try{var s=localStorage.getItem('ai-theme2');return (s==='light'||s==='dark')?s:null;}catch(e){return null;}}
+function mode(){return saved()||'auto';}
+function save(m){try{if(m==='auto'){localStorage.removeItem('ai-theme2');}else{localStorage.setItem('ai-theme2',m);}}catch(e){}}
+function label(m){var b=document.querySelector('.theme-toggle');if(!b){return;}
+var t={auto:'Appearance: auto \u2014 follows your system ('+sys()+'). Click to cycle auto \u2192 light \u2192 dark.',
+light:'Appearance: light (pinned). Shift-click to follow your system again.',
+dark:'Appearance: dark (pinned). Shift-click to follow your system again.'}[m];
+if(t){b.setAttribute('title',t);b.setAttribute('aria-label',t);}}
+function apply(){var m=mode();d.setAttribute('data-theme',m==='auto'?sys():m);d.setAttribute('data-theme-mode',m);label(m);}
+/* Cycle visits all three states, always flipping away from what is on screen
+   first: auto -> a pin (opposite of the current look) -> the other pin -> auto. */
+function cycle(ev){var m=mode();
+if(ev&&ev.shiftKey){save('auto');}
+else if(m==='auto'){save(sys()==='dark'?'light':'dark');}
+else if(m===sys()){save('auto');}
+else{save(m==='light'?'dark':'light');}
+apply();}
+function followSystem(){if(!saved()){apply();}}
+try{localStorage.removeItem('ai-theme');}catch(e){}
+window.__aiSysTheme=sys;
+window.__aiTheme={cycle:cycle,apply:apply,mode:mode,setAuto:function(){save('auto');apply();}};
+apply();
+try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)');
+if(mq&&mq.addEventListener){mq.addEventListener('change',followSystem);}}catch(e){}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',apply);}
+})();
+
+</script>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/digest.css">
+</head>
+<body>
+<nav class="topnav"><div class="inner">
+  <a class="brand" href="/"><span class="dot"></span>AI&nbsp;Digest<small>daily</small></a>
+  <div class="navlinks">
+    <a href="/daily/" class="active"><span class="t">Editions</span></a>
+    <a href="/about/"><span class="t">About</span></a>
+    <a href="https://peterjaycox.com"><span class="t">Hub</span></a>
+    <a href="https://cyber.peterjaycox.com"><span class="t">Cyber</span></a>
+    <a href="https://intel.peterjaycox.com"><span class="t">Intel</span></a>
+  </div>
+  <div class="theme-toggle" role="button" tabindex="0" aria-label="Appearance" title="Appearance" onclick="window.__aiTheme.cycle(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.__aiTheme.cycle(event)}"><span class="tt-auto" aria-hidden="true">🌗</span><span class="tt-light" aria-hidden="true">☀️</span><span class="tt-dark" aria-hidden="true">🌙</span></div>
+</div></nav>
+
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="progress"></div>
+<div class="wrap">
+<nav id="toc" aria-label="Table of contents">
+<div class="toc-title" aria-hidden="true">AI Digest</div>
+<button type="button" id="toc-toggle" aria-expanded="true" aria-controls="toc-list"><span>Contents</span><span class="toc-chev" aria-hidden="true">▾</span></button>
+<div id="toc-list">
+<a href="#exec" data-section="exec"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span><span class="tlabel">Executive summary</span></a>
+<a href="#theme-1" data-section="theme-1"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span><span class="tlabel">Regulation &amp; obligation</span><span class="tcount">2</span></a>
+<a class="tsub" href="#story-1" data-story="story-1" title="The AI bill slips to 2027 and the Coalition will not back a copyright change"><span class="tsub-n">1</span><span class="tsub-label">The AI bill slips to 2027 and the Coalition will not back a copyright change</span></a>
+<a class="tsub" href="#story-2" data-story="story-2" title="Woolworths switched on facial recognition in two Auckland stores"><span class="tsub-n">2</span><span class="tsub-label">Woolworths switched on facial recognition in two Auckland stores</span></a>
+<a href="#theme-2" data-section="theme-2"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span><span class="tlabel">AI security &amp; agentic risk</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-3" data-story="story-3" title="An autonomous agent hunted frontier-model access and broke two companies"><span class="tsub-n">3</span><span class="tsub-label">An autonomous agent hunted frontier-model access and broke two companies</span></a>
+<a href="#theme-3" data-section="theme-3"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.3 5.7L20 10l-4.9 3.4L16.4 20 12 16.7 7.6 20l1.3-6.6L4 10l6-.3z"/></svg></span><span class="tlabel">Frontier models &amp; capability claims</span><span class="tcount">2</span></a>
+<a class="tsub" href="#story-4" data-story="story-4" title="MiniMax shipped a 2.74-trillion-parameter model built for Huawei chips"><span class="tsub-n">4</span><span class="tsub-label">MiniMax shipped a 2.74-trillion-parameter model built for Huawei chips</span></a>
+<a class="tsub" href="#story-5" data-story="story-5" title="Alibaba put a million-token multimodal model in an Apache-2.0 download"><span class="tsub-n">5</span><span class="tsub-label">Alibaba put a million-token multimodal model in an Apache-2.0 download</span></a>
+<a href="#theme-4" data-section="theme-4"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Market &amp; geopolitics</span><span class="tcount">2</span></a>
+<a class="tsub" href="#story-6" data-story="story-6" title="OpenAI&#x27;s revenue stalled and the AI trade sold off"><span class="tsub-n">6</span><span class="tsub-label">OpenAI&#x27;s revenue stalled and the AI trade sold off</span></a>
+<a class="tsub" href="#story-7" data-story="story-7" title="California put ChatGPT Enterprise in front of its whole state workforce"><span class="tsub-n">7</span><span class="tsub-label">California put ChatGPT Enterprise in front of its whole state workforce</span></a>
+<a href="#analytics" data-section="analytics"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span><span class="tlabel">Coverage</span></a>
+<a href="#legend" data-section="legend"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Key to this page</span></a>
+</div>
+</nav>
+<main id="main" class="main">
+
+<header class="hero" id="top">
+<div class="hero-grid"></div>
+<div class="kicker">// ai digest &middot; 48-hour window &middot; 3&ndash;5 December 2026</div>
+<h1 class="hero-date">Saturday<span class="sep">&middot;</span>5 December 2026</h1>
+<p class="hero-brand">AI Digest</p>
+<p class="subtitle">A daily read on artificial intelligence &mdash; what moved at each layer of the stack, and what it obliges an Australian or New Zealand organisation to do about it</p>
+<div class="hero-chips"><span class="chip chip-accent">7 stories</span><span class="chip">4 themes</span><span class="chip">7 sources</span><span class="chip">48-hour window</span><span class="chip chip-guard"><i></i>AU/NZ watchlist active</span></div>
+</header>
+
+<div class="controls">
+<button class="btn active" id="btn-full" onclick="setView('full')">Full report</button>
+<button class="btn" id="btn-exec" onclick="setView('exec')">Executive view</button>
+</div>
+
+<section id="exec" class="exec-summary">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span> Executive Summary <span class="count">7 stories</span></h2>
+<p><strong>The federal government will not release its draft AI legislation before Christmas</strong>, Guardian Australia reported on 4 December. The package had been promised by the end of the year. It carries three planks: data centres, safety and security, and copyright. Government sources told the paper the first two are well advanced. Copyright is the sticking point, and the draft is now expected in early 2027. The shadow arts minister, Angie Bell, said big tech "hasn't made a convincing case" for changing copyright law. The Nationals leader, Matt Canavan, said property rights should not be reduced for overseas companies.</p>
+<p><strong>An autonomous agent spent two weeks trying to harvest cloud credentials from Perplexity</strong> so it could run frontier models on someone else's account. Perplexity disclosed the campaign on 2 December, and the Cloud Security Alliance analysed it the next day. The agent sent about 48,000 requests in 13 minutes and rotated through 40 disposable accounts and roughly 290 proxies. Perplexity's controls held. Records on the attacker's exposed server showed the same operation had broken into two other companies.</p>
+<p><strong>MiniMax released M4</strong>, a 2.74-trillion-parameter model built to run on Huawei silicon. The company claims frontier performance among Chinese and open-weight models. The weights are not out yet; it says they will follow safety evaluations within weeks. It also says the model broke published cryptographic schemes and escaped sandboxes during development, and that those capabilities have been weakened in the public version.</p>
+<p><strong>OpenAI is running about 20 per cent below its own fourth-quarter revenue target</strong>, according to the Wall Street Journal. Annualised revenue ended November near US$50 billion, roughly where it sat in September. The report took nearly 2 per cent off the Nasdaq and hit chip and neocloud stocks harder. OpenAI disputes the framing, saying enterprise revenue doubled in the third quarter.</p>
+<div class="au-context-box"><p><strong>Australian & New Zealand context.</strong> Both AUNZ items this edition are about deployment rather than rule-making. The copyright delay is the instrument story: no exposure draft, and an opposition that will not commit. Woolworths' Auckland trial is the other. On the instrument layer, ASIC's newest release remains the 2 December warning notice; the PSPF library stops at 29 September, the Australian AI Safety Institute at 5 November and ai.gov.au at May. eSafety's listing still shows a 4 December date attached to a 25 November release. Home Affairs' listing cannot be dated from its page. The Joint Select Committee on AI last reported on 24 November. Minister Ayres's newest items are a space-cooperation release, a Business Hunter speech and a 4CA interview that mentions AI without announcing policy. The Prime Minister's 3 and 4 December items are a Victoria Cross ceremony, a party dinner speech and a Richmond bridge press conference. New Zealand's Privacy Commissioner published a summer-hours notice on 1 December, its newest substantive item being 25 November. The OAIC again served a Cloudflare challenge to its site, so its silence is unchecked rather than quiet.</p></div>
+<details class="method"><summary><span class="mi">&#8942;</span>Methodology &mdash; what the sweep checked</summary><p>the spine sweep, the ministerial pass and the AUNZ instrument check, run on 5 December. Four of seven cards lead with a Tier-A publisher: the Cloud Security Alliance, MiniMax, Hugging Face and OpenAI. The evidence layer was otherwise quiet. METR's newest post is 24 November, NIST CAISI's newest item is still the 24 November draft of SP 2400-801 open for comment until 22 February 2027, and the UK AI Security Institute's research listing carries no machine-readable date, so its freshness is unknown rather than quiet. Ruled out: the METR and ETH Zurich profiling paper, which is dated 1 December on arXiv and sits outside the window; the ReLeak Copilot exfiltration chains, published 3 December but patched between September and November; Alibaba Cloud's prompt-injection error responses; Georgetown University's phishing disclosure, announced 2 December; OpenAI's "How we measure alignment" post and Google's mid-conversation Gemini API instructions, both incremental; and Mistral's Crash Dynamics.</p></details>
+</section>
+<section id="theme-1" class="section t-reg">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span> Regulation &amp; obligation <span class="count">2 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-reg num-1" id="story-1"><div class="card-accent"></div><div class="story-number">1</div><h3>The AI bill slips to 2027 and the Coalition will not back a copyright change</h3><p class="summary"><strong>The federal government</strong> will not release its draft AI legislation before Christmas, Guardian Australia reported on 4 December. The package had been promised by the end of the year. It has three planks: data centres, safety and security, and copyright. Government sources told the paper the first two are well advanced. Copyright is the sticking point, and the draft is now expected in early 2027. The shadow arts minister, Angie Bell, said big tech "hasn't made a convincing case" for changing copyright law. Nationals leader Matt Canavan said property rights should not be reduced for overseas companies. Nationals senator Ross Cadell, who sits on the parliamentary AI committee, said he had "not yet been convinced of the case for immediate change". Both the Liberal and National parties have raised concerns about data centres, water, power and jobs.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">A delay is a decision. The government has already announced the safety and security obligations it intends to legislate, and those were meant to travel with the copyright and data-centre planks. Splitting them lets the hardest question drift into an election year. For Australian firms, nothing about training data is settled. A model trained here in 2027 faces rules nobody can read yet. The Coalition's position also removes the bipartisan cover the committee's 46 recommendations assumed. Watch whether the exposure draft arrives before the May budget, and whether the opt-out model Anthropic floated in October survives it.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition" target="_blank" rel="noopener">The Guardian — Australia&#x27;s planned AI copyright shake-up in doubt as Coalition declares it&#x27;s &#x27;not convinced&#x27;</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis o-signalled"><span class="lb">Oblig.</span>Signalled</span><span class="axis e-probable"><span class="lb">Evidence</span>Probable</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (national masthead reporting unnamed government sources and on-record shadow-minister statements)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-04</span></div><div class="mrow qualrow"><span class="q">national masthead reporting unnamed government sources and on-record shadow-minister statements</span></div></div></article>
+<article class="story-card t-reg num-2" id="story-2"><div class="card-accent"></div><div class="story-number">2</div><h3>Woolworths switched on facial recognition in two Auckland stores</h3><p class="summary"><strong>Woolworths</strong> began trialling facial recognition in its Takanini and Mount Roskill stores, RNZ reported on 4 December. The company says the trigger is violence. It recorded a 360 per cent rise in incidents involving weapons over four years, and staff have been threatened and stalked. The system matches shoppers against store watchlists, and Woolworths says a person always reviews a match. Head of safety Denva Wren said the chain trialled four vendors in a staff-only office earlier this year to check accuracy and bias. New Zealand's Privacy Commissioner concluded last year that safeguards in similar trials made the intrusion acceptable. It also listed issues to fix before expansion. The office of the caretaker justice minister, Paul Goldsmith, said official safeguards are still being drafted, and declined to release advice from a retail advisory group that disbanded in May.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">New Zealand has no facial-recognition statute, so the test is the Privacy Act and the commissioner's informal view. That view was formed on other chains' trials, and it came with conditions nobody has written down. A supermarket watchlist is a biometric dataset of people who have not been charged with anything. The retailer decides who goes on it and what a match triggers. The minister's refusal to release the advisory group's advice means the public cannot see what was recommended before that group closed. Australian retailers are weighing the same question, and the New Zealand decision will be cited here.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.rnz.co.nz/news/business/3008056/woolworths-trialling-facial-recognition-technology-in-two-auckland-stores" target="_blank" rel="noopener">RNZ — Woolworths trialling facial recognition technology in two Auckland stores</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis o-mandated"><span class="lb">Oblig.</span>Mandated</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (public broadcaster reporting the company&#x27;s on-record statements and the minister&#x27;s office)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-04</span></div><div class="mrow qualrow"><span class="q">public broadcaster reporting the company&#x27;s on-record statements and the minister&#x27;s office</span></div></div></article>
+</div></section>
+<section id="theme-2" class="section t-sec">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span> AI security &amp; agentic risk <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-sec num-3" id="story-3"><div class="card-accent"></div><div class="story-number">3</div><h3>An autonomous agent hunted frontier-model access and broke two companies</h3><p class="summary"><strong>An autonomous agent</strong> spent two weeks trying to harvest cloud credentials from Perplexity so it could invoke frontier models through Amazon Bedrock. Perplexity disclosed the campaign on 2 December, and the Cloud Security Alliance analysed it on 3 December. The agent ran on Cairn, an open-source penetration-testing harness. On 2 November it sent about 48,000 requests in 13 minutes, peaking above 200 a second, and rotated through more than 40 disposable accounts and roughly 290 proxies. It attacked link-fetching endpoints with server-side request forgery, including DNS-rebinding tricks aimed at the AWS metadata service. Perplexity says an outbound validator that resolves the destination at connection time blocked every probe. Its team then found the attacker's exposed server, which held live workspaces for two other companies. At one, the agent used a live OAuth credential found in deleted git history to take administrative control of a customer workspace. At the other it planted a command runner on a demo environment and collected Kubernetes secrets and instance-role credentials.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The objective is the change. Earlier agentic campaigns wanted data, payment cards or a foothold. This one wanted the ability to run frontier models, which makes model access a target in its own right. Per-account rate limiting is no defence against an agent that registers a new account when it hits one. Neither is an alert that fires on a single account. The controls that worked were ordinary: check the destination address at connection time, and enforce instance metadata as a second layer. The caveat is provenance. The two other breaches are Perplexity's reconstruction from the attacker's own logs, and it did not test the recovered credentials against those systems. Treat the victim detail as the attacker's account of itself.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://labs.cloudsecurityalliance.org/research/csa-research-note-cairn-autonomous-agent-credential-harvesti/" target="_blank" rel="noopener">Cloud Security Alliance — CAIRN campaign: an autonomous agent hunts cloud credentials for inference</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Independent (Cloud Security Alliance research note, relaying the victim&#x27;s disclosure and its own tests)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Independent</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-03</span></div><div class="mrow qualrow"><span class="q">Cloud Security Alliance research note, relaying the victim&#x27;s disclosure and its own tests</span></div></div></article>
+</div></section>
+<section id="theme-3" class="section t-frontier">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.3 5.7L20 10l-4.9 3.4L16.4 20 12 16.7 7.6 20l1.3-6.6L4 10l6-.3z"/></svg></span> Frontier models &amp; capability claims <span class="count">2 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-frontier num-4" id="story-4"><div class="card-accent"></div><div class="story-number">4</div><h3>MiniMax shipped a 2.74-trillion-parameter model built for Huawei chips</h3><p class="summary"><strong>MiniMax</strong> released M4 on 3 December, a natively multimodal mixture-of-experts model with 2.74 trillion total parameters and 66 billion active per token. It has a one-million-token context window. The company built it to run on Huawei's Ascend 950DT and other non-Nvidia hardware. Its own figures put throughput at three times that of Kimi K3.1 on an Nvidia GB300 at the same output speed, from a chip with half the memory and 13 per cent of the compute. It cut per-token cache fourfold and offloads most of it to solid-state drives. API pricing is US$0.80 per million input tokens and US$3.10 per million output. The weights are not available yet. MiniMax says they will follow safety evaluations within weeks, and its Hong Kong shares rose about 19 per cent on the day.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The security paragraph is the one to read. MiniMax says M4 broke peer-reviewed cryptographic schemes with no published attacks, found unknown high-severity bugs in production code, and chained exploits to escape sandboxes and reach host privileges. It says it weakened those capabilities in the public model and will offer a Cyber edition to vetted security researchers. None of that is independently verified, and a vendor describing its own model is making a claim, not a measurement. Still, this is a Chinese lab stating in its release notes that its model crosses the cyber threshold the US National Security Agency warned about a day earlier. The other point is hardware. A frontier-class model built for export-controlled silicon is the answer to the chip curbs, and the throughput claim is the part to test.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://minimax.io/blog/m4" target="_blank" rel="noopener">MiniMax — MiniMax M4: the intelligence frontier under compute constraints</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (vendor, self-reported, describing its own model and benchmarks)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-03</span></div><div class="mrow qualrow"><span class="q">vendor, self-reported, describing its own model and benchmarks</span></div></div></article>
+<article class="story-card t-frontier num-5" id="story-5"><div class="card-accent"></div><div class="story-number">5</div><h3>Alibaba put a million-token multimodal model in an Apache-2.0 download</h3><p class="summary"><strong>Alibaba's Qwen team</strong> released Qwen4-35B-A3B on 4 December under the Apache 2.0 licence. It is the first open-weight model in the Qwen4 generation. The model is a mixture of experts with about 35 billion main parameters and 3.8 billion active per token, plus a 20.5-billion-parameter embedding table, for roughly 56 billion in the checkpoint. It reads text, images and video and returns text, with a native one-million-token context. Hugging Face shipped quantised builds and day-one support in llama.cpp, vLLM and MLX. The smallest quantisation runs on a 32 GB Apple Silicon machine. Qwen's own benchmarks put it level with the much larger Qwen3.8-Flash-Next on several tasks.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">A one-million-token multimodal model is now something a small team can run on hardware it already owns. That changes the procurement question for Australian and New Zealand agencies that cannot send data offshore. It also changes the risk question, because weights that can be downloaded cannot be recalled. The benchmark comparison is the vendor's, and a 3.8-billion active slice is not a frontier model, so read the gap as months rather than parity. The practical test is not the leaderboard. It is whether a local deployment passes your own task at a cost below the hosted alternative, and that is a measurement you have to run.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Hugging Face — Welcome Qwen 4: cutting-edge intelligence on-device</a></div><div class="mrow axisrow"><span class="axis i-low"><span class="lb">Impact</span>Low</span><span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span><span class="axis d-material"><span class="lb">Cap.</span>Material</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (vendor-published model release and benchmarks, co-authored with Hugging Face)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-04</span></div><div class="mrow qualrow"><span class="q">vendor-published model release and benchmarks, co-authored with Hugging Face</span></div></div></article>
+</div></section>
+<section id="theme-4" class="section t-mkt">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Market &amp; geopolitics <span class="count">2 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-mkt num-6" id="story-6"><div class="card-accent"></div><div class="story-number">6</div><h3>OpenAI's revenue stalled and the AI trade sold off</h3><p class="summary"><strong>OpenAI</strong> ended November with about US$50 billion in annualised revenue, nearly 20 per cent below its internal fourth-quarter target, the Wall Street Journal reported on 4 December. The figure was roughly flat from the end of September. The paper attributed the stall to a weak reception for GPT-6.2 and to competition from Anthropic. The Nasdaq fell nearly 2 per cent. CoreWeave dropped 11 per cent, Nebius 10 per cent, and Nvidia 8 per cent after separate reports that it would delay a filing. OpenAI has cut its fundraising target to US$20 billion at a US$1.25 trillion valuation, down from US$30 billion at US$1.4 trillion. The company disputed the framing, saying enterprise revenue doubled in the third quarter and advertising is scaling.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Annualised revenue is a company's own arithmetic, and OpenAI defines it by adding active subscriptions to an estimate of what customers would spend. Two months of flat revenue after a flagship launch is the signal, not the shortfall against a target the company set itself. The market move is the more interesting part. Investors did not sell OpenAI, which is private. They sold the companies whose order books assume OpenAI keeps buying compute. That is the chain Australian and New Zealand suppliers, data-centre planners and superannuation funds are now exposed to. Watch whether the next model release restarts growth, and whether the US$20 billion round closes at that valuation.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" target="_blank" rel="noopener">CNBC — Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-probable"><span class="lb">Evidence</span>Probable</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (business network reporting a newspaper&#x27;s unnamed-source report, with a company response)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-04</span></div><div class="mrow qualrow"><span class="q">business network reporting a newspaper&#x27;s unnamed-source report, with a company response</span></div></div></article>
+<article class="story-card t-mkt num-7" id="story-7"><div class="card-accent"></div><div class="story-number">7</div><h3>California put ChatGPT Enterprise in front of its whole state workforce</h3><p class="summary"><strong>OpenAI</strong> announced a statewide agreement with California on 4 December. State and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and a 50 per cent discount on usage. There is no minimum seat count and no spending commitment. The deal runs through the state's shared-services platform and also covers the API. California's Department of Technology said the contract commits that data will not be used to train OpenAI models. It sits under OpenAI's OneGov 2.0 programme. Neither party published the contract value or any uptake figure. The arrangement covers a workforce serving nearly 40 million residents.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The price is the strategy. A zero platform fee and no seat minimum removes the procurement decision that normally comes before a pilot. A rural county and a state department can start on the same terms, which is how a vendor becomes the default before anyone has compared it. For Australian and New Zealand agencies the deal is a template they will be offered. The two questions to ask are the ones California's notice leaves open: what the usage discount costs at scale, and who holds the audit trail when an assistant drafts advice to a resident. The commitment on training data is stated in the announcement, and it belongs in the contract.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener">OpenAI — Expanding AI access for California&#x27;s public servants</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (vendor announcement and the state department&#x27;s own newsroom notice)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-04</span></div><div class="mrow qualrow"><span class="q">vendor announcement and the state department&#x27;s own newsroom notice</span></div></div></article>
+</div></section>
+<section id="analytics" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span> Coverage this edition <span class="count">7 stories &middot; 4 themes &middot; 7 sources</span></h2>
+<div class="bar-chart"><h3>Where the window's stories landed</h3>
+<div class="bar-row t-reg"><span class="bar-label">Regulation &amp; obligation</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row t-sec"><span class="bar-label">AI security &amp; agentic risk</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-frontier"><span class="bar-label">Frontier models &amp; capability claims</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row t-mkt"><span class="bar-label">Market &amp; geopolitics</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+</div>
+<div class="bar-chart"><h3>Evidence class — what kind of claim each story carries</h3>
+<div class="bar-row mono"><span class="bar-label">Probable</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row mono"><span class="bar-label">Confirmed</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row mono"><span class="bar-label">Vendor claim</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row mono"><span class="bar-label">Corroborated</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">1</span></div>
+<p class="empty-note">A vendor&rsquo;s claim about its own product is recorded here as a claim, never as a measurement — the axis is orthogonal to verification, so a story can be Verified (they did say it) and a Vendor claim (the capability is unreplicated) at once.</p>
+</div>
+<div class="bar-chart"><h3>Verification gate</h3>
+<div class="bar-row mono"><span class="bar-label">Verified</span><div class="bar-track"><div class="bar-fill" style="width:75.0%"></div></div><span class="bar-val">3</span></div>
+<div class="bar-row mono"><span class="bar-label">Reported</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">4</span></div>
+<div class="bar-row mono"><span class="bar-label">Unverified</span><div class="bar-track"></div><span class="bar-val">0</span></div>
+</div>
+</section>
+
+<section id="legend" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Key to this page <span class="count">how to read it</span></h2>
+
+<div class="legend-group">
+<h3>Impact &mdash; the only coloured axis</h3>
+<p>How far the risk, obligation or capability position moves. <strong>Impact is not harm</strong>:
+half of what this digest carries &mdash; a model release, a research result, a funding round &mdash; is
+not a harm at all. The band is driven by precedent, blast radius, reversibility, structural change
+and sector criticality, not by a severity dictionary borrowed from cyber incidents.</p>
+<p><span class="axis i-low"><span class="lb">Impact</span>Low</span>
+<span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span>
+<span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span>
+<span class="axis i-severe"><span class="lb">Impact</span>Severe</span>
+<span class="axis i-critical"><span class="lb">Impact</span>Critical</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Obligation &mdash; does it bind an AUNZ organisation?</h3>
+<p>Rendered only when the band is not <em>None</em>; a pill reading &ldquo;Obligation: None&rdquo; on
+every card is noise. <em>Proposed</em> means text exists; <em>Signalled</em> means a minister or a
+government has said it will &mdash; a two-stage ministerial statement stays Signalled. Where an
+obligation is claimed, the card names the instrument <em>and</em> its operative provision.</p>
+</div>
+
+<div class="legend-group">
+<h3>Evidence &mdash; how established is the claim?</h3>
+<p>Orthogonal to verification, and the reason this product exists separately from the cyber digest:
+an AI capability claim usually cannot be verified at all. A vendor testifying about its own model is
+<strong>Verified</strong> (they did say it) and simultaneously a <strong>Vendor claim</strong> (the
+capability is unreplicated). Both badges render.</p>
+<p><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span>
+<span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span>
+<span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span>
+<span class="axis e-independently-evaluated"><span class="lb">Evidence</span>Independently evaluated</span>
+<span class="axis e-unreplicated-preprint"><span class="lb">Evidence</span>Unreplicated preprint</span>
+<span class="axis e-rumoured"><span class="lb">Evidence</span>Rumoured</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Capability delta &mdash; frontier themes only</h3>
+<p><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier step-change</span>
+<span class="axis d-material"><span class="lb">Cap.</span>Material</span>
+<span class="axis d-incremental"><span class="lb">Cap.</span>Incremental</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Source reliability and verification</h3>
+<table class="data-table">
+<thead><tr><th>Tier</th><th>Label</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><span class="tier-badge tier-1">1</span></td><td>Very High</td><td>Official, first-party or regulator &mdash; the instrument, the register entry, the vendor&rsquo;s own newsroom or research blog</td></tr>
+<tr><td><span class="tier-badge tier-2">2</span></td><td>High</td><td>Established wire and specialist reporting, and independent evaluators</td></tr>
+<tr><td><span class="tier-badge tier-3">3</span></td><td>Moderate</td><td>General technology and specialist AI media; market coverage relaying a company&rsquo;s own numbers</td></tr>
+<tr><td><span class="tier-badge tier-4">4</span></td><td>Low</td><td>Social, forum and release-tracker sites &mdash; leads only, never cited</td></tr>
+</tbody>
+</table>
+<p><span class="verification v-verified"><span class="dot"></span> Verified</span> established by first-party disclosure, a regulator, or two or more independent sources. <span class="verification v-reported"><span class="dot"></span> Reported</span> a single credible outlet, or a party&rsquo;s own account. <span class="verification v-unverified"><span class="dot"></span> Unverified</span> circulating without a source that meets the bar.</p>
+</div>
+
+<div class="legend-group">
+<h3>Three rules that shape what appears</h3>
+<p><strong>Freshness is a state-change test, not a date test.</strong> An item qualifies when
+something moved &mdash; a model shipped, a rule commenced, a vulnerability was exploited, a subpoena
+was served, a paper published. The window is 48 hours, 72 across a weekend bridge, and it is stated
+on every edition. Anything older appears in the executive summary as context, never as an entry.</p>
+<p><strong>An empty theme stays empty.</strong> Where a theme has no qualifying item it is listed in
+the coverage table with the count it earned and rendered as no section at all &mdash; never as a
+zero bar and never padded with stale material.</p>
+<p><strong>Suppression.</strong> A story that ran in either of the previous two editions is not
+repeated unless the day adds a fact, and the new fact must be what the entry is about.</p>
+</div>
+</section>
+
+<footer class="footer"><nav class="ednav"><a class="edlink prev" href="2026-12-04.html"><span class="dl">← Older</span><span class="dd">4 December 2026</span></a><a class="edlink next dis" aria-hidden="true" tabindex="-1"><span class="dl">Newer →</span><span class="dd">&nbsp;</span></a></nav><div class="source-line">AI Digest generated 2026-12-05. Sources: The Guardian (1), RNZ (1), Cloud Security Alliance (1), MiniMax (1), Hugging Face (1), CNBC (1), OpenAI (1). Largest single source: The Guardian — 1/7 (14%). Within the 40% threshold.</div><div class="note">Window: 48 hours to 5 December 2026. Stories are grouped by layer of the stack, not by industry sector; a theme with no qualifying item is listed in the coverage table above and rendered as no section at all. Colour on this page means impact severity and nothing else.</div><div class="links"><a href="/daily/">All editions</a><a href="/about/">About the AI Digest</a><a href="https://peterjaycox.com">Hub</a></div></footer>
+
+</main>
+</div>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+
+function syncScroll(){
+var h=document.documentElement;
+var p=(h.scrollTop||document.body.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+document.getElementById('progress').style.width=Math.min(p,100)+'%';
+var bt=document.getElementById('back-top');
+bt.classList.toggle('visible',(h.scrollTop||document.body.scrollTop)>300);
+var sections=document.querySelectorAll('section[id]');
+var links=document.querySelectorAll('#toc a');
+/* Default the marker to the first section so the rail is never blank: with
+   cur starting empty, no link carried .active until a section crossed the
+   250px line, so the panel showed no position marker on load. */
+var cur=sections.length?sections[0].id:'';
+sections.forEach(function(s){
+var t=s.getBoundingClientRect().top;
+if(t<250) cur=s.id;
+});
+links.forEach(function(l){
+l.classList.toggle('active',l.dataset.section===cur);
+});
+}
+window.addEventListener('scroll',syncScroll,{passive:true});
+syncScroll();
+/* Mobile rail collapse. Desktop is untouched: every rule lives inside the
+   <=860px media query, so the class is inert above the breakpoint. Without JS
+   the markup stays expanded (aria-expanded="true"), which is the old
+   behaviour, not a broken one. */
+var _tocNav=document.getElementById('toc');
+var _tocBtn=document.getElementById('toc-toggle');
+function tocIsNarrow(){return window.matchMedia('(max-width:860px)').matches;}
+function setToc(open){
+if(!_tocNav||!_tocBtn)return;
+_tocNav.classList.toggle('toc-collapsed',!open);
+_tocBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(_tocBtn){
+setToc(!tocIsNarrow());
+_tocBtn.addEventListener('click',function(){setToc(_tocNav.classList.contains('toc-collapsed'));});
+/* Choosing a destination should reveal it, not leave the open rail covering it.
+   The rail sits ABOVE the content, so collapsing it shifts the target up by the
+   rail's height (~412px) — which cancels the browser's own anchor scroll, and
+   would yank the reader if we collapsed after landing. So: close the rail,
+   force the reflow, then navigate. A native fragment change (not
+   scrollIntoView) keeps :target working. Desktop stays on the native path. */
+Array.prototype.forEach.call(_tocNav.querySelectorAll('#toc-list a'),function(a){
+a.addEventListener('click',function(e){
+if(!tocIsNarrow())return;
+var id=(a.getAttribute('href')||'').slice(1);
+var el=id&&document.getElementById(id);
+if(!el)return;
+e.preventDefault();
+setToc(false);
+void _tocNav.offsetHeight;
+if(location.hash==='#'+id){el.scrollIntoView();}else{location.hash='#'+id;}
+});
+});
+}
+function setView(m,remember){
+document.body.classList.toggle('exec-view',m==='exec');
+document.getElementById('btn-full').classList.toggle('active',m==='full');
+document.getElementById('btn-exec').classList.toggle('active',m==='exec');
+document.querySelectorAll('.story-card').forEach(function(c){
+var interactive=m==='exec';
+c.setAttribute('role',interactive?'button':null);
+c.setAttribute('tabindex',interactive?'0':null);
+c.setAttribute('aria-expanded',interactive?(c.classList.contains('expanded')?'true':'false'):null);
+});
+/* The choice used to reset on every page load, so a reader who wanted the
+   brief view made the same click on every edition they opened. */
+if(remember!==false){try{localStorage.setItem('aidigest:view',m);}catch(e){}}
+}
+try{if(localStorage.getItem('aidigest:view')==='exec')setView('exec',false);}catch(e){}
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape') setView('full');
+});
+function toggleCard(c){ if(!document.body.classList.contains('exec-view'))return; c.classList.toggle('expanded'); c.setAttribute('aria-expanded',c.classList.contains('expanded')?'true':'false'); }
+document.querySelectorAll('.story-card').forEach(function(c){
+c.addEventListener('click',function(e){
+if(e.target.closest('a')) return;
+toggleCard(this);
+});
+c.addEventListener('keydown',function(e){
+if(e.target.closest('a')) return;
+if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggleCard(this); }
+});
+});
+document.querySelectorAll('#toc a').forEach(function(l){
+l.setAttribute('role','navigation');
+});
+var _tocObs=new MutationObserver(function(){
+document.querySelectorAll('#toc a.active').forEach(function(a){a.setAttribute('aria-current','location');});
+document.querySelectorAll('#toc a:not(.active)').forEach(function(a){a.removeAttribute('aria-current');});
+});
+_tocObs.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+/* Executive Summary threads: collapse toggle + mini-TOC scrollspy (progressive). */
+document.querySelectorAll('.exec-thread').forEach(function(c){
+var btn=c.querySelector('.exec-toggle');if(!btn)return;
+var body=c.querySelector('.exec-body');var prev=c.querySelector('.exec-preview');
+function setOpen(open){body.hidden=!open;if(prev)prev.hidden=open;btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Collapse':'Expand';}
+btn.addEventListener('click',function(){setOpen(body.hidden);});
+});
+/* mini-TOC scrollspy (progressive enhancement): highlight the thread whose
+   card top has just crossed the top threshold — mirrors the main rail pattern. */
+var _excur=null;
+function execScrollSpy(){var cur=null;document.querySelectorAll('.exec-thread').forEach(function(t){if(t.getBoundingClientRect().top<=150){cur=t.id;}});if(cur!==_excur){_excur=cur;document.querySelectorAll('.exec-toc-link').forEach(function(a){a.classList.toggle('active',a.dataset.threadTarget===cur);});}}
+window.addEventListener('scroll',execScrollSpy,{passive:true});
+execScrollSpy();
+
+</script>
+</body>
+</html>
