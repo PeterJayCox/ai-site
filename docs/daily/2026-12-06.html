@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Digest — 6 December 2026</title>
+<meta name="description" content="5 stories across 4 themes in the 4&amp;ndash;6 December 2026 window, with an Australian and New Zealand read.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+
+/* Appearance: three states, default = auto (follows the OS). Click cycles
+   auto -> pin -> the other pin -> auto; Shift-click returns to auto. Pinned
+   choice lives in `ai-theme2`; the legacy `ai-theme` key is discarded. */
+(function(){var d=document.documentElement;
+function sys(){try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}catch(e){return 'dark';}}
+function saved(){try{var s=localStorage.getItem('ai-theme2');return (s==='light'||s==='dark')?s:null;}catch(e){return null;}}
+function mode(){return saved()||'auto';}
+function save(m){try{if(m==='auto'){localStorage.removeItem('ai-theme2');}else{localStorage.setItem('ai-theme2',m);}}catch(e){}}
+function label(m){var b=document.querySelector('.theme-toggle');if(!b){return;}
+var t={auto:'Appearance: auto \u2014 follows your system ('+sys()+'). Click to cycle auto \u2192 light \u2192 dark.',
+light:'Appearance: light (pinned). Shift-click to follow your system again.',
+dark:'Appearance: dark (pinned). Shift-click to follow your system again.'}[m];
+if(t){b.setAttribute('title',t);b.setAttribute('aria-label',t);}}
+function apply(){var m=mode();d.setAttribute('data-theme',m==='auto'?sys():m);d.setAttribute('data-theme-mode',m);label(m);}
+/* Cycle visits all three states, always flipping away from what is on screen
+   first: auto -> a pin (opposite of the current look) -> the other pin -> auto. */
+function cycle(ev){var m=mode();
+if(ev&&ev.shiftKey){save('auto');}
+else if(m==='auto'){save(sys()==='dark'?'light':'dark');}
+else if(m===sys()){save('auto');}
+else{save(m==='light'?'dark':'light');}
+apply();}
+function followSystem(){if(!saved()){apply();}}
+try{localStorage.removeItem('ai-theme');}catch(e){}
+window.__aiSysTheme=sys;
+window.__aiTheme={cycle:cycle,apply:apply,mode:mode,setAuto:function(){save('auto');apply();}};
+apply();
+try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)');
+if(mq&&mq.addEventListener){mq.addEventListener('change',followSystem);}}catch(e){}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',apply);}
+})();
+
+</script>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/digest.css">
+</head>
+<body>
+<nav class="topnav"><div class="inner">
+  <a class="brand" href="/"><span class="dot"></span>AI&nbsp;Digest<small>daily</small></a>
+  <div class="navlinks">
+    <a href="/daily/" class="active"><span class="t">Editions</span></a>
+    <a href="/about/"><span class="t">About</span></a>
+    <a href="https://peterjaycox.com"><span class="t">Hub</span></a>
+    <a href="https://cyber.peterjaycox.com"><span class="t">Cyber</span></a>
+    <a href="https://intel.peterjaycox.com"><span class="t">Intel</span></a>
+  </div>
+  <div class="theme-toggle" role="button" tabindex="0" aria-label="Appearance" title="Appearance" onclick="window.__aiTheme.cycle(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.__aiTheme.cycle(event)}"><span class="tt-auto" aria-hidden="true">🌗</span><span class="tt-light" aria-hidden="true">☀️</span><span class="tt-dark" aria-hidden="true">🌙</span></div>
+</div></nav>
+
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="progress"></div>
+<div class="wrap">
+<nav id="toc" aria-label="Table of contents">
+<div class="toc-title" aria-hidden="true">AI Digest</div>
+<button type="button" id="toc-toggle" aria-expanded="true" aria-controls="toc-list"><span>Contents</span><span class="toc-chev" aria-hidden="true">▾</span></button>
+<div id="toc-list">
+<a href="#exec" data-section="exec"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span><span class="tlabel">Executive summary</span></a>
+<a href="#theme-1" data-section="theme-1"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span><span class="tlabel">Regulation &amp; obligation</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-1" data-story="story-1" title="The King published ten AI principles, and the labs that wrote them are the ones being asked to behave"><span class="tsub-n">1</span><span class="tsub-label">The King published ten AI principles, and the labs that wrote them are the ones being asked to behave</span></a>
+<a href="#theme-2" data-section="theme-2"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span><span class="tlabel">AI security &amp; agentic risk</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-2" data-story="story-2" title="OpenAI and Anthropic say their own models found flaws in internet cryptography"><span class="tsub-n">2</span><span class="tsub-label">OpenAI and Anthropic say their own models found flaws in internet cryptography</span></a>
+<a href="#theme-3" data-section="theme-3"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span><span class="tlabel">Infrastructure &amp; compute</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-3" data-story="story-3" title="Fujitsu says reshaping an open model made it eleven times faster on long documents"><span class="tsub-n">3</span><span class="tsub-label">Fujitsu says reshaping an open model made it eleven times faster on long documents</span></a>
+<a href="#theme-4" data-section="theme-4"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Market &amp; geopolitics</span><span class="tcount">2</span></a>
+<a class="tsub" href="#story-4" data-story="story-4" title="Nvidia missed its quarterly filing and found weaknesses in its own controls"><span class="tsub-n">4</span><span class="tsub-label">Nvidia missed its quarterly filing and found weaknesses in its own controls</span></a>
+<a class="tsub" href="#story-5" data-story="story-5" title="MI6&#x27;s chief asked AI developers to open their models to testing before release"><span class="tsub-n">5</span><span class="tsub-label">MI6&#x27;s chief asked AI developers to open their models to testing before release</span></a>
+<a href="#analytics" data-section="analytics"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span><span class="tlabel">Coverage</span></a>
+<a href="#legend" data-section="legend"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Key to this page</span></a>
+</div>
+</nav>
+<main id="main" class="main">
+
+<header class="hero" id="top">
+<div class="hero-grid"></div>
+<div class="kicker">// ai digest &middot; 48-hour window &middot; 4&ndash;6 December 2026</div>
+<h1 class="hero-date">Sunday<span class="sep">&middot;</span>6 December 2026</h1>
+<p class="hero-brand">AI Digest</p>
+<p class="subtitle">A daily read on artificial intelligence &mdash; what moved at each layer of the stack, and what it obliges an Australian or New Zealand organisation to do about it</p>
+<div class="hero-chips"><span class="chip chip-accent">5 stories</span><span class="chip">4 themes</span><span class="chip">5 sources</span><span class="chip">48-hour window</span><span class="chip chip-guard"><i></i>AU/NZ watchlist active</span></div>
+</header>
+
+<div class="controls">
+<button class="btn active" id="btn-full" onclick="setView('full')">Full report</button>
+<button class="btn" id="btn-exec" onclick="setView('exec')">Executive view</button>
+</div>
+
+<section id="exec" class="exec-summary">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span> Executive Summary <span class="count">5 stories</span></h2>
+<p><strong>OpenAI and Anthropic</strong> said on 5 December that researchers at each company had separately found weaknesses in some of the cryptography that protects the internet. Both found them while testing unreleased models. The US government referred to the discoveries in its 2 December advisory urging a faster move to post-quantum cryptography. The two companies said the flaws sit in mathematics that has always existed, that they do not affect NIST's post-quantum standards, and that they pose no immediate threat. They are not publishing their methods or the dates. Both are bringing their own migration forward to the first half of 2027.</p>
+<p><strong>Nvidia</strong> missed the deadline for its quarterly financial report and told the US regulator it had found material weaknesses in its internal controls. The filing went in after markets closed on 4 December, the first late 10-Q since 2006. The board is investigating whether the chief executive's relationship with a former Megaspeed executive broke US law or the company's export-control obligations. Shares fell almost 8 per cent on the day, after a 25 per cent fall in November.</p>
+<p><strong>The chief of MI6</strong> told the Doha Forum on 5 December to expect a period of broad, complex cyber disruption. Blaise Metreweli asked AI developers to give independent evaluators access before release, to put more money into defence, and to keep a human at the decision point. She said a model released anywhere can pose a risk everywhere, and that released weights cannot be recalled.</p>
+<p><strong>Fujitsu</strong> said on 4 December that it had reshaped two open-weight models and made them up to eleven times faster on long inputs. The measurements are the company's own, on four GPUs. It also trained a 35-billion-parameter Japanese model on the same design and reported it ahead of Google's Gemma 4 on 26 benchmarks.</p>
+<div class="au-context-box"><p><strong>Australian & New Zealand context.</strong> No AUNZ instrument moved in the window, but one is five days away. From 10 December, APP 1.7 to 1.9 require an Australian privacy policy to disclose when a computer program uses personal information to make a decision that could reasonably be expected to significantly affect a person's rights. The OAIC's guidance and flowchart were published on 30 September. Everything else was quiet. ASIC's newest release remains 2 December, the PSPF library 29 September, the Australian AI Safety Institute 5 November and ai.gov.au May. The Joint Select Committee on AI last reported on 24 November. eSafety's listing still pins a 4 December date to a 25 November release, and Home Affairs' listing cannot be dated from its page. Minister Ayres's newest items are space cooperation and a Hunter jobs package. The Prime Minister's newest release is a Richmond bridge announcement. New Zealand's Privacy Commissioner has published nothing substantive since 25 November.</p></div>
+<details class="method"><summary><span class="mi">&#8942;</span>Methodology &mdash; what the sweep checked</summary><p>the spine sweep, the ministerial pass and the AUNZ instrument check, run on 6 December. One card leads with a Tier-A publisher, OpenAI. The evidence layer was quiet: METR's newest post is 24 November, NIST CAISI's newest item is still the 24 November draft of SP 2400-801, and the UK AI Security Institute's listing carries no machine-readable date, so its freshness is unknown rather than quiet. Ruled out: the New York Times report on China-linked hackers using the Artex tool, first published on 24 November and re-reported by Reuters on 4 December; Google's MedGemma 2, dated 3 December on its own post; the US Justice Department's corporate AI guidance of 3 December; and the EU AI Act prohibitions that took effect on 2 December.</p></details>
+</section>
+<section id="theme-1" class="section t-reg">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span> Regulation &amp; obligation <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-reg num-1" id="story-1"><div class="card-accent"></div><div class="story-number">1</div><h3>The King published ten AI principles, and the labs that wrote them are the ones being asked to behave</h3><p class="summary"><strong>The Ditchley Foundation</strong> published the Dumfries House Principles on Artificial Intelligence on 4 December, at a reception at Buckingham Palace hosted by King Charles. Ten principles came out of a meeting the King convened at his Dumfries House estate in Scotland in September, attended by Nvidia, Google DeepMind, OpenAI and Anthropic among others. The principles hold that AI is an engine of human progress and that prudence at the frontier is common sense. They say it must serve people and the environment, and that power "carries responsibility and should not be unaccountable". The document says explicitly that its aim is not to prescribe a regulatory system. There is no enforcement mechanism, no reporting duty and no deadline.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Read it as a signal about timing. The King's own framing concedes that regulation will lag the technology, and the response is a moral framework rather than an instrument. That is worth knowing if you are waiting for the rulebook. An Australian or New Zealand agency planning against a mandatory regime should assume the frontier is governed by voluntary commitments for longer than the announcements suggest. The principles also hand procurement officers vocabulary without obligations, which is the weaker half of the deal. The test of whether they mean anything is whether the same companies publish evaluations against them. This week they promised human supervision and disclosed almost nothing.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai" target="_blank" rel="noopener">Ditchley Foundation — Ditchley launches the Dumfries House Principles on AI</a></div><div class="mrow axisrow"><span class="axis i-low"><span class="lb">Impact</span>Low</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (the convening foundation&#x27;s own publication, dated on the page)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-04</span></div><div class="mrow qualrow"><span class="q">the convening foundation&#x27;s own publication, dated on the page</span></div></div></article>
+</div></section>
+<section id="theme-2" class="section t-sec">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span> AI security &amp; agentic risk <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-sec num-2" id="story-2"><div class="card-accent"></div><div class="story-number">2</div><h3>OpenAI and Anthropic say their own models found flaws in internet cryptography</h3><p class="summary"><strong>OpenAI and Anthropic</strong> published a joint statement on 5 December saying researchers at each company had separately found weaknesses in some of the cryptography that protects the internet. Both found them while testing unreleased models. The companies said the flaws sit in the underlying mathematics and have always existed, that they do not affect NIST's post-quantum standards, and that they are not an immediate threat to the public. They reported the findings to the US government and consulted it on what to disclose and when. The government referred to the discoveries in the advisory it issued on 2 December. Neither company will publish its methods or the dates of the discoveries. Both have restricted access internally, added safeguards to their commercial and internal models, and pulled their own migration to post-quantum cryptography forward from several years out to the first half of 2027.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Read this as a disclosure story rather than a capability story. Two vendors who compete on safety said their models found something serious, then let a government decide when the public heard. That is a defensible sequence for a live cryptographic weakness, and it is also a sequence nobody outside the two companies can audit. The affected algorithms are unnamed, so a reader cannot tell which systems are exposed or how long a fix takes. What is verifiable is the timetable: both labs moved their own migration by years. That is a statement about how they read the risk. The practical instruction is the one the NSA already gave, and it does not depend on this finding being real. Inventory where public-key cryptography protects data that must stay secret for a decade, and start replacing it.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener">OpenAI — Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (joint statement published by two vendors, describing findings they will not release)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-05</span></div><div class="mrow qualrow"><span class="q">joint statement published by two vendors, describing findings they will not release</span></div></div></article>
+</div></section>
+<section id="theme-3" class="section t-inf">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span> Infrastructure &amp; compute <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-inf num-3" id="story-3"><div class="card-accent"></div><div class="story-number">3</div><h3>Fujitsu says reshaping an open model made it eleven times faster on long documents</h3><p class="summary"><strong>Fujitsu</strong> said on 4 December that it had converted two open-weight models to its own architecture and raised inference throughput by 11.4 and 9.3 times. The design, called PHOTON, parses text hierarchically rather than attending across every token, which the company says cuts the computation and memory a model needs at inference. The tests used four Nvidia B300 GPUs, inputs of about one million tokens, and a 15-to-1 input-to-output ratio with a 90 per cent cache hit rate. Accuracy on the two converted models held, Fujitsu said. It also trained a 35-billion-parameter Japanese model on the same architecture and reported a geometric mean of 56.5 across 26 benchmarks, against 37.6 for Google's Gemma 4 26B. Customer trials began the same day.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The multiple is the headline; the workload is the finding. A 90 per cent cache hit rate and a 15-to-1 input-to-output ratio describe a document-reading assistant, not a chat product. Ask what happens to throughput when the cache misses, because that is the number your bill runs on. The sovereignty claim is the part AUNZ buyers should price. If a private deployment of an open model needs one server rather than ten, the case for keeping data in the country changes, and so does the cost of refusing an offshore service. Both benchmark comparisons are Fujitsu's, on benchmarks Fujitsu chose, against a model Fujitsu also measured. Treat them as claims until someone reproduces them, and test on your own documents.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://global.fujitsu/en-global/pr/news/2026/12/04-02" target="_blank" rel="noopener">Fujitsu — Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span><span class="axis d-material"><span class="lb">Cap.</span>Material</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (vendor press release, self-measured benchmarks)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-04</span></div><div class="mrow qualrow"><span class="q">vendor press release, self-measured benchmarks</span></div></div></article>
+</div></section>
+<section id="theme-4" class="section t-mkt">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Market &amp; geopolitics <span class="count">2 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-mkt num-4" id="story-4"><div class="card-accent"></div><div class="story-number">4</div><h3>Nvidia missed its quarterly filing and found weaknesses in its own controls</h3><p class="summary"><strong>Nvidia</strong> told the US Securities and Exchange Commission on 4 December that it could not file its quarterly report on time. The filing said the board had identified material weaknesses in the company's internal control over financial reporting, and that the company had failed to set an appropriate tone at the top. An investigation opened on 8 November is examining whether the chief executive's relationship with a former Megaspeed executive breached US law, the company's code of conduct or export-control rules. It also covers a former executive vice-president's relationship with a sales leader at Super Micro. Nvidia said it would file within a five-day extension. It is the company's first late 10-Q since 2006.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Nvidia is the floor under the AI buildout, and this puts a question mark over the accounts rather than the chips. Material weakness is a term with a precise meaning: the controls that produce the numbers did not work. It is not a restatement, but it is a warning that one may follow. For anyone whose exposure runs through Nvidia, the sequence to watch is the 10-Q when it lands, then whether the audit committee's review reaches revenue recognition around China. Australian and New Zealand super funds hold the stock directly and through global index funds, so the risk is not confined to technology portfolios. The export-control thread is the one that could travel further than the share price, because it asks whether chips reached buyers they should not have.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" target="_blank" rel="noopener">CNBC — Nvidia delays 10-Q report, investigates ex-sales chief relationship</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (business network reporting the company&#x27;s own filing to the SEC, with the filing quoted at length)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-04</span></div><div class="mrow qualrow"><span class="q">business network reporting the company&#x27;s own filing to the SEC, with the filing quoted at length</span></div></div></article>
+<article class="story-card t-mkt num-5" id="story-5"><div class="card-accent"></div><div class="story-number">5</div><h3>MI6's chief asked AI developers to open their models to testing before release</h3><p class="summary"><strong>The chief of Britain's Secret Intelligence Service</strong> used her speech at the Doha Forum on 5 December to make three requests of AI developers. Blaise Metreweli asked them to give independent evaluators access before release rather than after, to direct more resources to defenders, and to keep a human at the decision point. She said a model released anywhere can pose a risk everywhere, and that open-weight releases are a one-way door because released models cannot be recalled. She put global spending on AI above £2 trillion a year and the UK AI Security Institute's budget at £80 million. She said MI6 is tracking risks where AI could speed access to chemical, biological or autonomous weapons.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">An intelligence chief naming evaluation access as a security requirement is a change of register rather than a new policy. The specific proposal is the one to watch: independent testing as a condition of release, "as we do with aviation and new medicines", applied to open weights as well as hosted models. That is a supply-side control, and it is exactly what the voluntary approach has avoided. Her funding comparison is the sharpest line in the speech. Defenders get 0.004 per cent of what is spent on the technology. None of it binds anyone. But Britain takes the G20 presidency next month, and its prime minister has said he wants an agreement ratified at the Manchester summit next November. Watch whether independent pre-release evaluation survives contact with the summit.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026" target="_blank" rel="noopener">GOV.UK — Speech by Blaise Metreweli, Chief of SIS, 5 December 2026</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (transcript of the speech published by the UK government, delivered 5 December)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-05</span></div><div class="mrow qualrow"><span class="q">transcript of the speech published by the UK government, delivered 5 December</span></div></div></article>
+</div></section>
+<section id="analytics" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span> Coverage this edition <span class="count">5 stories &middot; 4 themes &middot; 5 sources</span></h2>
+<div class="bar-chart"><h3>Where the window's stories landed</h3>
+<div class="bar-row t-reg"><span class="bar-label">Regulation &amp; obligation</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-sec"><span class="bar-label">AI security &amp; agentic risk</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-inf"><span class="bar-label">Infrastructure &amp; compute</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-mkt"><span class="bar-label">Market &amp; geopolitics</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+</div>
+<div class="bar-chart"><h3>Evidence class — what kind of claim each story carries</h3>
+<div class="bar-row mono"><span class="bar-label">Confirmed</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">4</span></div>
+<div class="bar-row mono"><span class="bar-label">Vendor claim</span><div class="bar-track"><div class="bar-fill" style="width:25.0%"></div></div><span class="bar-val">1</span></div>
+<p class="empty-note">A vendor&rsquo;s claim about its own product is recorded here as a claim, never as a measurement — the axis is orthogonal to verification, so a story can be Verified (they did say it) and a Vendor claim (the capability is unreplicated) at once.</p>
+</div>
+<div class="bar-chart"><h3>Verification gate</h3>
+<div class="bar-row mono"><span class="bar-label">Verified</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">4</span></div>
+<div class="bar-row mono"><span class="bar-label">Reported</span><div class="bar-track"><div class="bar-fill" style="width:25.0%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row mono"><span class="bar-label">Unverified</span><div class="bar-track"></div><span class="bar-val">0</span></div>
+</div>
+</section>
+
+<section id="legend" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Key to this page <span class="count">how to read it</span></h2>
+
+<div class="legend-group">
+<h3>Impact &mdash; the only coloured axis</h3>
+<p>How far the risk, obligation or capability position moves. <strong>Impact is not harm</strong>:
+half of what this digest carries &mdash; a model release, a research result, a funding round &mdash; is
+not a harm at all. The band is driven by precedent, blast radius, reversibility, structural change
+and sector criticality, not by a severity dictionary borrowed from cyber incidents.</p>
+<p><span class="axis i-low"><span class="lb">Impact</span>Low</span>
+<span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span>
+<span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span>
+<span class="axis i-severe"><span class="lb">Impact</span>Severe</span>
+<span class="axis i-critical"><span class="lb">Impact</span>Critical</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Obligation &mdash; does it bind an AUNZ organisation?</h3>
+<p>Rendered only when the band is not <em>None</em>; a pill reading &ldquo;Obligation: None&rdquo; on
+every card is noise. <em>Proposed</em> means text exists; <em>Signalled</em> means a minister or a
+government has said it will &mdash; a two-stage ministerial statement stays Signalled. Where an
+obligation is claimed, the card names the instrument <em>and</em> its operative provision.</p>
+</div>
+
+<div class="legend-group">
+<h3>Evidence &mdash; how established is the claim?</h3>
+<p>Orthogonal to verification, and the reason this product exists separately from the cyber digest:
+an AI capability claim usually cannot be verified at all. A vendor testifying about its own model is
+<strong>Verified</strong> (they did say it) and simultaneously a <strong>Vendor claim</strong> (the
+capability is unreplicated). Both badges render.</p>
+<p><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span>
+<span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span>
+<span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span>
+<span class="axis e-independently-evaluated"><span class="lb">Evidence</span>Independently evaluated</span>
+<span class="axis e-unreplicated-preprint"><span class="lb">Evidence</span>Unreplicated preprint</span>
+<span class="axis e-rumoured"><span class="lb">Evidence</span>Rumoured</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Capability delta &mdash; frontier themes only</h3>
+<p><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier step-change</span>
+<span class="axis d-material"><span class="lb">Cap.</span>Material</span>
+<span class="axis d-incremental"><span class="lb">Cap.</span>Incremental</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Source reliability and verification</h3>
+<table class="data-table">
+<thead><tr><th>Tier</th><th>Label</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><span class="tier-badge tier-1">1</span></td><td>Very High</td><td>Official, first-party or regulator &mdash; the instrument, the register entry, the vendor&rsquo;s own newsroom or research blog</td></tr>
+<tr><td><span class="tier-badge tier-2">2</span></td><td>High</td><td>Established wire and specialist reporting, and independent evaluators</td></tr>
+<tr><td><span class="tier-badge tier-3">3</span></td><td>Moderate</td><td>General technology and specialist AI media; market coverage relaying a company&rsquo;s own numbers</td></tr>
+<tr><td><span class="tier-badge tier-4">4</span></td><td>Low</td><td>Social, forum and release-tracker sites &mdash; leads only, never cited</td></tr>
+</tbody>
+</table>
+<p><span class="verification v-verified"><span class="dot"></span> Verified</span> established by first-party disclosure, a regulator, or two or more independent sources. <span class="verification v-reported"><span class="dot"></span> Reported</span> a single credible outlet, or a party&rsquo;s own account. <span class="verification v-unverified"><span class="dot"></span> Unverified</span> circulating without a source that meets the bar.</p>
+</div>
+
+<div class="legend-group">
+<h3>Three rules that shape what appears</h3>
+<p><strong>Freshness is a state-change test, not a date test.</strong> An item qualifies when
+something moved &mdash; a model shipped, a rule commenced, a vulnerability was exploited, a subpoena
+was served, a paper published. The window is 48 hours, 72 across a weekend bridge, and it is stated
+on every edition. Anything older appears in the executive summary as context, never as an entry.</p>
+<p><strong>An empty theme stays empty.</strong> Where a theme has no qualifying item it is listed in
+the coverage table with the count it earned and rendered as no section at all &mdash; never as a
+zero bar and never padded with stale material.</p>
+<p><strong>Suppression.</strong> A story that ran in either of the previous two editions is not
+repeated unless the day adds a fact, and the new fact must be what the entry is about.</p>
+</div>
+</section>
+
+<footer class="footer"><nav class="ednav"><a class="edlink prev" href="2026-12-05.html"><span class="dl">← Older</span><span class="dd">5 December 2026</span></a><a class="edlink next dis" aria-hidden="true" tabindex="-1"><span class="dl">Newer →</span><span class="dd">&nbsp;</span></a></nav><div class="source-line">AI Digest generated 2026-12-06. Sources: Ditchley Foundation (1), OpenAI (1), Fujitsu (1), CNBC (1), GOV.UK (1). Largest single source: Ditchley Foundation — 1/5 (20%). Within the 40% threshold.</div><div class="note">Window: 48 hours to 6 December 2026. Stories are grouped by layer of the stack, not by industry sector; a theme with no qualifying item is listed in the coverage table above and rendered as no section at all. Colour on this page means impact severity and nothing else.</div><div class="links"><a href="/daily/">All editions</a><a href="/about/">About the AI Digest</a><a href="https://peterjaycox.com">Hub</a></div></footer>
+
+</main>
+</div>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+
+function syncScroll(){
+var h=document.documentElement;
+var p=(h.scrollTop||document.body.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+document.getElementById('progress').style.width=Math.min(p,100)+'%';
+var bt=document.getElementById('back-top');
+bt.classList.toggle('visible',(h.scrollTop||document.body.scrollTop)>300);
+var sections=document.querySelectorAll('section[id]');
+var links=document.querySelectorAll('#toc a');
+/* Default the marker to the first section so the rail is never blank: with
+   cur starting empty, no link carried .active until a section crossed the
+   250px line, so the panel showed no position marker on load. */
+var cur=sections.length?sections[0].id:'';
+sections.forEach(function(s){
+var t=s.getBoundingClientRect().top;
+if(t<250) cur=s.id;
+});
+links.forEach(function(l){
+l.classList.toggle('active',l.dataset.section===cur);
+});
+}
+window.addEventListener('scroll',syncScroll,{passive:true});
+syncScroll();
+/* Mobile rail collapse. Desktop is untouched: every rule lives inside the
+   <=860px media query, so the class is inert above the breakpoint. Without JS
+   the markup stays expanded (aria-expanded="true"), which is the old
+   behaviour, not a broken one. */
+var _tocNav=document.getElementById('toc');
+var _tocBtn=document.getElementById('toc-toggle');
+function tocIsNarrow(){return window.matchMedia('(max-width:860px)').matches;}
+function setToc(open){
+if(!_tocNav||!_tocBtn)return;
+_tocNav.classList.toggle('toc-collapsed',!open);
+_tocBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(_tocBtn){
+setToc(!tocIsNarrow());
+_tocBtn.addEventListener('click',function(){setToc(_tocNav.classList.contains('toc-collapsed'));});
+/* Choosing a destination should reveal it, not leave the open rail covering it.
+   The rail sits ABOVE the content, so collapsing it shifts the target up by the
+   rail's height (~412px) — which cancels the browser's own anchor scroll, and
+   would yank the reader if we collapsed after landing. So: close the rail,
+   force the reflow, then navigate. A native fragment change (not
+   scrollIntoView) keeps :target working. Desktop stays on the native path. */
+Array.prototype.forEach.call(_tocNav.querySelectorAll('#toc-list a'),function(a){
+a.addEventListener('click',function(e){
+if(!tocIsNarrow())return;
+var id=(a.getAttribute('href')||'').slice(1);
+var el=id&&document.getElementById(id);
+if(!el)return;
+e.preventDefault();
+setToc(false);
+void _tocNav.offsetHeight;
+if(location.hash==='#'+id){el.scrollIntoView();}else{location.hash='#'+id;}
+});
+});
+}
+function setView(m,remember){
+document.body.classList.toggle('exec-view',m==='exec');
+document.getElementById('btn-full').classList.toggle('active',m==='full');
+document.getElementById('btn-exec').classList.toggle('active',m==='exec');
+document.querySelectorAll('.story-card').forEach(function(c){
+var interactive=m==='exec';
+c.setAttribute('role',interactive?'button':null);
+c.setAttribute('tabindex',interactive?'0':null);
+c.setAttribute('aria-expanded',interactive?(c.classList.contains('expanded')?'true':'false'):null);
+});
+/* The choice used to reset on every page load, so a reader who wanted the
+   brief view made the same click on every edition they opened. */
+if(remember!==false){try{localStorage.setItem('aidigest:view',m);}catch(e){}}
+}
+try{if(localStorage.getItem('aidigest:view')==='exec')setView('exec',false);}catch(e){}
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape') setView('full');
+});
+function toggleCard(c){ if(!document.body.classList.contains('exec-view'))return; c.classList.toggle('expanded'); c.setAttribute('aria-expanded',c.classList.contains('expanded')?'true':'false'); }
+document.querySelectorAll('.story-card').forEach(function(c){
+c.addEventListener('click',function(e){
+if(e.target.closest('a')) return;
+toggleCard(this);
+});
+c.addEventListener('keydown',function(e){
+if(e.target.closest('a')) return;
+if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggleCard(this); }
+});
+});
+document.querySelectorAll('#toc a').forEach(function(l){
+l.setAttribute('role','navigation');
+});
+var _tocObs=new MutationObserver(function(){
+document.querySelectorAll('#toc a.active').forEach(function(a){a.setAttribute('aria-current','location');});
+document.querySelectorAll('#toc a:not(.active)').forEach(function(a){a.removeAttribute('aria-current');});
+});
+_tocObs.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+/* Executive Summary threads: collapse toggle + mini-TOC scrollspy (progressive). */
+document.querySelectorAll('.exec-thread').forEach(function(c){
+var btn=c.querySelector('.exec-toggle');if(!btn)return;
+var body=c.querySelector('.exec-body');var prev=c.querySelector('.exec-preview');
+function setOpen(open){body.hidden=!open;if(prev)prev.hidden=open;btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Collapse':'Expand';}
+btn.addEventListener('click',function(){setOpen(body.hidden);});
+});
+/* mini-TOC scrollspy (progressive enhancement): highlight the thread whose
+   card top has just crossed the top threshold — mirrors the main rail pattern. */
+var _excur=null;
+function execScrollSpy(){var cur=null;document.querySelectorAll('.exec-thread').forEach(function(t){if(t.getBoundingClientRect().top<=150){cur=t.id;}});if(cur!==_excur){_excur=cur;document.querySelectorAll('.exec-toc-link').forEach(function(a){a.classList.toggle('active',a.dataset.threadTarget===cur);});}}
+window.addEventListener('scroll',execScrollSpy,{passive:true});
+execScrollSpy();
+
+</script>
+</body>
+</html>
