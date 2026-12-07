@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Digest — 8 December 2026</title>
+<meta name="description" content="4 stories across 3 themes in the 6&amp;ndash;8 December 2026 window, with an Australian and New Zealand read.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+
+/* Appearance: three states, default = auto (follows the OS). Click cycles
+   auto -> pin -> the other pin -> auto; Shift-click returns to auto. Pinned
+   choice lives in `ai-theme2`; the legacy `ai-theme` key is discarded. */
+(function(){var d=document.documentElement;
+function sys(){try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}catch(e){return 'dark';}}
+function saved(){try{var s=localStorage.getItem('ai-theme2');return (s==='light'||s==='dark')?s:null;}catch(e){return null;}}
+function mode(){return saved()||'auto';}
+function save(m){try{if(m==='auto'){localStorage.removeItem('ai-theme2');}else{localStorage.setItem('ai-theme2',m);}}catch(e){}}
+function label(m){var b=document.querySelector('.theme-toggle');if(!b){return;}
+var t={auto:'Appearance: auto \u2014 follows your system ('+sys()+'). Click to cycle auto \u2192 light \u2192 dark.',
+light:'Appearance: light (pinned). Shift-click to follow your system again.',
+dark:'Appearance: dark (pinned). Shift-click to follow your system again.'}[m];
+if(t){b.setAttribute('title',t);b.setAttribute('aria-label',t);}}
+function apply(){var m=mode();d.setAttribute('data-theme',m==='auto'?sys():m);d.setAttribute('data-theme-mode',m);label(m);}
+/* Cycle visits all three states, always flipping away from what is on screen
+   first: auto -> a pin (opposite of the current look) -> the other pin -> auto. */
+function cycle(ev){var m=mode();
+if(ev&&ev.shiftKey){save('auto');}
+else if(m==='auto'){save(sys()==='dark'?'light':'dark');}
+else if(m===sys()){save('auto');}
+else{save(m==='light'?'dark':'light');}
+apply();}
+function followSystem(){if(!saved()){apply();}}
+try{localStorage.removeItem('ai-theme');}catch(e){}
+window.__aiSysTheme=sys;
+window.__aiTheme={cycle:cycle,apply:apply,mode:mode,setAuto:function(){save('auto');apply();}};
+apply();
+try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)');
+if(mq&&mq.addEventListener){mq.addEventListener('change',followSystem);}}catch(e){}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',apply);}
+})();
+
+</script>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/digest.css">
+</head>
+<body>
+<nav class="topnav"><div class="inner">
+  <a class="brand" href="/"><span class="dot"></span>AI&nbsp;Digest<small>daily</small></a>
+  <div class="navlinks">
+    <a href="/daily/" class="active"><span class="t">Editions</span></a>
+    <a href="/about/"><span class="t">About</span></a>
+    <a href="https://peterjaycox.com"><span class="t">Hub</span></a>
+    <a href="https://cyber.peterjaycox.com"><span class="t">Cyber</span></a>
+    <a href="https://intel.peterjaycox.com"><span class="t">Intel</span></a>
+  </div>
+  <div class="theme-toggle" role="button" tabindex="0" aria-label="Appearance" title="Appearance" onclick="window.__aiTheme.cycle(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.__aiTheme.cycle(event)}"><span class="tt-auto" aria-hidden="true">🌗</span><span class="tt-light" aria-hidden="true">☀️</span><span class="tt-dark" aria-hidden="true">🌙</span></div>
+</div></nav>
+
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="progress"></div>
+<div class="wrap">
+<nav id="toc" aria-label="Table of contents">
+<div class="toc-title" aria-hidden="true">AI Digest</div>
+<button type="button" id="toc-toggle" aria-expanded="true" aria-controls="toc-list"><span>Contents</span><span class="toc-chev" aria-hidden="true">▾</span></button>
+<div id="toc-list">
+<a href="#exec" data-section="exec"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span><span class="tlabel">Executive summary</span></a>
+<a href="#theme-1" data-section="theme-1"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span><span class="tlabel">Regulation &amp; obligation</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-1" data-story="story-1" title="The NSA is quietly policing AI cryptography, and weighing clearances for lab staff"><span class="tsub-n">1</span><span class="tsub-label">The NSA is quietly policing AI cryptography, and weighing clearances for lab staff</span></a>
+<a href="#theme-2" data-section="theme-2"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Market &amp; geopolitics</span><span class="tcount">2</span></a>
+<a class="tsub" href="#story-2" data-story="story-2" title="Wall Street fell on AI doubts as Tesla abandoned its SpaceX merger"><span class="tsub-n">2</span><span class="tsub-label">Wall Street fell on AI doubts as Tesla abandoned its SpaceX merger</span></a>
+<a class="tsub" href="#story-3" data-story="story-3" title="Amodei says the US should not pause AI unless China does too"><span class="tsub-n">3</span><span class="tsub-label">Amodei says the US should not pause AI unless China does too</span></a>
+<a href="#theme-3" data-section="theme-3"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span><span class="tlabel">Infrastructure &amp; compute</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-4" data-story="story-4" title="Foxconn&#x27;s November revenue rose 49 per cent on AI server demand"><span class="tsub-n">4</span><span class="tsub-label">Foxconn&#x27;s November revenue rose 49 per cent on AI server demand</span></a>
+<a href="#analytics" data-section="analytics"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span><span class="tlabel">Coverage</span></a>
+<a href="#legend" data-section="legend"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Key to this page</span></a>
+</div>
+</nav>
+<main id="main" class="main">
+
+<header class="hero" id="top">
+<div class="hero-grid"></div>
+<div class="kicker">// ai digest &middot; 48-hour window &middot; 6&ndash;8 December 2026</div>
+<h1 class="hero-date">Tuesday<span class="sep">&middot;</span>8 December 2026</h1>
+<p class="hero-brand">AI Digest</p>
+<p class="subtitle">A daily read on artificial intelligence &mdash; what moved at each layer of the stack, and what it obliges an Australian or New Zealand organisation to do about it</p>
+<div class="hero-chips"><span class="chip chip-accent">4 stories</span><span class="chip">3 themes</span><span class="chip">4 sources</span><span class="chip">48-hour window</span><span class="chip chip-guard"><i></i>AU/NZ watchlist active</span></div>
+</header>
+
+<div class="controls">
+<button class="btn active" id="btn-full" onclick="setView('full')">Full report</button>
+<button class="btn" id="btn-exec" onclick="setView('exec')">Executive view</button>
+</div>
+
+<section id="exec" class="exec-summary">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span> Executive Summary <span class="count">4 stories</span></h2>
+<p><strong>The National Security Agency</strong> has been quietly policing frontier AI cryptography work, Axios reported on 6 December. Anthropic, OpenAI and, to a lesser degree, Google told the agency they were making faster-than-expected progress on mathematics that could unlock encryption. The companies have not cracked it, but believe they plausibly could with enough compute. The administration asked the labs to pause that line of work. Bloomberg, citing Reuters, reported on 7 December that the NSA is now weighing security clearances for industry staff doing cryptography research.</p>
+<p><strong>Global markets</strong> fell on Monday as investors lost confidence in the AI trade. The S&P 500 dropped 1.2 per cent to 7,212 and the Nasdaq 1.7 per cent. Nvidia slid further after delaying its quarterly report, and Tesla fell more than 12 per cent after it and SpaceX ended merger talks over valuation. Fears that AI could break internet encryption pushed bitcoin towards $40,000, roughly half its late-October level.</p>
+<p><strong>Anthropic's chief executive, Dario Amodei,</strong> said the United States should not pause AI unless China does too. In a post on X on Sunday night, he put the chance of a truly global, verifiable pause at "very low", but said it was worth trying. He argued instead for a controlled slowdown built on export controls, crackdowns on model theft and tighter lab security.</p>
+<p><strong>Foxconn's</strong> November revenue rose 49 per cent to a record NT$1.26 trillion, carried by AI servers. Eleven-month sales passed NT$10 trillion, the first time a Taiwanese company has crossed that line.</p>
+<div class="au-context-box"><p><strong>Australian & New Zealand context.</strong> No AUNZ instrument moved in the window. The nearest is two days away: from 10 December, APP 1.7 to 1.9 require an Australian privacy policy to disclose when a computer program uses personal information to make a decision that could reasonably be expected to significantly affect a person's rights. The rest was checked and quiet. ASIC's newest release is 7 December and concerns a director disqualification, not AI. The PSPF library is unchanged at 29 September, the Australian AI Safety Institute at 5 November and ai.gov.au at May. The Joint Select Committee on AI last reported on 24 November. eSafety's listing still pins a 4 December date to a 25 November release, and Home Affairs' listing cannot be dated from its page. Minister Ayres's newest item is a 4 December space release, with nothing on AI. The Prime Minister's newest items are 6 December, an Insiders interview and a Bondi speech, neither about AI. New Zealand's Privacy Commissioner has published nothing substantive since 25 November.</p></div>
+<details class="method"><summary><span class="mi">&#8942;</span>Methodology &mdash; what the sweep checked</summary><p>the spine sweep, the ministerial pass and the AUNZ instrument check, run on 8 December. None of the four cards leads with a Tier-A spine publisher, so the coverage leans on a technology exclusive, two newswires and a trade outlet. The evidence layer was quiet and re-probed rather than carried forward: METR's newest post is 24 November, and NIST CAISI's page lists a joint UK AISI–CAISI item that carries no date in its listing. The UK AI Security Institute carries no machine-readable date, so its freshness is unknown rather than quiet. The register layer produced nothing cardable; the AI Incident Database's newest entry is a Bangladesh deepfake drug-fraud case dated 4 December, and the OECD monitor's newest items restate the Tesla driver-assistance hazard. Ruled out for age: Anthropic's honeytoken sandbox-escape study of 3 December, reported by outlets on 7 December; the AWS report on a Chinese-nexus actor's Cairn agents finding a zero-day, dated 20 November; the San Francisco Declaration of 15 November; and the US chip-export interim rule of 16 November. Ruled out as mis-dated: Anthropic's Opus 5.5 and Haiku 5.5 releases, dated 22 September and 7 October on their own pages, whose December dates appear only as newsroom artefacts.</p></details>
+</section>
+<section id="theme-1" class="section t-reg">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span> Regulation &amp; obligation <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-reg num-1" id="story-1"><div class="card-accent"></div><div class="story-number">1</div><h3>The NSA is quietly policing AI cryptography, and weighing clearances for lab staff</h3><p class="summary"><strong>The National Security Agency</strong> has been screening unreleased AI models and asking US labs to slow cryptography research, Axios reported on 6 December. At least three frontier companies, Anthropic, OpenAI and to a lesser degree Google, told the NSA and the Center for AI Standards and Innovation that they were making faster-than-expected progress on the mathematics that could help break encryption. The companies have not cracked it, but believe they plausibly could if they directed enough compute at it. The Trump administration asked the labs to pause that work, and Axios says it is unclear whether all complied. It also reports that the administration has rejected or pulled back several models. Bloomberg, citing Reuters, reported on 7 December that the NSA is weighing government-issued security clearances for industry staff doing sensitive cryptography work.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">This is a regulatory regime that no one published. There is no instrument, no register of decisions and no appeal, yet it is shaping what the most capable labs may research. For an Australian or New Zealand firm the read is about precedent. A state body that can pause a lab's research informally is the same capability a mandatory reporting or licensing duty would make formal. Watch whether Australia's proposed standards borrow the security-clearance model, because it would put a security agency, not a privacy regulator, at the gate.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models" target="_blank" rel="noopener">Axios — Exclusive: The NSA&#x27;s secret scramble to slow down AI</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-probable"><span class="lb">Evidence</span>Probable</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (a technology outlet&#x27;s exclusive from unnamed officials, with the clearances element corroborated by a second newswire)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-06</span></div><div class="mrow qualrow"><span class="q">a technology outlet&#x27;s exclusive from unnamed officials</span></div></div></article>
+</div></section>
+<section id="theme-2" class="section t-mkt">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Market &amp; geopolitics <span class="count">2 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-mkt num-2" id="story-2"><div class="card-accent"></div><div class="story-number">2</div><h3>Wall Street fell on AI doubts as Tesla abandoned its SpaceX merger</h3><p class="summary"><strong>Global markets</strong> fell on Monday 7 December as investors reassessed the AI trade ahead of the US Federal Reserve's final meeting of the year. The S&P 500 dropped 1.2 per cent to 7,212 and the Nasdaq 1.7 per cent. Nvidia slid further after it delayed its quarterly report over potential misstatements. Tesla sank more than 12 per cent after it and SpaceX ended merger talks, unable to agree on valuation. Caution was compounded by fears that AI and quantum computing could break internet encryption, after OpenAI and Anthropic's 5 December disclosure. Bitcoin fell towards $40,000, roughly half its late-October value. Investors awaited a widely expected quarter-point rate rise on Wednesday.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The AI trade had been priced on growth that did not have to be questioned. Two stories cracked that this week: one about the accounting inside the sector's anchor company, another about a capability that scared governments. The practical exposure for Australian and New Zealand readers runs through super funds, which hold these names directly and inside global index funds, not just through technology portfolios. Watch whether the Fed's decision steadies the trade or confirms that the repricing has further to run.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.afp.com/en/ai-worries-pull-down-stocks-again-ahead-fed-meeting" target="_blank" rel="noopener">AFP — AI worries pull down stocks again ahead of Fed meeting</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (a wire service reporting closing market data and a named analyst; Reuters carries the same session)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-07</span></div><div class="mrow qualrow"><span class="q">a wire service reporting closing market data and a named analyst</span></div></div></article>
+<article class="story-card t-mkt num-3" id="story-3"><div class="card-accent"></div><div class="story-number">3</div><h3>Amodei says the US should not pause AI unless China does too</h3><p class="summary"><strong>Anthropic's chief executive, Dario Amodei,</strong> said late on Sunday 6 December that neither his company nor the US AI industry should pause development on its own. In a post on X, he wrote that a truly global, verifiable pause that included China would justify stopping, but put the chances of that at "very low". He said a more realistic path was a global slowdown. Democracies would pace the frontier through regulation, chip export controls, crackdowns on model theft and tighter lab security, while China slowed itself because AI poses a political threat to the Communist Party. He said a pause could give safety researchers an extra year or two. Reuters reported the post on 7 December.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">This is the clearest statement yet of how a leading safety lab squares pacing with competition: restraint only in concert, and pressure on rivals as the substitute for restraint. It matters for policy because the "slowdown, not pause" framing is easier for governments to adopt than a halt. Anthropic has already moved: Reuters notes it announced a 14-day waiting period before using new models to help build their successors. Watch whether that language reaches UK or Australian proposals, where a voluntary code has so far done the work.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/" target="_blank" rel="noopener">Reuters — Anthropic CEO says US should only pause AI development if China does too</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — High (a newswire reporting a public post and quoting it directly)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; High</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-06</span></div><div class="mrow qualrow"><span class="q">a newswire reporting a public post and quoting it directly</span></div></div></article>
+</div></section>
+<section id="theme-3" class="section t-inf">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span> Infrastructure &amp; compute <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-inf num-4" id="story-4"><div class="card-accent"></div><div class="story-number">4</div><h3>Foxconn's November revenue rose 49 per cent on AI server demand</h3><p class="summary"><strong>Foxconn (Hon Hai Precision Industry)</strong> reported unaudited November revenue of NT$1.26 trillion, up 49 per cent from a year earlier and a record for the month. Revenue was 3.4 per cent below October, but the month was the third straight above NT$1 trillion. Eleven-month revenue reached NT$10.24 trillion, up 41.4 per cent, making it the first Taiwanese company to pass NT$10 trillion in annual sales. Its cloud and networking segment, which includes AI servers, was the only one to grow sequentially. Foxconn expects AI server-rack shipments to rise at a high double-digit rate in the fourth quarter. The figures are unaudited.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The buildout is not a forecast any more; it is in the revenue line of the company that assembles it. The detail worth keeping is the concentration. The consumer-electronics business that built Foxconn's reputation is now roughly flat, while rack-scale AI infrastructure carries the growth, and few contract manufacturers can match that kind of integration at volume. That concentration is the supply-chain risk for anyone buying AI capacity in Australia or New Zealand. Treat the monthly number as the company's own unaudited figure, and the forward guidance as a vendor claim.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.emsnow.com/foxconns-november-revenue-climbs-49-as-ai-servers-keep-the-pace/" target="_blank" rel="noopener">EMSNow — Foxconn&#x27;s November revenue climbs 49% as AI servers keep the pace</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Moderate (an electronics-manufacturing trade outlet reporting the company&#x27;s own unaudited monthly figures)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Moderate</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-07</span></div><div class="mrow qualrow"><span class="q">an electronics-manufacturing trade outlet reporting the company&#x27;s own unaudited monthly figures</span></div></div></article>
+</div></section>
+<section id="analytics" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span> Coverage this edition <span class="count">4 stories &middot; 3 themes &middot; 4 sources</span></h2>
+<div class="bar-chart"><h3>Where the window's stories landed</h3>
+<div class="bar-row t-reg"><span class="bar-label">Regulation &amp; obligation</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-mkt"><span class="bar-label">Market &amp; geopolitics</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row t-inf"><span class="bar-label">Infrastructure &amp; compute</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">1</span></div>
+</div>
+<div class="bar-chart"><h3>Evidence class — what kind of claim each story carries</h3>
+<div class="bar-row mono"><span class="bar-label">Confirmed</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">3</span></div>
+<div class="bar-row mono"><span class="bar-label">Probable</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<p class="empty-note">A vendor&rsquo;s claim about its own product is recorded here as a claim, never as a measurement — the axis is orthogonal to verification, so a story can be Verified (they did say it) and a Vendor claim (the capability is unreplicated) at once.</p>
+</div>
+<div class="bar-chart"><h3>Verification gate</h3>
+<div class="bar-row mono"><span class="bar-label">Verified</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row mono"><span class="bar-label">Reported</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row mono"><span class="bar-label">Unverified</span><div class="bar-track"></div><span class="bar-val">0</span></div>
+</div>
+</section>
+
+<section id="legend" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Key to this page <span class="count">how to read it</span></h2>
+
+<div class="legend-group">
+<h3>Impact &mdash; the only coloured axis</h3>
+<p>How far the risk, obligation or capability position moves. <strong>Impact is not harm</strong>:
+half of what this digest carries &mdash; a model release, a research result, a funding round &mdash; is
+not a harm at all. The band is driven by precedent, blast radius, reversibility, structural change
+and sector criticality, not by a severity dictionary borrowed from cyber incidents.</p>
+<p><span class="axis i-low"><span class="lb">Impact</span>Low</span>
+<span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span>
+<span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span>
+<span class="axis i-severe"><span class="lb">Impact</span>Severe</span>
+<span class="axis i-critical"><span class="lb">Impact</span>Critical</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Obligation &mdash; does it bind an AUNZ organisation?</h3>
+<p>Rendered only when the band is not <em>None</em>; a pill reading &ldquo;Obligation: None&rdquo; on
+every card is noise. <em>Proposed</em> means text exists; <em>Signalled</em> means a minister or a
+government has said it will &mdash; a two-stage ministerial statement stays Signalled. Where an
+obligation is claimed, the card names the instrument <em>and</em> its operative provision.</p>
+</div>
+
+<div class="legend-group">
+<h3>Evidence &mdash; how established is the claim?</h3>
+<p>Orthogonal to verification, and the reason this product exists separately from the cyber digest:
+an AI capability claim usually cannot be verified at all. A vendor testifying about its own model is
+<strong>Verified</strong> (they did say it) and simultaneously a <strong>Vendor claim</strong> (the
+capability is unreplicated). Both badges render.</p>
+<p><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span>
+<span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span>
+<span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span>
+<span class="axis e-independently-evaluated"><span class="lb">Evidence</span>Independently evaluated</span>
+<span class="axis e-unreplicated-preprint"><span class="lb">Evidence</span>Unreplicated preprint</span>
+<span class="axis e-rumoured"><span class="lb">Evidence</span>Rumoured</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Capability delta &mdash; frontier themes only</h3>
+<p><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier step-change</span>
+<span class="axis d-material"><span class="lb">Cap.</span>Material</span>
+<span class="axis d-incremental"><span class="lb">Cap.</span>Incremental</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Source reliability and verification</h3>
+<table class="data-table">
+<thead><tr><th>Tier</th><th>Label</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><span class="tier-badge tier-1">1</span></td><td>Very High</td><td>Official, first-party or regulator &mdash; the instrument, the register entry, the vendor&rsquo;s own newsroom or research blog</td></tr>
+<tr><td><span class="tier-badge tier-2">2</span></td><td>High</td><td>Established wire and specialist reporting, and independent evaluators</td></tr>
+<tr><td><span class="tier-badge tier-3">3</span></td><td>Moderate</td><td>General technology and specialist AI media; market coverage relaying a company&rsquo;s own numbers</td></tr>
+<tr><td><span class="tier-badge tier-4">4</span></td><td>Low</td><td>Social, forum and release-tracker sites &mdash; leads only, never cited</td></tr>
+</tbody>
+</table>
+<p><span class="verification v-verified"><span class="dot"></span> Verified</span> established by first-party disclosure, a regulator, or two or more independent sources. <span class="verification v-reported"><span class="dot"></span> Reported</span> a single credible outlet, or a party&rsquo;s own account. <span class="verification v-unverified"><span class="dot"></span> Unverified</span> circulating without a source that meets the bar.</p>
+</div>
+
+<div class="legend-group">
+<h3>Three rules that shape what appears</h3>
+<p><strong>Freshness is a state-change test, not a date test.</strong> An item qualifies when
+something moved &mdash; a model shipped, a rule commenced, a vulnerability was exploited, a subpoena
+was served, a paper published. The window is 48 hours, 72 across a weekend bridge, and it is stated
+on every edition. Anything older appears in the executive summary as context, never as an entry.</p>
+<p><strong>An empty theme stays empty.</strong> Where a theme has no qualifying item it is listed in
+the coverage table with the count it earned and rendered as no section at all &mdash; never as a
+zero bar and never padded with stale material.</p>
+<p><strong>Suppression.</strong> A story that ran in either of the previous two editions is not
+repeated unless the day adds a fact, and the new fact must be what the entry is about.</p>
+</div>
+</section>
+
+<footer class="footer"><nav class="ednav"><a class="edlink prev" href="2026-12-07.html"><span class="dl">← Older</span><span class="dd">7 December 2026</span></a><a class="edlink next dis" aria-hidden="true" tabindex="-1"><span class="dl">Newer →</span><span class="dd">&nbsp;</span></a></nav><div class="source-line">AI Digest generated 2026-12-08. Sources: Axios (1), AFP (1), Reuters (1), EMSNow (1). Largest single source: Axios — 1/4 (25%). Within the 40% threshold.</div><div class="note">Window: 48 hours to 8 December 2026. Stories are grouped by layer of the stack, not by industry sector; a theme with no qualifying item is listed in the coverage table above and rendered as no section at all. Colour on this page means impact severity and nothing else.</div><div class="links"><a href="/daily/">All editions</a><a href="/about/">About the AI Digest</a><a href="https://peterjaycox.com">Hub</a></div></footer>
+
+</main>
+</div>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+
+function syncScroll(){
+var h=document.documentElement;
+var p=(h.scrollTop||document.body.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+document.getElementById('progress').style.width=Math.min(p,100)+'%';
+var bt=document.getElementById('back-top');
+bt.classList.toggle('visible',(h.scrollTop||document.body.scrollTop)>300);
+var sections=document.querySelectorAll('section[id]');
+var links=document.querySelectorAll('#toc a');
+/* Default the marker to the first section so the rail is never blank: with
+   cur starting empty, no link carried .active until a section crossed the
+   250px line, so the panel showed no position marker on load. */
+var cur=sections.length?sections[0].id:'';
+sections.forEach(function(s){
+var t=s.getBoundingClientRect().top;
+if(t<250) cur=s.id;
+});
+links.forEach(function(l){
+l.classList.toggle('active',l.dataset.section===cur);
+});
+}
+window.addEventListener('scroll',syncScroll,{passive:true});
+syncScroll();
+/* Mobile rail collapse. Desktop is untouched: every rule lives inside the
+   <=860px media query, so the class is inert above the breakpoint. Without JS
+   the markup stays expanded (aria-expanded="true"), which is the old
+   behaviour, not a broken one. */
+var _tocNav=document.getElementById('toc');
+var _tocBtn=document.getElementById('toc-toggle');
+function tocIsNarrow(){return window.matchMedia('(max-width:860px)').matches;}
+function setToc(open){
+if(!_tocNav||!_tocBtn)return;
+_tocNav.classList.toggle('toc-collapsed',!open);
+_tocBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(_tocBtn){
+setToc(!tocIsNarrow());
+_tocBtn.addEventListener('click',function(){setToc(_tocNav.classList.contains('toc-collapsed'));});
+/* Choosing a destination should reveal it, not leave the open rail covering it.
+   The rail sits ABOVE the content, so collapsing it shifts the target up by the
+   rail's height (~412px) — which cancels the browser's own anchor scroll, and
+   would yank the reader if we collapsed after landing. So: close the rail,
+   force the reflow, then navigate. A native fragment change (not
+   scrollIntoView) keeps :target working. Desktop stays on the native path. */
+Array.prototype.forEach.call(_tocNav.querySelectorAll('#toc-list a'),function(a){
+a.addEventListener('click',function(e){
+if(!tocIsNarrow())return;
+var id=(a.getAttribute('href')||'').slice(1);
+var el=id&&document.getElementById(id);
+if(!el)return;
+e.preventDefault();
+setToc(false);
+void _tocNav.offsetHeight;
+if(location.hash==='#'+id){el.scrollIntoView();}else{location.hash='#'+id;}
+});
+});
+}
+function setView(m,remember){
+document.body.classList.toggle('exec-view',m==='exec');
+document.getElementById('btn-full').classList.toggle('active',m==='full');
+document.getElementById('btn-exec').classList.toggle('active',m==='exec');
+document.querySelectorAll('.story-card').forEach(function(c){
+var interactive=m==='exec';
+c.setAttribute('role',interactive?'button':null);
+c.setAttribute('tabindex',interactive?'0':null);
+c.setAttribute('aria-expanded',interactive?(c.classList.contains('expanded')?'true':'false'):null);
+});
+/* The choice used to reset on every page load, so a reader who wanted the
+   brief view made the same click on every edition they opened. */
+if(remember!==false){try{localStorage.setItem('aidigest:view',m);}catch(e){}}
+}
+try{if(localStorage.getItem('aidigest:view')==='exec')setView('exec',false);}catch(e){}
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape') setView('full');
+});
+function toggleCard(c){ if(!document.body.classList.contains('exec-view'))return; c.classList.toggle('expanded'); c.setAttribute('aria-expanded',c.classList.contains('expanded')?'true':'false'); }
+document.querySelectorAll('.story-card').forEach(function(c){
+c.addEventListener('click',function(e){
+if(e.target.closest('a')) return;
+toggleCard(this);
+});
+c.addEventListener('keydown',function(e){
+if(e.target.closest('a')) return;
+if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggleCard(this); }
+});
+});
+document.querySelectorAll('#toc a').forEach(function(l){
+l.setAttribute('role','navigation');
+});
+var _tocObs=new MutationObserver(function(){
+document.querySelectorAll('#toc a.active').forEach(function(a){a.setAttribute('aria-current','location');});
+document.querySelectorAll('#toc a:not(.active)').forEach(function(a){a.removeAttribute('aria-current');});
+});
+_tocObs.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+/* Executive Summary threads: collapse toggle + mini-TOC scrollspy (progressive). */
+document.querySelectorAll('.exec-thread').forEach(function(c){
+var btn=c.querySelector('.exec-toggle');if(!btn)return;
+var body=c.querySelector('.exec-body');var prev=c.querySelector('.exec-preview');
+function setOpen(open){body.hidden=!open;if(prev)prev.hidden=open;btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Collapse':'Expand';}
+btn.addEventListener('click',function(){setOpen(body.hidden);});
+});
+/* mini-TOC scrollspy (progressive enhancement): highlight the thread whose
+   card top has just crossed the top threshold — mirrors the main rail pattern. */
+var _excur=null;
+function execScrollSpy(){var cur=null;document.querySelectorAll('.exec-thread').forEach(function(t){if(t.getBoundingClientRect().top<=150){cur=t.id;}});if(cur!==_excur){_excur=cur;document.querySelectorAll('.exec-toc-link').forEach(function(a){a.classList.toggle('active',a.dataset.threadTarget===cur);});}}
+window.addEventListener('scroll',execScrollSpy,{passive:true});
+execScrollSpy();
+
+</script>
+</body>
+</html>
