@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Digest — 21 December 2026</title>
+<meta name="description" content="5 stories across 3 themes in the 19&amp;ndash;21 December 2026 window, with an Australian and New Zealand read.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+
+/* Appearance: three states, default = auto (follows the OS). Click cycles
+   auto -> pin -> the other pin -> auto; Shift-click returns to auto. Pinned
+   choice lives in `ai-theme2`; the legacy `ai-theme` key is discarded. */
+(function(){var d=document.documentElement;
+function sys(){try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}catch(e){return 'dark';}}
+function saved(){try{var s=localStorage.getItem('ai-theme2');return (s==='light'||s==='dark')?s:null;}catch(e){return null;}}
+function mode(){return saved()||'auto';}
+function save(m){try{if(m==='auto'){localStorage.removeItem('ai-theme2');}else{localStorage.setItem('ai-theme2',m);}}catch(e){}}
+function label(m){var b=document.querySelector('.theme-toggle');if(!b){return;}
+var t={auto:'Appearance: auto \u2014 follows your system ('+sys()+'). Click to cycle auto \u2192 light \u2192 dark.',
+light:'Appearance: light (pinned). Shift-click to follow your system again.',
+dark:'Appearance: dark (pinned). Shift-click to follow your system again.'}[m];
+if(t){b.setAttribute('title',t);b.setAttribute('aria-label',t);}}
+function apply(){var m=mode();d.setAttribute('data-theme',m==='auto'?sys():m);d.setAttribute('data-theme-mode',m);label(m);}
+/* Cycle visits all three states, always flipping away from what is on screen
+   first: auto -> a pin (opposite of the current look) -> the other pin -> auto. */
+function cycle(ev){var m=mode();
+if(ev&&ev.shiftKey){save('auto');}
+else if(m==='auto'){save(sys()==='dark'?'light':'dark');}
+else if(m===sys()){save('auto');}
+else{save(m==='light'?'dark':'light');}
+apply();}
+function followSystem(){if(!saved()){apply();}}
+try{localStorage.removeItem('ai-theme');}catch(e){}
+window.__aiSysTheme=sys;
+window.__aiTheme={cycle:cycle,apply:apply,mode:mode,setAuto:function(){save('auto');apply();}};
+apply();
+try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)');
+if(mq&&mq.addEventListener){mq.addEventListener('change',followSystem);}}catch(e){}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',apply);}
+})();
+
+</script>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/digest.css">
+</head>
+<body>
+<nav class="topnav"><div class="inner">
+  <a class="brand" href="/"><span class="dot"></span>AI&nbsp;Digest<small>daily</small></a>
+  <div class="navlinks">
+    <a href="/daily/" class="active"><span class="t">Editions</span></a>
+    <a href="/about/"><span class="t">About</span></a>
+    <a href="https://peterjaycox.com"><span class="t">Hub</span></a>
+    <a href="https://cyber.peterjaycox.com"><span class="t">Cyber</span></a>
+    <a href="https://intel.peterjaycox.com"><span class="t">Intel</span></a>
+  </div>
+  <div class="theme-toggle" role="button" tabindex="0" aria-label="Appearance" title="Appearance" onclick="window.__aiTheme.cycle(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.__aiTheme.cycle(event)}"><span class="tt-auto" aria-hidden="true">🌗</span><span class="tt-light" aria-hidden="true">☀️</span><span class="tt-dark" aria-hidden="true">🌙</span></div>
+</div></nav>
+
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="progress"></div>
+<div class="wrap">
+<nav id="toc" aria-label="Table of contents">
+<div class="toc-title" aria-hidden="true">AI Digest</div>
+<button type="button" id="toc-toggle" aria-expanded="true" aria-controls="toc-list"><span>Contents</span><span class="toc-chev" aria-hidden="true">▾</span></button>
+<div id="toc-list">
+<a href="#exec" data-section="exec"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span><span class="tlabel">Executive summary</span></a>
+<a href="#theme-1" data-section="theme-1"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Market &amp; geopolitics</span><span class="tcount">2</span></a>
+<a class="tsub" href="#story-1" data-story="story-1" title="The US Senate passed a package of AI chip export controls after the defence bill failed"><span class="tsub-n">1</span><span class="tsub-label">The US Senate passed a package of AI chip export controls after the defence bill failed</span></a>
+<a class="tsub" href="#story-2" data-story="story-2" title="China-led AI body begins work with a call for joint guard rails"><span class="tsub-n">2</span><span class="tsub-label">China-led AI body begins work with a call for joint guard rails</span></a>
+<a href="#theme-2" data-section="theme-2"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6.5L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg></span><span class="tlabel">Research &amp; evidence</span><span class="tcount">2</span></a>
+<a class="tsub" href="#story-3" data-story="story-3" title="Seven in ten Americans expect a major AI crisis within a year"><span class="tsub-n">3</span><span class="tsub-label">Seven in ten Americans expect a major AI crisis within a year</span></a>
+<a class="tsub" href="#story-4" data-story="story-4" title="Just 28% of listed Australian firms described adopting AI in 2026"><span class="tsub-n">4</span><span class="tsub-label">Just 28% of listed Australian firms described adopting AI in 2026</span></a>
+<a href="#theme-3" data-section="theme-3"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span><span class="tlabel">AI security &amp; agentic risk</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-5" data-story="story-5" title="AI toys on sale in Australia draw warnings over children&#x27;s privacy"><span class="tsub-n">5</span><span class="tsub-label">AI toys on sale in Australia draw warnings over children&#x27;s privacy</span></a>
+<a href="#analytics" data-section="analytics"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span><span class="tlabel">Coverage</span></a>
+<a href="#legend" data-section="legend"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Key to this page</span></a>
+</div>
+</nav>
+<main id="main" class="main">
+
+<header class="hero" id="top">
+<div class="hero-grid"></div>
+<div class="kicker">// ai digest &middot; 48-hour window &middot; 19&ndash;21 December 2026</div>
+<h1 class="hero-date">Monday<span class="sep">&middot;</span>21 December 2026</h1>
+<p class="hero-brand">AI Digest</p>
+<p class="subtitle">A daily read on artificial intelligence &mdash; what moved at each layer of the stack, and what it obliges an Australian or New Zealand organisation to do about it</p>
+<div class="hero-chips"><span class="chip chip-accent">5 stories</span><span class="chip">3 themes</span><span class="chip">5 sources</span><span class="chip">48-hour window</span><span class="chip chip-guard"><i></i>AU/NZ watchlist active</span></div>
+</header>
+
+<div class="controls">
+<button class="btn active" id="btn-full" onclick="setView('full')">Full report</button>
+<button class="btn" id="btn-exec" onclick="setView('exec')">Executive view</button>
+</div>
+
+<section id="exec" class="exec-summary">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span> Executive Summary <span class="count">5 stories</span></h2>
+<p><strong>The US Senate passed a package of AI chip export controls after the annual defence bill failed.</strong> The package folds the AI Overwatch Act, the Chip Security Act and the MATCH Act into one bill and went through by unanimous consent early on 20 December. It now goes to the House, which could vote this week.</p>
+<p><strong>China's World Artificial Intelligence Cooperation Organisation began substantive work in Shanghai on 19 December.</strong> Its council appointed a first secretary-general and adopted its rules of procedure. Foreign Minister Wang Yi called for joint technical guard rails and warned against unrestrained competition.</p>
+<p><strong>A Washington Post-Ipsos poll found seven in ten Americans expect AI to cause a major crisis within a year.</strong> Sixty-eight per cent said the federal government is doing too little to regulate it. Only 6 per cent named AI among the issues they want Congress to take up.</p>
+<div class="au-context-box"><p><strong>Australian & New Zealand context.</strong> No AUNZ regulator published an AI instrument in the window. The instrument sweep was quiet in a checked way: the OAIC's newest item is an 11 December communiqué and its newest AI release is 10 December, ASIC's newest release is 15 December, eSafety's newest media release is 17 December, the Australian AI Safety Institute sits at 5 November, the Joint Select Committee on AI at 24 November and ai.gov.au at May. New Zealand's Privacy Commissioner has published nothing since 1 December, and the AI Forum's newest post is 16 December. On the agenda pass, Industry Minister Tim Ayres's newest item is the 17 December ABC Radio National interview, and the Prime Minister's newest items are dated 18 December with no AI measure. The e61 Institute's research note of 21 December, carded below, puts AI adoption actions at 28% of listed Australian firms in 2026. The ABC reported on 19 December that AI toys are on sale here while New York and California have banned them.</p></div>
+<details class="method"><summary><span class="mi">&#8942;</span>Methodology &mdash; what the sweep checked</summary><p>the spine sweep, the ministerial passes and the AUNZ instrument check were run on 21 December against a 48-hour window (19–21 December). No card leads on a Tier-A publisher: 0 of 5. The evidence layer was re-probed: NIST CAISI's newest listing item is the 24 November draft on evaluating SI-driven uplift, UK AISI's research listing rendered dates on a plain fetch with its newest item at 2 December, and METR's newest entry is the 17 December Hawk post carded on the 19th. The register layer was checked: the AI Incident Database's newest entries are dated 19 December but point to a Group-IB report dated 10 December, so pre-window, and the OECD monitor's 18 and 19 December entries are automated news clusters. The ministerial pass read pm.gov.au/media (newest 18 December, no AI measure) and minister.industry.gov.au/t-ayres/media (newest 17 December); pmc.gov.au/news and the Communications Minister's index serve no readable dates. The AUNZ instrument check read the OAIC media centre through its rendered listing (newest 11 December), and the sweep covered ASIC, eSafety, the Australian AI Safety Institute, the Joint Select Committee on AI, ai.gov.au, the NZ Privacy Commissioner and the AI Forum. UK DSIT's search API shows a newest item at 18 December and the EU digital-strategy feed at 16 December, neither on AI. The 20 December edition ruled out the Shanghai meeting as unverified; Xinhua, the Chinese foreign ministry and the South China Morning Post have since confirmed it, so it is carded today. Ruled out as pre-window: Toronto's hyperscale data centre moratorium (council vote 10 December), New York's AI toy ban (signed 24 November), Wikimedia's hardware cost disclosure (11 December), Google's Gemini 4 Argon (16 December) and the Trump administration's Super Intelligence Force (announced 4 October). Ruled out as repeats: the Neel Nanda resignation, the sworn declarations in the 16 December states' lawsuit, a second Google engineer's resignation (Jeff Klingner, 10 December) and Illinois's SB 315 frontier audit law (signed in July). Ruled out as cover of the carded story: the AP report of 18 December on US retailers pulling AI toys. Ruled out as control-layer items for the cyber digest: the Home Affairs cyberattack of 20 December and coverage of the AI-enabled hacking wave.</p></details>
+</section>
+<section id="theme-1" class="section t-mkt">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Market &amp; geopolitics <span class="count">2 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-mkt num-1" id="story-1"><div class="card-accent"></div><div class="story-number">1</div><h3>The US Senate passed a package of AI chip export controls after the defence bill failed</h3><p class="summary"><strong>The US Senate</strong> passed a package of AI chip export controls by unanimous consent in the early hours of 20 December. It combines three bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act. The Senate acted after the annual defence bill that would have carried the same provisions failed for the first time in more than six decades. The Overwatch Act gives Congress a greater say over which chips American companies may sell to China. The Chip Security Act requires advanced chips sold abroad to carry safeguards that reveal diversion. The MATCH Act targets chipmaking equipment. The text was not released before the vote. The package goes to the House, which could vote next week.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The Senate passed the package at about 3:30am on a voice vote, minutes after a $1 trillion defence spending bill failed. A statutory control is harder to adjust than a licence rule, which is the point. For anyone renting GPU capacity in South-East Asia the test is the one Nvidia began setting for its own customers last week: name the end user, and show where the chip went.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html" target="_blank" rel="noopener">CNBC — Senate approves chip export control bills amid Nvidia scandal, sends to House</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis o-proposed"><span class="lb">Oblig.</span>Proposed</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Specialised (a business network&#x27;s report, matched by The Washington Post and AFP, and the Senate&#x27;s own bill record for S.6088)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Specialised</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-20</span></div><div class="mrow qualrow"><span class="q">a business network&#x27;s report, matched by The Washington Post and AFP</span></div></div></article>
+<article class="story-card t-mkt num-2" id="story-2"><div class="card-accent"></div><div class="story-number">2</div><h3>China-led AI body begins work with a call for joint guard rails</h3><p class="summary"><strong>Wang Yi</strong>, China's foreign minister, told the first plenary meeting of the World Artificial Intelligence Cooperation Organisation on 19 December to build joint technical guard rails and avoid unrestrained competition. The council adopted its rules of procedure and secretariat rules and appointed its first secretary-general. Xinhua said the body had entered a new phase of substantive operation. The organisation is structured as an independent intergovernmental body. It began with 29 founding members, mostly from the Global South, and has added nine more.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The first intergovernmental AI body is now operating, and Beijing hosts it. Its members are mostly states with little say in the US-led Pax Silica grouping, which has 26 members and covers supply-chain security. Wang's call is a statement of intent, not a binding text. For AUNZ readers the question is whether global AI governance now splits into two blocs before any agreement is reached.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session" target="_blank" rel="noopener">South China Morning Post — Wang Yi calls for joint AI guard rails as China-led body holds first plenary session</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Specialised (a Hong Kong masthead reporting from the meeting&#x27;s official read-out, corroborated by Xinhua and the foreign ministry&#x27;s text of Wang&#x27;s speech)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Specialised</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-19</span></div><div class="mrow qualrow"><span class="q">a Hong Kong masthead reporting from the meeting&#x27;s official read-out</span></div></div></article>
+</div></section>
+<section id="theme-2" class="section t-res">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6.5L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg></span> Research &amp; evidence <span class="count">2 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-res num-3" id="story-3"><div class="card-accent"></div><div class="story-number">3</div><h3>Seven in ten Americans expect a major AI crisis within a year</h3><p class="summary"><strong>A Washington Post-Ipsos poll</strong> published on 20 December found 71% of Americans expect artificial intelligence to cause a major crisis in the United States within the next year. Sixty-eight per cent said the federal government is doing too little to regulate it, and 10% said too much. The poll was fielded from 4 to 8 December among 2,473 adults. Asked before any AI questions what Congress should address, 6% named AI against 41% who named the cost of living. About 80% of Democrats were concerned, against 60% of Republicans.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The gap is the story: broad fear of a crisis, and little appetite to spend political capital on it. There is also a difference worth holding. The question that precedes the AI ones finds most Americans worried about household costs rather than AI. The poll is the Post's own, with its sample and field dates published. It followed Pew's finding on 18 December that 45% expect AI to hurt society over the next 20 years.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/" target="_blank" rel="noopener">The Washington Post — Most Americans fear AI will cause a major crisis in the next year, poll finds</a></div><div class="mrow axisrow"><span class="axis i-low"><span class="lb">Impact</span>Low</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (the newspaper&#x27;s own poll, with its methodology published)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-20</span></div><div class="mrow qualrow"><span class="q">the newspaper&#x27;s own poll, with its methodology published</span></div></div></article>
+<article class="story-card t-res num-4" id="story-4"><div class="card-accent"></div><div class="story-number">4</div><h3>Just 28% of listed Australian firms described adopting AI in 2026</h3><p class="summary"><strong>The e61 Institute</strong> published a research note on 21 December built from the earnings calls of Australian listed firms. Half discussed AI in their 2026 calls, and 28% described specific adoption actions, roughly double the year before. Firms most often described AI inside a product, such as an AI-assisted search tool. Mentions of AI for employee productivity rose sharply from a low base. Model reliability was the most commonly cited barrier, and mentions of AI risks rose sharply.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The measure is a useful antidote to the adoption headlines. It counts what executives said they did, not what they plan. Two findings matter for AUNZ boards: AI adoption is not yet visible in capital spending, employment or revenue per worker in the Australian data, and firms name model reliability as the main barrier. The note is not peer reviewed.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://e61.in/what-are-australian-firms-saying-about-ai-adoption-and-what-are-they-actually-doing/" target="_blank" rel="noopener">e61 Institute — What are Australian firms saying about AI adoption and what are they actually doing?</a></div><div class="mrow axisrow"><span class="axis i-low"><span class="lb">Impact</span>Low</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Specialised (an independent economics research institute&#x27;s own note, not peer reviewed)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Specialised</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-21</span></div><div class="mrow qualrow"><span class="q">an independent economics research institute&#x27;s own note, not peer reviewed</span></div></div></article>
+</div></section>
+<section id="theme-3" class="section t-sec">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span> AI security &amp; agentic risk <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-sec num-5" id="story-5"><div class="card-accent"></div><div class="story-number">5</div><h3>AI toys on sale in Australia draw warnings over children's privacy</h3><p class="summary"><strong>The ABC</strong> reported on 19 December that AI toys using microphones and online chatbots are on sale through Australian retailers and international sellers. One listing on Amazon Australia recommended a toy for ages 16 to 18 while showing young children using it. Play therapist Kate Renshaw said the toys store children's speech online. She called for a ban for under-fives and caution for ages six to 12. Act for Kids chief executive Katrina Lines said the toys could give harmful advice and foster dependency. New York and California have passed five-year bans.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Australia is the gap. Two US states have legislated a pause and Amazon has pulled stock there, while the ACCC referred questions to the eSafety Commissioner. The ABC's reporting is its own, with named clinicians and the retailer's response. For parents and schools the question is simple: these toys record a child's voice and send it to a server.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550" target="_blank" rel="noopener">ABC News — Experts say AI toys could threaten childhood privacy</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Specialised (the national broadcaster&#x27;s own reporting, with named clinicians, retail listings and the retailer&#x27;s response)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Specialised</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-19</span></div><div class="mrow qualrow"><span class="q">the national broadcaster&#x27;s own reporting, with named clinicians</span></div></div></article>
+</div></section>
+<section id="analytics" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span> Coverage this edition <span class="count">5 stories &middot; 3 themes &middot; 5 sources</span></h2>
+<div class="bar-chart"><h3>Where the window's stories landed</h3>
+<div class="bar-row t-mkt"><span class="bar-label">Market &amp; geopolitics</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row t-res"><span class="bar-label">Research &amp; evidence</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row t-sec"><span class="bar-label">AI security &amp; agentic risk</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">1</span></div>
+</div>
+<div class="bar-chart"><h3>Evidence class — what kind of claim each story carries</h3>
+<div class="bar-row mono"><span class="bar-label">Confirmed</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">5</span></div>
+<p class="empty-note">A vendor&rsquo;s claim about its own product is recorded here as a claim, never as a measurement — the axis is orthogonal to verification, so a story can be Verified (they did say it) and a Vendor claim (the capability is unreplicated) at once.</p>
+</div>
+<div class="bar-chart"><h3>Verification gate</h3>
+<div class="bar-row mono"><span class="bar-label">Verified</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">5</span></div>
+<div class="bar-row mono"><span class="bar-label">Reported</span><div class="bar-track"></div><span class="bar-val">0</span></div>
+<div class="bar-row mono"><span class="bar-label">Unverified</span><div class="bar-track"></div><span class="bar-val">0</span></div>
+</div>
+</section>
+
+<section id="legend" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Key to this page <span class="count">how to read it</span></h2>
+
+<div class="legend-group">
+<h3>Impact &mdash; the only coloured axis</h3>
+<p>How far the risk, obligation or capability position moves. <strong>Impact is not harm</strong>:
+half of what this digest carries &mdash; a model release, a research result, a funding round &mdash; is
+not a harm at all. The band is driven by precedent, blast radius, reversibility, structural change
+and sector criticality, not by a severity dictionary borrowed from cyber incidents.</p>
+<p><span class="axis i-low"><span class="lb">Impact</span>Low</span>
+<span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span>
+<span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span>
+<span class="axis i-severe"><span class="lb">Impact</span>Severe</span>
+<span class="axis i-critical"><span class="lb">Impact</span>Critical</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Obligation &mdash; does it bind an AUNZ organisation?</h3>
+<p>Rendered only when the band is not <em>None</em>; a pill reading &ldquo;Obligation: None&rdquo; on
+every card is noise. <em>Proposed</em> means text exists; <em>Signalled</em> means a minister or a
+government has said it will &mdash; a two-stage ministerial statement stays Signalled. Where an
+obligation is claimed, the card names the instrument <em>and</em> its operative provision.</p>
+</div>
+
+<div class="legend-group">
+<h3>Evidence &mdash; how established is the claim?</h3>
+<p>Orthogonal to verification, and the reason this product exists separately from the cyber digest:
+an AI capability claim usually cannot be verified at all. A vendor testifying about its own model is
+<strong>Verified</strong> (they did say it) and simultaneously a <strong>Vendor claim</strong> (the
+capability is unreplicated). Both badges render.</p>
+<p><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span>
+<span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span>
+<span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span>
+<span class="axis e-independently-evaluated"><span class="lb">Evidence</span>Independently evaluated</span>
+<span class="axis e-unreplicated-preprint"><span class="lb">Evidence</span>Unreplicated preprint</span>
+<span class="axis e-rumoured"><span class="lb">Evidence</span>Rumoured</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Capability delta &mdash; frontier themes only</h3>
+<p><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier step-change</span>
+<span class="axis d-material"><span class="lb">Cap.</span>Material</span>
+<span class="axis d-incremental"><span class="lb">Cap.</span>Incremental</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Source reliability and verification</h3>
+<table class="data-table">
+<thead><tr><th>Tier</th><th>Label</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><span class="tier-badge tier-1">1</span></td><td>Very High</td><td>Official, first-party or regulator &mdash; the instrument, the register entry, the vendor&rsquo;s own newsroom or research blog</td></tr>
+<tr><td><span class="tier-badge tier-2">2</span></td><td>High</td><td>Established wire and specialist reporting, and independent evaluators</td></tr>
+<tr><td><span class="tier-badge tier-3">3</span></td><td>Moderate</td><td>General technology and specialist AI media; market coverage relaying a company&rsquo;s own numbers</td></tr>
+<tr><td><span class="tier-badge tier-4">4</span></td><td>Low</td><td>Social, forum and release-tracker sites &mdash; leads only, never cited</td></tr>
+</tbody>
+</table>
+<p><span class="verification v-verified"><span class="dot"></span> Verified</span> established by first-party disclosure, a regulator, or two or more independent sources. <span class="verification v-reported"><span class="dot"></span> Reported</span> a single credible outlet, or a party&rsquo;s own account. <span class="verification v-unverified"><span class="dot"></span> Unverified</span> circulating without a source that meets the bar.</p>
+</div>
+
+<div class="legend-group">
+<h3>Three rules that shape what appears</h3>
+<p><strong>Freshness is a state-change test, not a date test.</strong> An item qualifies when
+something moved &mdash; a model shipped, a rule commenced, a vulnerability was exploited, a subpoena
+was served, a paper published. The window is 48 hours, 72 across a weekend bridge, and it is stated
+on every edition. Anything older appears in the executive summary as context, never as an entry.</p>
+<p><strong>An empty theme stays empty.</strong> Where a theme has no qualifying item it is listed in
+the coverage table with the count it earned and rendered as no section at all &mdash; never as a
+zero bar and never padded with stale material.</p>
+<p><strong>Suppression.</strong> A story that ran in either of the previous two editions is not
+repeated unless the day adds a fact, and the new fact must be what the entry is about.</p>
+</div>
+</section>
+
+<footer class="footer"><nav class="ednav"><a class="edlink prev" href="2026-12-20.html"><span class="dl">← Older</span><span class="dd">20 December 2026</span></a><a class="edlink next dis" aria-hidden="true" tabindex="-1"><span class="dl">Newer →</span><span class="dd">&nbsp;</span></a></nav><div class="source-line">AI Digest generated 2026-12-21. Sources: CNBC (1), South China Morning Post (1), The Washington Post (1), e61 Institute (1), ABC News (1). Largest single source: CNBC — 1/5 (20%). Within the 40% threshold.</div><div class="note">Window: 48 hours to 21 December 2026. Stories are grouped by layer of the stack, not by industry sector; a theme with no qualifying item is listed in the coverage table above and rendered as no section at all. Colour on this page means impact severity and nothing else.</div><div class="links"><a href="/daily/">All editions</a><a href="/about/">About the AI Digest</a><a href="https://peterjaycox.com">Hub</a></div></footer>
+
+</main>
+</div>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+
+function syncScroll(){
+var h=document.documentElement;
+var p=(h.scrollTop||document.body.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+document.getElementById('progress').style.width=Math.min(p,100)+'%';
+var bt=document.getElementById('back-top');
+bt.classList.toggle('visible',(h.scrollTop||document.body.scrollTop)>300);
+var sections=document.querySelectorAll('section[id]');
+var links=document.querySelectorAll('#toc a');
+/* Default the marker to the first section so the rail is never blank: with
+   cur starting empty, no link carried .active until a section crossed the
+   250px line, so the panel showed no position marker on load. */
+var cur=sections.length?sections[0].id:'';
+sections.forEach(function(s){
+var t=s.getBoundingClientRect().top;
+if(t<250) cur=s.id;
+});
+links.forEach(function(l){
+l.classList.toggle('active',l.dataset.section===cur);
+});
+}
+window.addEventListener('scroll',syncScroll,{passive:true});
+syncScroll();
+/* Mobile rail collapse. Desktop is untouched: every rule lives inside the
+   <=860px media query, so the class is inert above the breakpoint. Without JS
+   the markup stays expanded (aria-expanded="true"), which is the old
+   behaviour, not a broken one. */
+var _tocNav=document.getElementById('toc');
+var _tocBtn=document.getElementById('toc-toggle');
+function tocIsNarrow(){return window.matchMedia('(max-width:860px)').matches;}
+function setToc(open){
+if(!_tocNav||!_tocBtn)return;
+_tocNav.classList.toggle('toc-collapsed',!open);
+_tocBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(_tocBtn){
+setToc(!tocIsNarrow());
+_tocBtn.addEventListener('click',function(){setToc(_tocNav.classList.contains('toc-collapsed'));});
+/* Choosing a destination should reveal it, not leave the open rail covering it.
+   The rail sits ABOVE the content, so collapsing it shifts the target up by the
+   rail's height (~412px) — which cancels the browser's own anchor scroll, and
+   would yank the reader if we collapsed after landing. So: close the rail,
+   force the reflow, then navigate. A native fragment change (not
+   scrollIntoView) keeps :target working. Desktop stays on the native path. */
+Array.prototype.forEach.call(_tocNav.querySelectorAll('#toc-list a'),function(a){
+a.addEventListener('click',function(e){
+if(!tocIsNarrow())return;
+var id=(a.getAttribute('href')||'').slice(1);
+var el=id&&document.getElementById(id);
+if(!el)return;
+e.preventDefault();
+setToc(false);
+void _tocNav.offsetHeight;
+if(location.hash==='#'+id){el.scrollIntoView();}else{location.hash='#'+id;}
+});
+});
+}
+function setView(m,remember){
+document.body.classList.toggle('exec-view',m==='exec');
+document.getElementById('btn-full').classList.toggle('active',m==='full');
+document.getElementById('btn-exec').classList.toggle('active',m==='exec');
+document.querySelectorAll('.story-card').forEach(function(c){
+var interactive=m==='exec';
+c.setAttribute('role',interactive?'button':null);
+c.setAttribute('tabindex',interactive?'0':null);
+c.setAttribute('aria-expanded',interactive?(c.classList.contains('expanded')?'true':'false'):null);
+});
+/* The choice used to reset on every page load, so a reader who wanted the
+   brief view made the same click on every edition they opened. */
+if(remember!==false){try{localStorage.setItem('aidigest:view',m);}catch(e){}}
+}
+try{if(localStorage.getItem('aidigest:view')==='exec')setView('exec',false);}catch(e){}
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape') setView('full');
+});
+function toggleCard(c){ if(!document.body.classList.contains('exec-view'))return; c.classList.toggle('expanded'); c.setAttribute('aria-expanded',c.classList.contains('expanded')?'true':'false'); }
+document.querySelectorAll('.story-card').forEach(function(c){
+c.addEventListener('click',function(e){
+if(e.target.closest('a')) return;
+toggleCard(this);
+});
+c.addEventListener('keydown',function(e){
+if(e.target.closest('a')) return;
+if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggleCard(this); }
+});
+});
+document.querySelectorAll('#toc a').forEach(function(l){
+l.setAttribute('role','navigation');
+});
+var _tocObs=new MutationObserver(function(){
+document.querySelectorAll('#toc a.active').forEach(function(a){a.setAttribute('aria-current','location');});
+document.querySelectorAll('#toc a:not(.active)').forEach(function(a){a.removeAttribute('aria-current');});
+});
+_tocObs.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+/* Executive Summary threads: collapse toggle + mini-TOC scrollspy (progressive). */
+document.querySelectorAll('.exec-thread').forEach(function(c){
+var btn=c.querySelector('.exec-toggle');if(!btn)return;
+var body=c.querySelector('.exec-body');var prev=c.querySelector('.exec-preview');
+function setOpen(open){body.hidden=!open;if(prev)prev.hidden=open;btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Collapse':'Expand';}
+btn.addEventListener('click',function(){setOpen(body.hidden);});
+});
+/* mini-TOC scrollspy (progressive enhancement): highlight the thread whose
+   card top has just crossed the top threshold — mirrors the main rail pattern. */
+var _excur=null;
+function execScrollSpy(){var cur=null;document.querySelectorAll('.exec-thread').forEach(function(t){if(t.getBoundingClientRect().top<=150){cur=t.id;}});if(cur!==_excur){_excur=cur;document.querySelectorAll('.exec-toc-link').forEach(function(a){a.classList.toggle('active',a.dataset.threadTarget===cur);});}}
+window.addEventListener('scroll',execScrollSpy,{passive:true});
+execScrollSpy();
+
+</script>
+</body>
+</html>
