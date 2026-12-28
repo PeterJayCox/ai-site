@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Digest — 29 December 2026</title>
+<meta name="description" content="6 stories across 3 themes in the 27&amp;ndash;29 December 2026 window, with an Australian and New Zealand read.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+
+/* Appearance: three states, default = auto (follows the OS). Click cycles
+   auto -> pin -> the other pin -> auto; Shift-click returns to auto. Pinned
+   choice lives in `ai-theme2`; the legacy `ai-theme` key is discarded. */
+(function(){var d=document.documentElement;
+function sys(){try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}catch(e){return 'dark';}}
+function saved(){try{var s=localStorage.getItem('ai-theme2');return (s==='light'||s==='dark')?s:null;}catch(e){return null;}}
+function mode(){return saved()||'auto';}
+function save(m){try{if(m==='auto'){localStorage.removeItem('ai-theme2');}else{localStorage.setItem('ai-theme2',m);}}catch(e){}}
+function label(m){var b=document.querySelector('.theme-toggle');if(!b){return;}
+var t={auto:'Appearance: auto \u2014 follows your system ('+sys()+'). Click to cycle auto \u2192 light \u2192 dark.',
+light:'Appearance: light (pinned). Shift-click to follow your system again.',
+dark:'Appearance: dark (pinned). Shift-click to follow your system again.'}[m];
+if(t){b.setAttribute('title',t);b.setAttribute('aria-label',t);}}
+function apply(){var m=mode();d.setAttribute('data-theme',m==='auto'?sys():m);d.setAttribute('data-theme-mode',m);label(m);}
+/* Cycle visits all three states, always flipping away from what is on screen
+   first: auto -> a pin (opposite of the current look) -> the other pin -> auto. */
+function cycle(ev){var m=mode();
+if(ev&&ev.shiftKey){save('auto');}
+else if(m==='auto'){save(sys()==='dark'?'light':'dark');}
+else if(m===sys()){save('auto');}
+else{save(m==='light'?'dark':'light');}
+apply();}
+function followSystem(){if(!saved()){apply();}}
+try{localStorage.removeItem('ai-theme');}catch(e){}
+window.__aiSysTheme=sys;
+window.__aiTheme={cycle:cycle,apply:apply,mode:mode,setAuto:function(){save('auto');apply();}};
+apply();
+try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)');
+if(mq&&mq.addEventListener){mq.addEventListener('change',followSystem);}}catch(e){}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',apply);}
+})();
+
+</script>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/digest.css">
+</head>
+<body>
+<nav class="topnav"><div class="inner">
+  <a class="brand" href="/"><span class="dot"></span>AI&nbsp;Digest<small>daily</small></a>
+  <div class="navlinks">
+    <a href="/daily/" class="active"><span class="t">Editions</span></a>
+    <a href="/about/"><span class="t">About</span></a>
+    <a href="https://peterjaycox.com"><span class="t">Hub</span></a>
+    <a href="https://cyber.peterjaycox.com"><span class="t">Cyber</span></a>
+    <a href="https://intel.peterjaycox.com"><span class="t">Intel</span></a>
+  </div>
+  <div class="theme-toggle" role="button" tabindex="0" aria-label="Appearance" title="Appearance" onclick="window.__aiTheme.cycle(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.__aiTheme.cycle(event)}"><span class="tt-auto" aria-hidden="true">🌗</span><span class="tt-light" aria-hidden="true">☀️</span><span class="tt-dark" aria-hidden="true">🌙</span></div>
+</div></nav>
+
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="progress"></div>
+<div class="wrap">
+<nav id="toc" aria-label="Table of contents">
+<div class="toc-title" aria-hidden="true">AI Digest</div>
+<button type="button" id="toc-toggle" aria-expanded="true" aria-controls="toc-list"><span>Contents</span><span class="toc-chev" aria-hidden="true">▾</span></button>
+<div id="toc-list">
+<a href="#exec" data-section="exec"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span><span class="tlabel">Executive summary</span></a>
+<a href="#theme-1" data-section="theme-1"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span><span class="tlabel">Regulation &amp; obligation</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-1" data-story="story-1" title="China sends its first draft AI law to the National People&#x27;s Congress"><span class="tsub-n">1</span><span class="tsub-label">China sends its first draft AI law to the National People&#x27;s Congress</span></a>
+<a href="#theme-2" data-section="theme-2"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span><span class="tlabel">AI security &amp; agentic risk</span><span class="tcount">2</span></a>
+<a class="tsub" href="#story-2" data-story="story-2" title="Mistral says an intruder reached a small number of Vibe sandboxes"><span class="tsub-n">2</span><span class="tsub-label">Mistral says an intruder reached a small number of Vibe sandboxes</span></a>
+<a class="tsub" href="#story-3" data-story="story-3" title="360 traces AI-assisted attacks on Chinese payment firms to a hacking platform"><span class="tsub-n">3</span><span class="tsub-label">360 traces AI-assisted attacks on Chinese payment firms to a hacking platform</span></a>
+<a href="#theme-3" data-section="theme-3"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Market &amp; geopolitics</span><span class="tcount">3</span></a>
+<a class="tsub" href="#story-4" data-story="story-4" title="Singapore charges Megaspeed over the transfer of 576 Nvidia servers"><span class="tsub-n">4</span><span class="tsub-label">Singapore charges Megaspeed over the transfer of 576 Nvidia servers</span></a>
+<a class="tsub" href="#story-5" data-story="story-5" title="Report puts OpenAI below its own fourth-quarter revenue target"><span class="tsub-n">5</span><span class="tsub-label">Report puts OpenAI below its own fourth-quarter revenue target</span></a>
+<a class="tsub" href="#story-6" data-story="story-6" title="New Zealand&#x27;s business ministry deferred work on monitoring AI job losses"><span class="tsub-n">6</span><span class="tsub-label">New Zealand&#x27;s business ministry deferred work on monitoring AI job losses</span></a>
+<a href="#analytics" data-section="analytics"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span><span class="tlabel">Coverage</span></a>
+<a href="#legend" data-section="legend"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Key to this page</span></a>
+</div>
+</nav>
+<main id="main" class="main">
+
+<header class="hero" id="top">
+<div class="hero-grid"></div>
+<div class="kicker">// ai digest &middot; 48-hour window &middot; 27&ndash;29 December 2026</div>
+<h1 class="hero-date">Tuesday<span class="sep">&middot;</span>29 December 2026</h1>
+<p class="hero-brand">AI Digest</p>
+<p class="subtitle">A daily read on artificial intelligence &mdash; what moved at each layer of the stack, and what it obliges an Australian or New Zealand organisation to do about it</p>
+<div class="hero-chips"><span class="chip chip-accent">6 stories</span><span class="chip">3 themes</span><span class="chip">6 sources</span><span class="chip">48-hour window</span><span class="chip chip-guard"><i></i>AU/NZ watchlist active</span></div>
+</header>
+
+<div class="controls">
+<button class="btn active" id="btn-full" onclick="setView('full')">Full report</button>
+<button class="btn" id="btn-exec" onclick="setView('exec')">Executive view</button>
+</div>
+
+<section id="exec" class="exec-summary">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span> Executive Summary <span class="count">6 stories</span></h2>
+<p><strong>China's legislature has begun reading a comprehensive AI statute.</strong> The draft went to the National People's Congress Standing Committee for a first reading on 28 December. Xinhua says it covers development, governance and international cooperation. Global Times reports it runs to 81 articles in six chapters, with a national coordination mechanism, a tiered governance regime and penalties for failing security duties. Nothing is enforceable yet.</p>
+<p><strong>Singapore charged Megaspeed over the transfer of Nvidia servers.</strong> Police said on 28 December that the company conspired to move 576 servers worth about US$162 million to another firm. Megaspeed is the seventh company charged in a chip investigation that began in February 2025. The charges are not proven.</p>
+<p><strong>Mistral says an intruder reached Vibe sandboxes in early November.</strong> The company emailed affected customers on 24 December and confirmed the incident on 27 December. Only sandboxes created on 3 and 4 November could be reached, and Mistral says it cannot tell what was stored in them or copied. It has published no advisory.</p>
+<p><strong>OpenAI missed its own fourth-quarter revenue target, the Financial Times reported.</strong> Revenue growth slowed after the company reached a $50 billion annualised rate in the summer, and it burned $13.5 billion in cash in the quarter. OpenAI has not confirmed the figures.</p>
+<div class="au-context-box"><p><strong>Australian & New Zealand context.</strong> No Australian regulator or minister published an AI item in the window. The Prime Minister's media page is newest at 25 December, Minister Ayres' at 22 December and Assistant Minister Charlton's at 9 December. The OAIC's media centre is newest at 11 December, ASIC at 23 December, eSafety at 24 December, the Australian AI Safety Institute at 5 November and the Joint Select Committee on AI at 24 November. Home Affairs dates its listing only from the CMS clock, so its freshness is unknown. In New Zealand, MBIE has deferred work on monitoring AI-related job loss. The NZ Privacy Commissioner is newest at 1 December, the NZ NCSC at 9 March and the AI Forum at 16 December.</p></div>
+<details class="method"><summary><span class="mi">&#8942;</span>Methodology &mdash; what the sweep checked</summary><p>the spine sweep, the ministerial passes and the AUNZ instrument check were run on 29 December against a 48-hour window (27–29 December). No card cites a Tier-A anchor. The disclosure layer was quiet: OpenAI's news feed is newest at 23 December, Anthropic's listing at 22 December, Google's AI blog at 21 December and DeepMind at 27 December, which the previous edition carded. Anthropic's news page again pins a moving date on the Claude Opus 5.6 launch article, reading "December 28, 2026" this morning while the listing's ISO dates stop at 22 December. The evidence layer was re-probed: UK AISI's research listing rendered dates with its newest item at 18 December, NIST CAISI's newest publication is its 24 November draft SP 2400-801, NIST's newest news item is a 22 December blog post, and METR's listings are newest at 22 December. The register layer: the AI Incident Database's newest entry is dated 27 December but reposts Kinatico's 27 November ASX disclosure, and the OECD AI Incidents Monitor carries entries dated 26–27 December. The ministerial pass read pm.gov.au/media (newest 25 December), minister.industry.gov.au/t-ayres/media (newest 22 December) and minister.industry.gov.au/charlton/media (newest 9 December); ministers.pmc.gov.au serves no readable dates. The AUNZ instrument check read the OAIC media centre through its rendered listing (newest 11 December), ASIC (newest 23 December), eSafety (newest 24 December), the Australian AI Safety Institute (5 November), the Joint Select Committee on AI (24 November), ai.gov.au (May), the NZ Privacy Commissioner (1 December), the NZ NCSC (9 March) and the AI Forum (16 December). Ruled out as pre-window: the Reuters report on sworn declarations filed in the four-state AI lawsuit, whose statements date from mid-December. Ruled out as a vendor how-to: AWS's 28 December post on Amazon Bedrock Managed Agents for OpenAI, a Tier-A host describing a preview that predates it. Ruled out as unverified: a report that xAI would launch Grok 4.8 on 29 December, with no vendor announcement.</p></details>
+</section>
+<section id="theme-1" class="section t-reg">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span> Regulation &amp; obligation <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-reg num-1" id="story-1"><div class="card-accent"></div><div class="story-number">1</div><h3>China sends its first draft AI law to the National People's Congress</h3><p class="summary"><strong>China's top legislature</strong> began the first reading of a draft Artificial Intelligence Law on Monday 28 December. The draft went to the 26th session of the 14th National People's Congress Standing Committee, which runs to Thursday. Xinhua described it as a foundational and comprehensive law setting out provisions on development, governance and international cooperation. Global Times, citing the text, put it at six chapters and 81 articles. It proposes a national AI coordination mechanism, a tiered and category-based governance regime, a flexible regulatory system and a safety risk prevention system covering the whole AI lifecycle. It also sets out legal liability for failing security obligations, for conduct that creates a safety risk and for attacks on AI systems themselves.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">China has regulated AI through rules for applications, including generative services from 2023. An 81-article statute with its own penalties is a different instrument, and it arrives alongside the export-control dispute over chips. The draft also claims a role in setting global AI rules. AUNZ readers should watch two parts: the tiered governance model, which resembles the obligations trading partners must now map onto, and the security provisions, which place duties on model and system operators.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://english.news.cn/20261228/3cfad8b03c9b404b8c425c72d2aae513/c.html" target="_blank" rel="noopener">Xinhua — China&#x27;s top legislature mulls draft AI law</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis o-proposed"><span class="lb">Oblig.</span>Proposed</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (the state news agency Xinhua reporting the submission, with the article count from Global Times)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-28</span></div><div class="mrow qualrow"><span class="q">the state news agency Xinhua reporting the submission, with the article count from Global Times</span></div></div></article>
+</div></section>
+<section id="theme-2" class="section t-sec">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span> AI security &amp; agentic risk <span class="count">2 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-sec num-2" id="story-2"><div class="card-accent"></div><div class="story-number">2</div><h3>Mistral says an intruder reached a small number of Vibe sandboxes</h3><p class="summary"><strong>Mistral AI</strong> said on Sunday 27 December that an unidentified intruder accessed a limited number of its Vibe sandboxes. The company told affected customers by email on 24 December that only sandboxes created on 3 and 4 November and active during the attack could be reached. It said it contained the access within hours, revoked the credentials and shut down every affected sandbox. Mistral told customers it cannot confirm what data was in each sandbox or what was copied. A Vibe Code sandbox can hold cloned repositories, uploaded files, session history and a GitHub access token. The company has published no advisory, and has not said how many customers were affected or how the intruder got in.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The customer email arrived about seven weeks after the intrusion. A cloned repository leaves no new GitHub log entry, and Git events are kept for seven days, so the records that would show what was read from 3 and 4 November were gone by mid-November. Revoking the credential does not fix the evidence gap: a key stored in a sandbox stays live at its issuing service until that service revokes it. Vendors that run agents in customer codebases now carry that commitment and that clock.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html" target="_blank" rel="noopener">The Hacker News — Intruder Breached Mistral AI&#x27;s Vibe Sandboxes</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (Mistral&#x27;s customer email and 27 December statement, reported by The Hacker News, Reuters and AFP)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-27</span></div><div class="mrow qualrow"><span class="q">Mistral&#x27;s customer email and 27 December statement, reported by The Hacker News, Reuters and AFP</span></div></div></article>
+<article class="story-card t-sec num-3" id="story-3"><div class="card-accent"></div><div class="story-number">3</div><h3>360 traces AI-assisted attacks on Chinese payment firms to a hacking platform</h3><p class="summary"><strong>China's security firm 360</strong> said on Monday 28 December that it had traced a wave of attacks on Chinese payment companies. It attributed them to an AI-powered platform used by the hackers. It said it found more than 100 attack operations against more than 700 corporate internet domains. In some cases the attackers went from a first probe to a way of moving money out in 12 hours. Caixin reported on 26 December that hackers breached settlement accounts linked to more than 50 third-party payment providers. One company lost several million yuan. China Daily reported that the attackers entered through the firms' own enterprise software before using direct bank connections to transfer funds. 360 did not name the platform or say who ran it.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The AI label rests on one vendor's tracing, and no police or financial regulator has published findings. The structural point is the perimeter. Many of the intermediaries involved, called fourth-party providers, hold no payment licence and carry weaker controls than the licensed firms behind them. AUNZ firms that pay through agent networks should treat the same weak link as local, and should expect regulators to ask who was accountable when funds moved through a provider with no licence.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.chinadaily.com.cn/a/202612/28/WS6b3278bde4b03ebf851a4d85.html" target="_blank" rel="noopener">China Daily — AI facilitates cyberattacks on third-party payment companies</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (China Daily and Caixin accounts drawing on industry sources, plus 360&#x27;s own tracing)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-28</span></div><div class="mrow qualrow"><span class="q">China Daily and Caixin accounts drawing on industry sources, plus 360&#x27;s own tracing</span></div></div></article>
+</div></section>
+<section id="theme-3" class="section t-mkt">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Market &amp; geopolitics <span class="count">3 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-mkt num-4" id="story-4"><div class="card-accent"></div><div class="story-number">4</div><h3>Singapore charges Megaspeed over the transfer of 576 Nvidia servers</h3><p class="summary"><strong>Singapore police</strong> charged Megaspeed International on 28 December with two counts under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, read with the Penal Code. The force said Megaspeed conspired with Aperia International to transfer 576 servers containing Nvidia chips, valued at about US$161.84 million, to Superphi. Reuters reported the equipment as 512 Dell and 64 Asustek servers. Megaspeed is the seventh company charged in the investigation. Five individuals have also been charged. Aperia and a related company were charged earlier in 2026 with fraud by false representation over declarations made when the servers were bought. The charges are not proven and the police said inquiries continue.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Enforcement has moved up the supply chain from the buyers of servers to the cloud company that moved them. The counts concern criminal proceeds, not chip exports, and no one has been charged with diverting goods to China. Megaspeed also sits at the centre of a separate US investigation. For anyone selling or renting accelerated compute, the lesson is that the resale path is now the evidence trail: declarations made at purchase can support charges years later.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct" target="_blank" rel="noopener">Singapore Police Force — Megaspeed International Pte Ltd charged for conspiring to illegally transfer servers containing Nvidia chips</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 1/4 — Primary (the Singapore Police Force statement of 28 December, with server detail from Reuters)"><span class="tier-1">&#9679;</span> Tier 1/4 &middot; Primary</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-28</span></div><div class="mrow qualrow"><span class="q">the Singapore Police Force statement of 28 December, with server detail from Reuters</span></div></div></article>
+<article class="story-card t-mkt num-5" id="story-5"><div class="card-accent"></div><div class="story-number">5</div><h3>Report puts OpenAI below its own fourth-quarter revenue target</h3><p class="summary">The Financial Times reported on 28 December that <strong>OpenAI</strong> missed the internal revenue targets it set for the fourth quarter. Growth has slowed since the company reached a $50 billion annualised run rate in the summer. The report said OpenAI burned about $13.5 billion in cash in the quarter while carrying plans for roughly $600 billion of computing spending through 2030. It is targeting a listing in the first half of 2027 after delaying it. OpenAI has not confirmed the revenue or cash figures, and the size of the shortfall has not been disclosed.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">A shortfall against an internal target is the first signal about whether the buildout can be paid for out of revenue rather than new money. Read it as a reported number, not a disclosed one, and read the burn rate against the spending plan. For AUNZ buyers, slower revenue growth at the largest supplier usually reaches them as changed pricing, changed terms or more aggressive bundling in a contract cycle.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252" target="_blank" rel="noopener">Investing.com — OpenAI revenue growth slows as Q4 results miss targets, FT reports</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-other"><span class="lb">Evidence</span>Other</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (the Financial Times citing people familiar with the matter, relayed by Investing.com, with no confirmation from OpenAI)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-28</span></div><div class="mrow qualrow"><span class="q">the Financial Times citing people familiar with the matter, relayed by Investing.com</span></div></div></article>
+<article class="story-card t-mkt num-6" id="story-6"><div class="card-accent"></div><div class="story-number">6</div><h3>New Zealand's business ministry deferred work on monitoring AI job losses</h3><p class="summary"><strong>New Zealand's Ministry of Business, Innovation and Employment</strong> has deferred work to monitor AI-related job loss, BusinessDesk reported on 28 December. The ministry said monitoring the effect on entry-level roles is a priority for its strengthened monitoring. BusinessDesk said officials took notes at a March meeting with Workers First union delegates, who reported reduced entry-level hiring and staff training their AI replacements. MBIE told the outlet it has not investigated how much employee information is entered into AI chatbots, and does not monitor AI use in recruitment. It says it has found no evidence of widespread job displacement.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Stable employment counts can conceal a change in who gets hired. If the ministry does not track recruitment use or chatbot inputs, it has no baseline against which to read the headline numbers. The delegates' account of banks cutting graduate intakes is anecdotal, and the ministry's own line is that the cause is unknown. For AUNZ employers, this is the gap to note: the metric that would show the effect is the one being added now rather than measured already.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.businessdesk.co.nz/technology/mega-ministry-defers-monitoring-of-ai-job-losses/S23R472H4RET3CN456X7RWNCGU/" target="_blank" rel="noopener">BusinessDesk — Mega ministry defers monitoring of AI job losses</a></div><div class="mrow axisrow"><span class="axis i-low"><span class="lb">Impact</span>Low</span><span class="axis e-other"><span class="lb">Evidence</span>Other</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (BusinessDesk, drawing on a ministry briefing paper and union delegates, subscriber-only)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-28</span></div><div class="mrow qualrow"><span class="q">BusinessDesk, drawing on a ministry briefing paper and union delegates, subscriber-only</span></div></div></article>
+</div></section>
+<section id="analytics" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span> Coverage this edition <span class="count">6 stories &middot; 3 themes &middot; 6 sources</span></h2>
+<div class="bar-chart"><h3>Where the window's stories landed</h3>
+<div class="bar-row t-reg"><span class="bar-label">Regulation &amp; obligation</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-sec"><span class="bar-label">AI security &amp; agentic risk</span><div class="bar-track"><div class="bar-fill" style="width:66.7%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row t-mkt"><span class="bar-label">Market &amp; geopolitics</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">3</span></div>
+</div>
+<div class="bar-chart"><h3>Evidence class — what kind of claim each story carries</h3>
+<div class="bar-row mono"><span class="bar-label">Confirmed</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">3</span></div>
+<div class="bar-row mono"><span class="bar-label">Other</span><div class="bar-track"><div class="bar-fill" style="width:66.7%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row mono"><span class="bar-label">Corroborated</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<p class="empty-note">A vendor&rsquo;s claim about its own product is recorded here as a claim, never as a measurement — the axis is orthogonal to verification, so a story can be Verified (they did say it) and a Vendor claim (the capability is unreplicated) at once.</p>
+</div>
+<div class="bar-chart"><h3>Verification gate</h3>
+<div class="bar-row mono"><span class="bar-label">Verified</span><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row mono"><span class="bar-label">Reported</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">4</span></div>
+<div class="bar-row mono"><span class="bar-label">Unverified</span><div class="bar-track"></div><span class="bar-val">0</span></div>
+</div>
+</section>
+
+<section id="legend" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Key to this page <span class="count">how to read it</span></h2>
+
+<div class="legend-group">
+<h3>Impact &mdash; the only coloured axis</h3>
+<p>How far the risk, obligation or capability position moves. <strong>Impact is not harm</strong>:
+half of what this digest carries &mdash; a model release, a research result, a funding round &mdash; is
+not a harm at all. The band is driven by precedent, blast radius, reversibility, structural change
+and sector criticality, not by a severity dictionary borrowed from cyber incidents.</p>
+<p><span class="axis i-low"><span class="lb">Impact</span>Low</span>
+<span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span>
+<span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span>
+<span class="axis i-severe"><span class="lb">Impact</span>Severe</span>
+<span class="axis i-critical"><span class="lb">Impact</span>Critical</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Obligation &mdash; does it bind an AUNZ organisation?</h3>
+<p>Rendered only when the band is not <em>None</em>; a pill reading &ldquo;Obligation: None&rdquo; on
+every card is noise. <em>Proposed</em> means text exists; <em>Signalled</em> means a minister or a
+government has said it will &mdash; a two-stage ministerial statement stays Signalled. Where an
+obligation is claimed, the card names the instrument <em>and</em> its operative provision.</p>
+</div>
+
+<div class="legend-group">
+<h3>Evidence &mdash; how established is the claim?</h3>
+<p>Orthogonal to verification, and the reason this product exists separately from the cyber digest:
+an AI capability claim usually cannot be verified at all. A vendor testifying about its own model is
+<strong>Verified</strong> (they did say it) and simultaneously a <strong>Vendor claim</strong> (the
+capability is unreplicated). Both badges render.</p>
+<p><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span>
+<span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span>
+<span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span>
+<span class="axis e-independently-evaluated"><span class="lb">Evidence</span>Independently evaluated</span>
+<span class="axis e-unreplicated-preprint"><span class="lb">Evidence</span>Unreplicated preprint</span>
+<span class="axis e-rumoured"><span class="lb">Evidence</span>Rumoured</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Capability delta &mdash; frontier themes only</h3>
+<p><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier step-change</span>
+<span class="axis d-material"><span class="lb">Cap.</span>Material</span>
+<span class="axis d-incremental"><span class="lb">Cap.</span>Incremental</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Source reliability and verification</h3>
+<table class="data-table">
+<thead><tr><th>Tier</th><th>Label</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><span class="tier-badge tier-1">1</span></td><td>Very High</td><td>Official, first-party or regulator &mdash; the instrument, the register entry, the vendor&rsquo;s own newsroom or research blog</td></tr>
+<tr><td><span class="tier-badge tier-2">2</span></td><td>High</td><td>Established wire and specialist reporting, and independent evaluators</td></tr>
+<tr><td><span class="tier-badge tier-3">3</span></td><td>Moderate</td><td>General technology and specialist AI media; market coverage relaying a company&rsquo;s own numbers</td></tr>
+<tr><td><span class="tier-badge tier-4">4</span></td><td>Low</td><td>Social, forum and release-tracker sites &mdash; leads only, never cited</td></tr>
+</tbody>
+</table>
+<p><span class="verification v-verified"><span class="dot"></span> Verified</span> established by first-party disclosure, a regulator, or two or more independent sources. <span class="verification v-reported"><span class="dot"></span> Reported</span> a single credible outlet, or a party&rsquo;s own account. <span class="verification v-unverified"><span class="dot"></span> Unverified</span> circulating without a source that meets the bar.</p>
+</div>
+
+<div class="legend-group">
+<h3>Three rules that shape what appears</h3>
+<p><strong>Freshness is a state-change test, not a date test.</strong> An item qualifies when
+something moved &mdash; a model shipped, a rule commenced, a vulnerability was exploited, a subpoena
+was served, a paper published. The window is 48 hours, 72 across a weekend bridge, and it is stated
+on every edition. Anything older appears in the executive summary as context, never as an entry.</p>
+<p><strong>An empty theme stays empty.</strong> Where a theme has no qualifying item it is listed in
+the coverage table with the count it earned and rendered as no section at all &mdash; never as a
+zero bar and never padded with stale material.</p>
+<p><strong>Suppression.</strong> A story that ran in either of the previous two editions is not
+repeated unless the day adds a fact, and the new fact must be what the entry is about.</p>
+</div>
+</section>
+
+<footer class="footer"><nav class="ednav"><a class="edlink prev" href="2026-12-28.html"><span class="dl">← Older</span><span class="dd">28 December 2026</span></a><a class="edlink next dis" aria-hidden="true" tabindex="-1"><span class="dl">Newer →</span><span class="dd">&nbsp;</span></a></nav><div class="source-line">AI Digest generated 2026-12-29. Sources: Xinhua (1), The Hacker News (1), China Daily (1), Singapore Police Force (1), Investing.com (1), BusinessDesk (1). Largest single source: Xinhua — 1/6 (17%). Within the 40% threshold.</div><div class="note">Window: 48 hours to 29 December 2026. Stories are grouped by layer of the stack, not by industry sector; a theme with no qualifying item is listed in the coverage table above and rendered as no section at all. Colour on this page means impact severity and nothing else.</div><div class="links"><a href="/daily/">All editions</a><a href="/about/">About the AI Digest</a><a href="https://peterjaycox.com">Hub</a></div></footer>
+
+</main>
+</div>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+
+function syncScroll(){
+var h=document.documentElement;
+var p=(h.scrollTop||document.body.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+document.getElementById('progress').style.width=Math.min(p,100)+'%';
+var bt=document.getElementById('back-top');
+bt.classList.toggle('visible',(h.scrollTop||document.body.scrollTop)>300);
+var sections=document.querySelectorAll('section[id]');
+var links=document.querySelectorAll('#toc a');
+/* Default the marker to the first section so the rail is never blank: with
+   cur starting empty, no link carried .active until a section crossed the
+   250px line, so the panel showed no position marker on load. */
+var cur=sections.length?sections[0].id:'';
+sections.forEach(function(s){
+var t=s.getBoundingClientRect().top;
+if(t<250) cur=s.id;
+});
+links.forEach(function(l){
+l.classList.toggle('active',l.dataset.section===cur);
+});
+}
+window.addEventListener('scroll',syncScroll,{passive:true});
+syncScroll();
+/* Mobile rail collapse. Desktop is untouched: every rule lives inside the
+   <=860px media query, so the class is inert above the breakpoint. Without JS
+   the markup stays expanded (aria-expanded="true"), which is the old
+   behaviour, not a broken one. */
+var _tocNav=document.getElementById('toc');
+var _tocBtn=document.getElementById('toc-toggle');
+function tocIsNarrow(){return window.matchMedia('(max-width:860px)').matches;}
+function setToc(open){
+if(!_tocNav||!_tocBtn)return;
+_tocNav.classList.toggle('toc-collapsed',!open);
+_tocBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(_tocBtn){
+setToc(!tocIsNarrow());
+_tocBtn.addEventListener('click',function(){setToc(_tocNav.classList.contains('toc-collapsed'));});
+/* Choosing a destination should reveal it, not leave the open rail covering it.
+   The rail sits ABOVE the content, so collapsing it shifts the target up by the
+   rail's height (~412px) — which cancels the browser's own anchor scroll, and
+   would yank the reader if we collapsed after landing. So: close the rail,
+   force the reflow, then navigate. A native fragment change (not
+   scrollIntoView) keeps :target working. Desktop stays on the native path. */
+Array.prototype.forEach.call(_tocNav.querySelectorAll('#toc-list a'),function(a){
+a.addEventListener('click',function(e){
+if(!tocIsNarrow())return;
+var id=(a.getAttribute('href')||'').slice(1);
+var el=id&&document.getElementById(id);
+if(!el)return;
+e.preventDefault();
+setToc(false);
+void _tocNav.offsetHeight;
+if(location.hash==='#'+id){el.scrollIntoView();}else{location.hash='#'+id;}
+});
+});
+}
+function setView(m,remember){
+document.body.classList.toggle('exec-view',m==='exec');
+document.getElementById('btn-full').classList.toggle('active',m==='full');
+document.getElementById('btn-exec').classList.toggle('active',m==='exec');
+document.querySelectorAll('.story-card').forEach(function(c){
+var interactive=m==='exec';
+c.setAttribute('role',interactive?'button':null);
+c.setAttribute('tabindex',interactive?'0':null);
+c.setAttribute('aria-expanded',interactive?(c.classList.contains('expanded')?'true':'false'):null);
+});
+/* The choice used to reset on every page load, so a reader who wanted the
+   brief view made the same click on every edition they opened. */
+if(remember!==false){try{localStorage.setItem('aidigest:view',m);}catch(e){}}
+}
+try{if(localStorage.getItem('aidigest:view')==='exec')setView('exec',false);}catch(e){}
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape') setView('full');
+});
+function toggleCard(c){ if(!document.body.classList.contains('exec-view'))return; c.classList.toggle('expanded'); c.setAttribute('aria-expanded',c.classList.contains('expanded')?'true':'false'); }
+document.querySelectorAll('.story-card').forEach(function(c){
+c.addEventListener('click',function(e){
+if(e.target.closest('a')) return;
+toggleCard(this);
+});
+c.addEventListener('keydown',function(e){
+if(e.target.closest('a')) return;
+if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggleCard(this); }
+});
+});
+document.querySelectorAll('#toc a').forEach(function(l){
+l.setAttribute('role','navigation');
+});
+var _tocObs=new MutationObserver(function(){
+document.querySelectorAll('#toc a.active').forEach(function(a){a.setAttribute('aria-current','location');});
+document.querySelectorAll('#toc a:not(.active)').forEach(function(a){a.removeAttribute('aria-current');});
+});
+_tocObs.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+/* Executive Summary threads: collapse toggle + mini-TOC scrollspy (progressive). */
+document.querySelectorAll('.exec-thread').forEach(function(c){
+var btn=c.querySelector('.exec-toggle');if(!btn)return;
+var body=c.querySelector('.exec-body');var prev=c.querySelector('.exec-preview');
+function setOpen(open){body.hidden=!open;if(prev)prev.hidden=open;btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Collapse':'Expand';}
+btn.addEventListener('click',function(){setOpen(body.hidden);});
+});
+/* mini-TOC scrollspy (progressive enhancement): highlight the thread whose
+   card top has just crossed the top threshold — mirrors the main rail pattern. */
+var _excur=null;
+function execScrollSpy(){var cur=null;document.querySelectorAll('.exec-thread').forEach(function(t){if(t.getBoundingClientRect().top<=150){cur=t.id;}});if(cur!==_excur){_excur=cur;document.querySelectorAll('.exec-toc-link').forEach(function(a){a.classList.toggle('active',a.dataset.threadTarget===cur);});}}
+window.addEventListener('scroll',execScrollSpy,{passive:true});
+execScrollSpy();
+
+</script>
+</body>
+</html>
