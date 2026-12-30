@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Digest — 31 December 2026</title>
+<meta name="description" content="6 stories across 4 themes in the 29&amp;ndash;31 December 2026 window, with an Australian and New Zealand read.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+
+/* Appearance: three states, default = auto (follows the OS). Click cycles
+   auto -> pin -> the other pin -> auto; Shift-click returns to auto. Pinned
+   choice lives in `ai-theme2`; the legacy `ai-theme` key is discarded. */
+(function(){var d=document.documentElement;
+function sys(){try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}catch(e){return 'dark';}}
+function saved(){try{var s=localStorage.getItem('ai-theme2');return (s==='light'||s==='dark')?s:null;}catch(e){return null;}}
+function mode(){return saved()||'auto';}
+function save(m){try{if(m==='auto'){localStorage.removeItem('ai-theme2');}else{localStorage.setItem('ai-theme2',m);}}catch(e){}}
+function label(m){var b=document.querySelector('.theme-toggle');if(!b){return;}
+var t={auto:'Appearance: auto \u2014 follows your system ('+sys()+'). Click to cycle auto \u2192 light \u2192 dark.',
+light:'Appearance: light (pinned). Shift-click to follow your system again.',
+dark:'Appearance: dark (pinned). Shift-click to follow your system again.'}[m];
+if(t){b.setAttribute('title',t);b.setAttribute('aria-label',t);}}
+function apply(){var m=mode();d.setAttribute('data-theme',m==='auto'?sys():m);d.setAttribute('data-theme-mode',m);label(m);}
+/* Cycle visits all three states, always flipping away from what is on screen
+   first: auto -> a pin (opposite of the current look) -> the other pin -> auto. */
+function cycle(ev){var m=mode();
+if(ev&&ev.shiftKey){save('auto');}
+else if(m==='auto'){save(sys()==='dark'?'light':'dark');}
+else if(m===sys()){save('auto');}
+else{save(m==='light'?'dark':'light');}
+apply();}
+function followSystem(){if(!saved()){apply();}}
+try{localStorage.removeItem('ai-theme');}catch(e){}
+window.__aiSysTheme=sys;
+window.__aiTheme={cycle:cycle,apply:apply,mode:mode,setAuto:function(){save('auto');apply();}};
+apply();
+try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)');
+if(mq&&mq.addEventListener){mq.addEventListener('change',followSystem);}}catch(e){}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',apply);}
+})();
+
+</script>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/digest.css">
+</head>
+<body>
+<nav class="topnav"><div class="inner">
+  <a class="brand" href="/"><span class="dot"></span>AI&nbsp;Digest<small>daily</small></a>
+  <div class="navlinks">
+    <a href="/daily/" class="active"><span class="t">Editions</span></a>
+    <a href="/about/"><span class="t">About</span></a>
+    <a href="https://peterjaycox.com"><span class="t">Hub</span></a>
+    <a href="https://cyber.peterjaycox.com"><span class="t">Cyber</span></a>
+    <a href="https://intel.peterjaycox.com"><span class="t">Intel</span></a>
+  </div>
+  <div class="theme-toggle" role="button" tabindex="0" aria-label="Appearance" title="Appearance" onclick="window.__aiTheme.cycle(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.__aiTheme.cycle(event)}"><span class="tt-auto" aria-hidden="true">🌗</span><span class="tt-light" aria-hidden="true">☀️</span><span class="tt-dark" aria-hidden="true">🌙</span></div>
+</div></nav>
+
+<a href="#main" class="skip-link">Skip to content</a>
+<div id="progress"></div>
+<div class="wrap">
+<nav id="toc" aria-label="Table of contents">
+<div class="toc-title" aria-hidden="true">AI Digest</div>
+<button type="button" id="toc-toggle" aria-expanded="true" aria-controls="toc-list"><span>Contents</span><span class="toc-chev" aria-hidden="true">▾</span></button>
+<div id="toc-list">
+<a href="#exec" data-section="exec"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span><span class="tlabel">Executive summary</span></a>
+<a href="#theme-1" data-section="theme-1"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span><span class="tlabel">Regulation &amp; obligation</span><span class="tcount">3</span></a>
+<a class="tsub" href="#story-1" data-story="story-1" title="Australia&#x27;s arts sector pushes back on AI copyright plans"><span class="tsub-n">1</span><span class="tsub-label">Australia&#x27;s arts sector pushes back on AI copyright plans</span></a>
+<a class="tsub" href="#story-2" data-story="story-2" title="US House panel names five AI chiefs for a February hearing"><span class="tsub-n">2</span><span class="tsub-label">US House panel names five AI chiefs for a February hearing</span></a>
+<a class="tsub" href="#story-3" data-story="story-3" title="China&#x27;s police ministry issues seven measures after AI-assisted payment attacks"><span class="tsub-n">3</span><span class="tsub-label">China&#x27;s police ministry issues seven measures after AI-assisted payment attacks</span></a>
+<a href="#theme-2" data-section="theme-2"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span><span class="tlabel">AI security &amp; agentic risk</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-4" data-story="story-4" title="SpaceX used Anthropic&#x27;s models to train Grok, the New York Times reports"><span class="tsub-n">4</span><span class="tsub-label">SpaceX used Anthropic&#x27;s models to train Grok, the New York Times reports</span></a>
+<a href="#theme-3" data-section="theme-3"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span><span class="tlabel">Infrastructure &amp; compute</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-5" data-story="story-5" title="Oracle lines up a $15.7 billion Broadcom loan for OpenAI&#x27;s Jalapeño chips"><span class="tsub-n">5</span><span class="tsub-label">Oracle lines up a $15.7 billion Broadcom loan for OpenAI&#x27;s Jalapeño chips</span></a>
+<a href="#theme-4" data-section="theme-4"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Market &amp; geopolitics</span><span class="tcount">1</span></a>
+<a class="tsub" href="#story-6" data-story="story-6" title="South Korea commits 4.6 trillion won to a state-backed frontier AI company"><span class="tsub-n">6</span><span class="tsub-label">South Korea commits 4.6 trillion won to a state-backed frontier AI company</span></a>
+<a href="#analytics" data-section="analytics"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span><span class="tlabel">Coverage</span></a>
+<a href="#legend" data-section="legend"><span class="sicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span><span class="tlabel">Key to this page</span></a>
+</div>
+</nav>
+<main id="main" class="main">
+
+<header class="hero" id="top">
+<div class="hero-grid"></div>
+<div class="kicker">// ai digest &middot; 48-hour window &middot; 29&ndash;31 December 2026</div>
+<h1 class="hero-date">Thursday<span class="sep">&middot;</span>31 December 2026</h1>
+<p class="hero-brand">AI Digest</p>
+<p class="subtitle">A daily read on artificial intelligence &mdash; what moved at each layer of the stack, and what it obliges an Australian or New Zealand organisation to do about it</p>
+<div class="hero-chips"><span class="chip chip-accent">6 stories</span><span class="chip">4 themes</span><span class="chip">6 sources</span><span class="chip">48-hour window</span><span class="chip chip-guard"><i></i>AU/NZ watchlist active</span></div>
+</header>
+
+<div class="controls">
+<button class="btn active" id="btn-full" onclick="setView('full')">Full report</button>
+<button class="btn" id="btn-exec" onclick="setView('exec')">Executive view</button>
+</div>
+
+<section id="exec" class="exec-summary">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 13h6M9 17h4"/></svg></span> Executive Summary <span class="count">6 stories</span></h2>
+<p><strong>SpaceX used Anthropic's models to train its Grok chatbot, the New York Times reported.</strong> Engineers relied on distillation, which Anthropic's terms prohibit without authorisation. Anthropic cut off SpaceX and Tesla staff access last month after senior leaders complained. The report puts the two companies' competing interests in public: Anthropic also pays SpaceX for computing capacity.</p>
+<p><strong>Australia's arts sector has pushed back on the government's plan to change copyright for AI.</strong> The attorney general briefed creatives in mid-December on a plan with a new regulator and penalties. Screen composers say the proposed opt-out model puts the burden on rights holders. The government expects to legislate in early 2027.</p>
+<p><strong>The US House Energy and Commerce Committee has named five AI chief executives for a February hearing.</strong> Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk are due to appear on 9 February. The incoming chairman, Frank Pallone, has promised enforceable AI guardrails. No bill is attached to the hearing.</p>
+<div class="au-context-box"><p><strong>Australian & New Zealand context.</strong> No Australian or New Zealand regulator or minister published an AI item in the window. Two AUNZ policy moves surfaced only in media reporting. The Guardian reported on 31 December that the attorney general, Michelle Rowland, had briefed creatives in mid-December on planned copyright changes. Proactive reported on 30 December that the government is drafting standards to make its voluntary expectations for AI data-centre developers legally binding, work led by Assistant Minister Andrew Charlton.</p></div>
+<details class="method"><summary><span class="mi">&#8942;</span>Methodology &mdash; what the sweep checked</summary><p>the spine sweep, the ministerial passes and the AUNZ instrument check were run on 31 December against a 48-hour window (29&ndash;31 December). No card cites a Tier-A anchor. The disclosure layer was quiet: OpenAI's news feed is newest at 23 December, Anthropic's article list at 22 December, Google's AI blog at 29 December with two end-of-year round-ups, DeepMind at 27 December, Mistral at 22 December and Hugging Face at 21 December. Anthropic's news page again pins a moving date on its feature slot, reading December 30, 2026 this morning over an article dated 21 December. The evidence layer was re-probed: UK AISI's research listing rendered dates with its newest item at 18 December, NIST CAISI's newest publication is its 24 November draft SP 2400-801, and METR's blog and research listings are newest at 22 December. The register layer: the AI Incident Database's newest entry is dated 28 December but reposts Allstate outage coverage from November, and the OECD AI Incidents Monitor carries entries dated 28&ndash;29 December. The ministerial pass read pm.gov.au/media (newest 29 December), minister.industry.gov.au/t-ayres/media (newest 22 December) and minister.industry.gov.au/charlton/media (newest 8 December); ministers.pmc.gov.au serves no readable dates. The AUNZ instrument check read the OAIC media centre through its rendered listing (newest 11 December, the AIAC communiqu&eacute;), ASIC (newest 23 December), eSafety (newest 24 December), the Australian AI Safety Institute (5 November), the Joint Select Committee on AI (24 November), ai.gov.au (May), the NZ Privacy Commissioner (1 December), the NZ NCSC (9 March) and the AI Forum (16 December). Ruled out as pre-window: Anthropic's 30-day retention policy for Claude Opus 5.6, announced 21 December; the CyberWarBench benchmark, published 21&ndash;22 December; and Penny Wong's 28 December interview on AI governance.</p></details>
+</section>
+<section id="theme-1" class="section t-reg">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 6 0zM9 20h6"/></svg></span> Regulation &amp; obligation <span class="count">3 stories</span></h2>
+<div class="story-grid">
+<article class="story-card t-reg num-1" id="story-1"><div class="card-accent"></div><div class="story-number">1</div><h3>Australia's arts sector pushes back on AI copyright plans</h3><p class="summary"><strong>Australia's attorney general</strong> outlined planned copyright changes to creatives at an invite-only virtual briefing in mid-December. Michelle Rowland told the meeting the changes would make it easier for owners to enforce their rights. They would also stop AI companies training on pirated material and create a government regulator. Rowland said the regulator could impose penalties of tens of millions of dollars, or a percentage of revenue. The Australian Guild of Screen Composers wrote back urging the government not to rush. The guild argued that proposed opt-out measures put the burden on rights holders. The government expects to release a package of AI legislation in early 2027 covering data centres, online safety and copyright.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The opt-out model is the crux. Anthropic has floated letting models scrape creative work unless a rights holder objects. Composers say they cannot track where their work appears, so an objection list cannot work for them. The government has not introduced a bill. For AUNZ rights holders and AI developers, the regulator and its penalties are the part to watch: both sides are now negotiating against a stated enforcement model, not a principle.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing" target="_blank" rel="noopener">The Guardian — Australia&#x27;s arts sector sounds alarm on AI copyright plans after invite-only government briefing</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis o-signalled"><span class="lb">Oblig.</span>Signalled</span><span class="axis e-other"><span class="lb">Evidence</span>Other</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (The Guardian, reporting an invite-only briefing and the guild&#x27;s letter)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-31</span></div><div class="mrow qualrow"><span class="q">The Guardian, reporting an invite-only briefing and the guild&#x27;s letter</span></div></div></article>
+<article class="story-card t-reg num-2" id="story-2"><div class="card-accent"></div><div class="story-number">2</div><h3>US House panel names five AI chiefs for a February hearing</h3><p class="summary"><strong>The incoming chair of the US House Energy and Commerce Committee</strong> named five technology chief executives to testify on 9 February. Frank Pallone announced the witnesses on 29 December. They are Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX. Pallone said Congress was ready to deliver strong, enforceable guardrails for AI. He had first flagged the hearing on 16 December. Separately, Senator Bernie Sanders wrote to six technology leaders, including Microsoft's Satya Nadella, asking them to testify publicly in the new year. Democrats take control of the House and Senate in January.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">This is the first joint appearance by the five executives, and it lands as Democrats take the gavels. The witnesses are appearing voluntarily and no bill is attached to the hearing. That makes the date the commitment, not the rule. Pallone has promised enforceable standards, so watch whether a bill follows the hearing. For AUNZ readers, the questions asked here usually set the frame that local regulators borrow.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html" target="_blank" rel="noopener">CNBC — House calls Musk, Amodei, Altman and Zuckerberg to AI hearing</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis o-signalled"><span class="lb">Oblig.</span>Signalled</span><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (CNBC, quoting Pallone&#x27;s statement and the Sanders letter)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-verified b-v"><span class="vmark" aria-hidden="true">✓</span> Verified</span><span class="date">2026-12-29</span></div><div class="mrow qualrow"><span class="q">CNBC, quoting Pallone&#x27;s statement and the Sanders letter</span></div></div></article>
+<article class="story-card t-reg num-3" id="story-3"><div class="card-accent"></div><div class="story-number">3</div><h3>China's police ministry issues seven measures after AI-assisted payment attacks</h3><p class="summary"><strong>China's Ministry of Public Security</strong> urged companies to tighten their cyber defences after a run of AI-assisted thefts. Its criminal investigations department issued seven recommended measures on 29 December. They include patching software flaws, capping payment amounts, controlling access rights and having staff verify payment instructions before a transfer. Shanghai police said on 28 December that one company lost more than 18 million yuan through over 400 unauthorised transfers. Caixin reported that hackers using AI tools breached settlement accounts tied to more than 50 non-bank payment providers. The ministry said the attacks were not isolated and cited losses in the tens of millions of yuan at a company in Urumqi.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The measures are advice, not a rule, and the police ministry's account is the only official claim about the tooling. The cases matter more than the AI label. They show attackers reaching bank payment links through enterprise software, then moving funds through trusted channels. That path exists in AUNZ firms too. Manual verification before a transfer, and a payment cap, are cheap controls this incident would have blunted.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.channelnewsasia.com/east-asia/china-firms-boost-cybersecurity-ai-hacking-6741141" target="_blank" rel="noopener">Channel NewsAsia — China tells firms to boost cybersecurity after AI hacking</a></div><div class="mrow axisrow"><span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span><span class="axis o-signalled"><span class="lb">Oblig.</span>Signalled</span><span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (AFP, drawing on the ministry statement, Shanghai police and Caixin)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-29</span></div><div class="mrow qualrow"><span class="q">AFP, drawing on the ministry statement, Shanghai police and Caixin</span></div></div></article>
+</div></section>
+<section id="theme-2" class="section t-sec">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span> AI security &amp; agentic risk <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-sec num-4" id="story-4"><div class="card-accent"></div><div class="story-number">4</div><h3>SpaceX used Anthropic's models to train Grok, the New York Times reports</h3><p class="summary"><strong>SpaceX engineers</strong> covertly used Anthropic's Claude models to improve the company's Grok chatbot, the New York Times reported on 30 December. The report cited current and former employees. The technique was distillation: using one model's answers to train another. Anthropic's terms prohibit that without authorisation. After senior Anthropic leaders complained, SpaceX staff and Tesla staff were told their access was disabled. Tesla's access returned days later. Engineers who worked on training Grok remained cut off. The report said SpaceX engineers later used personal accounts and third-party services such as Blackbox AI.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">No one has been charged and SpaceX has not responded. The story is in the terms of service, not in the courts. Anthropic both sells computing capacity to SpaceX and tried to stop SpaceX using its models to compete. That tension is now public. Model providers can see their own outputs used to train a rival, and their remedy is to cut an account. For AUNZ firms paying for model access, the licence terms are the only gate.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://www.marketscreener.com/news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-ce7959d8d088f523" target="_blank" rel="noopener">Reuters — SpaceX covertly used Anthropic AI to train Grok, New York Times reports</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-other"><span class="lb">Evidence</span>Other</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (the New York Times investigation, relayed by Reuters, citing current and former employees)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-30</span></div><div class="mrow qualrow"><span class="q">the New York Times investigation, relayed by Reuters, citing current and former employees</span></div></div></article>
+</div></section>
+<section id="theme-3" class="section t-inf">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span> Infrastructure &amp; compute <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-inf num-5" id="story-5"><div class="card-accent"></div><div class="story-number">5</div><h3>Oracle lines up a $15.7 billion Broadcom loan for OpenAI's Jalapeño chips</h3><p class="summary"><strong>Oracle</strong> has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, The Information reported on 29 December. Under the structure Oracle could own the chips and lease them to OpenAI. The purchases could cost more than the loan. Oracle's quarterly report disclosed a loan of up to $15.7 billion from an unnamed supplier, at a fixed 5.5 per cent, drawable until March 2029. Broadcom's annual report describes a loan of the same size to an unnamed customer for AI racks. Neither company named the other. Neither had drawn on the facility by late November.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">The lender built the chip. That ties three companies to one repayment risk. If the lease goes ahead, Oracle still owes Broadcom even if OpenAI's use slows. Vendor financing is how the buildout is being paid for at this scale. Oracle has said it expects about $25 billion of such financing. For AUNZ buyers, compute pricing now rests on debt structures like this, and a change in those terms reaches them through contract renewals rather than headlines.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips" target="_blank" rel="noopener">The Next Web — Broadcom to lend Oracle $15.7B for OpenAI&#x27;s chips, The Information reports</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-other"><span class="lb">Evidence</span>Other</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (The Information, citing two people, consistent with Oracle and Broadcom filings)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-29</span></div><div class="mrow qualrow"><span class="q">The Information, citing two people, consistent with Oracle and Broadcom filings</span></div></div></article>
+</div></section>
+<section id="theme-4" class="section t-mkt">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Market &amp; geopolitics <span class="count">1 story</span></h2>
+<div class="story-grid">
+<article class="story-card t-mkt num-6" id="story-6"><div class="card-accent"></div><div class="story-number">6</div><h3>South Korea commits 4.6 trillion won to a state-backed frontier AI company</h3><p class="summary"><strong>South Korea's science ministry</strong> approved a plan on 30 December to create a frontier AI company with public and private money. The government will invest 4.645 trillion won in 2027. It will hold less than 30 per cent of the company, and private investors must hold more than 70 per cent. The ministry will run an open call for consortia from 31 December to 30 March. It aims to launch the company in July 2027. The target is a model competitive with the world's best by 2027. The government also set out a plan to supply 33,000 GPUs next year, up from about 9,000.</p><div class="whybox"><span class="whylab">Why it matters</span><p class="why">Seoul is treating frontier models as a national security asset. It says relying on foreign AI carries strategic risk. That is the same logic Australia has used in its own AI plan and in the data-centre standards it is drafting. The funding is public, but the company is set up to be privately controlled. Watch whether the rules attached to the money require openness or domestic returns. For smaller AUNZ economies, this is the template now on the table: buy a seat at the frontier rather than only a customer's access to it.</p></div><div class="meta"><div class="mrow srcrow"><a class="source src" href="https://en.sedaily.com/business/2026/12/30/korea-to-invest-46-trillion-won-in-public-private-ai-venture" target="_blank" rel="noopener">Seoul Economic Daily — Korea to Invest 4.6 Trillion Won in Public-Private AI Venture</a></div><div class="mrow axisrow"><span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span><span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span></div><div class="mrow tierrow"><span class="reliability b-tier" title="Tier 2/4 — Reporting (Seoul Economic Daily and Business Korea, reporting the ministry&#x27;s 30 December plan)"><span class="tier-2">&#9679;</span> Tier 2/4 &middot; Reporting</span><span class="verification v-reported b-r"><span class="vmark" aria-hidden="true">~</span> Reported</span><span class="date">2026-12-30</span></div><div class="mrow qualrow"><span class="q">Seoul Economic Daily and Business Korea, reporting the ministry&#x27;s 30 December plan</span></div></div></article>
+</div></section>
+<section id="analytics" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span> Coverage this edition <span class="count">6 stories &middot; 4 themes &middot; 6 sources</span></h2>
+<div class="bar-chart"><h3>Where the window's stories landed</h3>
+<div class="bar-row t-reg"><span class="bar-label">Regulation &amp; obligation</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">3</span></div>
+<div class="bar-row t-sec"><span class="bar-label">AI security &amp; agentic risk</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-inf"><span class="bar-label">Infrastructure &amp; compute</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row t-mkt"><span class="bar-label">Market &amp; geopolitics</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+</div>
+<div class="bar-chart"><h3>Evidence class — what kind of claim each story carries</h3>
+<div class="bar-row mono"><span class="bar-label">Other</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">3</span></div>
+<div class="bar-row mono"><span class="bar-label">Corroborated</span><div class="bar-track"><div class="bar-fill" style="width:66.7%"></div></div><span class="bar-val">2</span></div>
+<div class="bar-row mono"><span class="bar-label">Confirmed</span><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+<p class="empty-note">A vendor&rsquo;s claim about its own product is recorded here as a claim, never as a measurement — the axis is orthogonal to verification, so a story can be Verified (they did say it) and a Vendor claim (the capability is unreplicated) at once.</p>
+</div>
+<div class="bar-chart"><h3>Verification gate</h3>
+<div class="bar-row mono"><span class="bar-label">Verified</span><div class="bar-track"><div class="bar-fill" style="width:20.0%"></div></div><span class="bar-val">1</span></div>
+<div class="bar-row mono"><span class="bar-label">Reported</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">5</span></div>
+<div class="bar-row mono"><span class="bar-label">Unverified</span><div class="bar-track"></div><span class="bar-val">0</span></div>
+</div>
+</section>
+
+<section id="legend" class="section">
+<h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg></span> Key to this page <span class="count">how to read it</span></h2>
+
+<div class="legend-group">
+<h3>Impact &mdash; the only coloured axis</h3>
+<p>How far the risk, obligation or capability position moves. <strong>Impact is not harm</strong>:
+half of what this digest carries &mdash; a model release, a research result, a funding round &mdash; is
+not a harm at all. The band is driven by precedent, blast radius, reversibility, structural change
+and sector criticality, not by a severity dictionary borrowed from cyber incidents.</p>
+<p><span class="axis i-low"><span class="lb">Impact</span>Low</span>
+<span class="axis i-guarded"><span class="lb">Impact</span>Guarded</span>
+<span class="axis i-elevated"><span class="lb">Impact</span>Elevated</span>
+<span class="axis i-severe"><span class="lb">Impact</span>Severe</span>
+<span class="axis i-critical"><span class="lb">Impact</span>Critical</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Obligation &mdash; does it bind an AUNZ organisation?</h3>
+<p>Rendered only when the band is not <em>None</em>; a pill reading &ldquo;Obligation: None&rdquo; on
+every card is noise. <em>Proposed</em> means text exists; <em>Signalled</em> means a minister or a
+government has said it will &mdash; a two-stage ministerial statement stays Signalled. Where an
+obligation is claimed, the card names the instrument <em>and</em> its operative provision.</p>
+</div>
+
+<div class="legend-group">
+<h3>Evidence &mdash; how established is the claim?</h3>
+<p>Orthogonal to verification, and the reason this product exists separately from the cyber digest:
+an AI capability claim usually cannot be verified at all. A vendor testifying about its own model is
+<strong>Verified</strong> (they did say it) and simultaneously a <strong>Vendor claim</strong> (the
+capability is unreplicated). Both badges render.</p>
+<p><span class="axis e-confirmed"><span class="lb">Evidence</span>Confirmed</span>
+<span class="axis e-corroborated"><span class="lb">Evidence</span>Corroborated</span>
+<span class="axis e-vendor-claim"><span class="lb">Evidence</span>Vendor claim</span>
+<span class="axis e-independently-evaluated"><span class="lb">Evidence</span>Independently evaluated</span>
+<span class="axis e-unreplicated-preprint"><span class="lb">Evidence</span>Unreplicated preprint</span>
+<span class="axis e-rumoured"><span class="lb">Evidence</span>Rumoured</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Capability delta &mdash; frontier themes only</h3>
+<p><span class="axis d-frontier"><span class="lb">Cap.</span>Frontier step-change</span>
+<span class="axis d-material"><span class="lb">Cap.</span>Material</span>
+<span class="axis d-incremental"><span class="lb">Cap.</span>Incremental</span></p>
+</div>
+
+<div class="legend-group">
+<h3>Source reliability and verification</h3>
+<table class="data-table">
+<thead><tr><th>Tier</th><th>Label</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><span class="tier-badge tier-1">1</span></td><td>Very High</td><td>Official, first-party or regulator &mdash; the instrument, the register entry, the vendor&rsquo;s own newsroom or research blog</td></tr>
+<tr><td><span class="tier-badge tier-2">2</span></td><td>High</td><td>Established wire and specialist reporting, and independent evaluators</td></tr>
+<tr><td><span class="tier-badge tier-3">3</span></td><td>Moderate</td><td>General technology and specialist AI media; market coverage relaying a company&rsquo;s own numbers</td></tr>
+<tr><td><span class="tier-badge tier-4">4</span></td><td>Low</td><td>Social, forum and release-tracker sites &mdash; leads only, never cited</td></tr>
+</tbody>
+</table>
+<p><span class="verification v-verified"><span class="dot"></span> Verified</span> established by first-party disclosure, a regulator, or two or more independent sources. <span class="verification v-reported"><span class="dot"></span> Reported</span> a single credible outlet, or a party&rsquo;s own account. <span class="verification v-unverified"><span class="dot"></span> Unverified</span> circulating without a source that meets the bar.</p>
+</div>
+
+<div class="legend-group">
+<h3>Three rules that shape what appears</h3>
+<p><strong>Freshness is a state-change test, not a date test.</strong> An item qualifies when
+something moved &mdash; a model shipped, a rule commenced, a vulnerability was exploited, a subpoena
+was served, a paper published. The window is 48 hours, 72 across a weekend bridge, and it is stated
+on every edition. Anything older appears in the executive summary as context, never as an entry.</p>
+<p><strong>An empty theme stays empty.</strong> Where a theme has no qualifying item it is listed in
+the coverage table with the count it earned and rendered as no section at all &mdash; never as a
+zero bar and never padded with stale material.</p>
+<p><strong>Suppression.</strong> A story that ran in either of the previous two editions is not
+repeated unless the day adds a fact, and the new fact must be what the entry is about.</p>
+</div>
+</section>
+
+<footer class="footer"><nav class="ednav"><a class="edlink prev" href="2026-12-30.html"><span class="dl">← Older</span><span class="dd">30 December 2026</span></a><a class="edlink next dis" aria-hidden="true" tabindex="-1"><span class="dl">Newer →</span><span class="dd">&nbsp;</span></a></nav><div class="source-line">AI Digest generated 2026-12-31. Sources: The Guardian (1), CNBC (1), Channel NewsAsia (1), Reuters (1), The Next Web (1), Seoul Economic Daily (1). Largest single source: The Guardian — 1/6 (17%). Within the 40% threshold.</div><div class="note">Window: 48 hours to 31 December 2026. Stories are grouped by layer of the stack, not by industry sector; a theme with no qualifying item is listed in the coverage table above and rendered as no section at all. Colour on this page means impact severity and nothing else.</div><div class="links"><a href="/daily/">All editions</a><a href="/about/">About the AI Digest</a><a href="https://peterjaycox.com">Hub</a></div></footer>
+
+</main>
+</div>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+
+function syncScroll(){
+var h=document.documentElement;
+var p=(h.scrollTop||document.body.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+document.getElementById('progress').style.width=Math.min(p,100)+'%';
+var bt=document.getElementById('back-top');
+bt.classList.toggle('visible',(h.scrollTop||document.body.scrollTop)>300);
+var sections=document.querySelectorAll('section[id]');
+var links=document.querySelectorAll('#toc a');
+/* Default the marker to the first section so the rail is never blank: with
+   cur starting empty, no link carried .active until a section crossed the
+   250px line, so the panel showed no position marker on load. */
+var cur=sections.length?sections[0].id:'';
+sections.forEach(function(s){
+var t=s.getBoundingClientRect().top;
+if(t<250) cur=s.id;
+});
+links.forEach(function(l){
+l.classList.toggle('active',l.dataset.section===cur);
+});
+}
+window.addEventListener('scroll',syncScroll,{passive:true});
+syncScroll();
+/* Mobile rail collapse. Desktop is untouched: every rule lives inside the
+   <=860px media query, so the class is inert above the breakpoint. Without JS
+   the markup stays expanded (aria-expanded="true"), which is the old
+   behaviour, not a broken one. */
+var _tocNav=document.getElementById('toc');
+var _tocBtn=document.getElementById('toc-toggle');
+function tocIsNarrow(){return window.matchMedia('(max-width:860px)').matches;}
+function setToc(open){
+if(!_tocNav||!_tocBtn)return;
+_tocNav.classList.toggle('toc-collapsed',!open);
+_tocBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(_tocBtn){
+setToc(!tocIsNarrow());
+_tocBtn.addEventListener('click',function(){setToc(_tocNav.classList.contains('toc-collapsed'));});
+/* Choosing a destination should reveal it, not leave the open rail covering it.
+   The rail sits ABOVE the content, so collapsing it shifts the target up by the
+   rail's height (~412px) — which cancels the browser's own anchor scroll, and
+   would yank the reader if we collapsed after landing. So: close the rail,
+   force the reflow, then navigate. A native fragment change (not
+   scrollIntoView) keeps :target working. Desktop stays on the native path. */
+Array.prototype.forEach.call(_tocNav.querySelectorAll('#toc-list a'),function(a){
+a.addEventListener('click',function(e){
+if(!tocIsNarrow())return;
+var id=(a.getAttribute('href')||'').slice(1);
+var el=id&&document.getElementById(id);
+if(!el)return;
+e.preventDefault();
+setToc(false);
+void _tocNav.offsetHeight;
+if(location.hash==='#'+id){el.scrollIntoView();}else{location.hash='#'+id;}
+});
+});
+}
+function setView(m,remember){
+document.body.classList.toggle('exec-view',m==='exec');
+document.getElementById('btn-full').classList.toggle('active',m==='full');
+document.getElementById('btn-exec').classList.toggle('active',m==='exec');
+document.querySelectorAll('.story-card').forEach(function(c){
+var interactive=m==='exec';
+c.setAttribute('role',interactive?'button':null);
+c.setAttribute('tabindex',interactive?'0':null);
+c.setAttribute('aria-expanded',interactive?(c.classList.contains('expanded')?'true':'false'):null);
+});
+/* The choice used to reset on every page load, so a reader who wanted the
+   brief view made the same click on every edition they opened. */
+if(remember!==false){try{localStorage.setItem('aidigest:view',m);}catch(e){}}
+}
+try{if(localStorage.getItem('aidigest:view')==='exec')setView('exec',false);}catch(e){}
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape') setView('full');
+});
+function toggleCard(c){ if(!document.body.classList.contains('exec-view'))return; c.classList.toggle('expanded'); c.setAttribute('aria-expanded',c.classList.contains('expanded')?'true':'false'); }
+document.querySelectorAll('.story-card').forEach(function(c){
+c.addEventListener('click',function(e){
+if(e.target.closest('a')) return;
+toggleCard(this);
+});
+c.addEventListener('keydown',function(e){
+if(e.target.closest('a')) return;
+if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggleCard(this); }
+});
+});
+document.querySelectorAll('#toc a').forEach(function(l){
+l.setAttribute('role','navigation');
+});
+var _tocObs=new MutationObserver(function(){
+document.querySelectorAll('#toc a.active').forEach(function(a){a.setAttribute('aria-current','location');});
+document.querySelectorAll('#toc a:not(.active)').forEach(function(a){a.removeAttribute('aria-current');});
+});
+_tocObs.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+/* Executive Summary threads: collapse toggle + mini-TOC scrollspy (progressive). */
+document.querySelectorAll('.exec-thread').forEach(function(c){
+var btn=c.querySelector('.exec-toggle');if(!btn)return;
+var body=c.querySelector('.exec-body');var prev=c.querySelector('.exec-preview');
+function setOpen(open){body.hidden=!open;if(prev)prev.hidden=open;btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Collapse':'Expand';}
+btn.addEventListener('click',function(){setOpen(body.hidden);});
+});
+/* mini-TOC scrollspy (progressive enhancement): highlight the thread whose
+   card top has just crossed the top threshold — mirrors the main rail pattern. */
+var _excur=null;
+function execScrollSpy(){var cur=null;document.querySelectorAll('.exec-thread').forEach(function(t){if(t.getBoundingClientRect().top<=150){cur=t.id;}});if(cur!==_excur){_excur=cur;document.querySelectorAll('.exec-toc-link').forEach(function(a){a.classList.toggle('active',a.dataset.threadTarget===cur);});}}
+window.addEventListener('scroll',execScrollSpy,{passive:true});
+execScrollSpy();
+
+</script>
+</body>
+</html>
